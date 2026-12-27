@@ -1,11 +1,10 @@
 {
- "builtAt": "2026-12-27T16:35:00.084Z",
+ "builtAt": "2026-12-27T17:28:40.198Z",
  "lessonsInDist": 190,
  "pagesLessons": 167,
  "textLessons": 23,
  "questions": 230,
- "bankQuestions": 588,
- "subjects": 12,
- "indexBytes": 601435,
+ "subjects": 11,
+ "indexBytes": 604556,
  "pkg": "/downloads/tx/export/pkg_full"
 }

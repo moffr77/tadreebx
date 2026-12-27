@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#a9c9e2">
+<title>ركض سريع — TadreebX</title>
+<style>
+/* خط التطبيق: IBM Plex Sans Arabic محلي — شغال أوفلاين */
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/plex-ar-400-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/plex-ar-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/plex-ar-500-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/plex-ar-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/plex-ar-600-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/plex-ar-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/plex-ar-700-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC;}
+@font-face{font-family:'Plex Ar';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/plex-ar-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+
+:root{
+  --ink:#241f3d; --ink2:#4a4370; --muted:#7a72a0;
+  --purple:#6b5bd6; --purple-d:#4a3cb0;
+  --cream:#fbf7ea; --red:#e8455e; --green:#2fa84f;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d0b18;
+  font-family:'Plex Ar',system-ui,-apple-system,'Segoe UI',sans-serif}
+/* بره المسرح بنفس ألوان اللعبة: سما فوق، خط الأفق عند ٣٠٪، وأرض تحته */
+body{background:linear-gradient(#cfe6f4 0%,#b3d2e8 16%,#a9c9e2 29.6%,#efe6cf 30%,#e8dcc0 100%)}
+#stage{--u:1;--gw:112px;--gt:17px;--gl:20px;--gc:30px;--qt:16px;--ot:12.5px;--opv:6px;--pw:312px;--ptop:50px;
+  position:absolute;left:50%;top:50%;width:390px;height:844px;margin:-422px 0 0 -195px;
+  transform-origin:50% 50%;overflow:hidden;background:#a9c9e2;direction:rtl;
+  user-select:none;-webkit-user-select:none;touch-action:none;
+  box-shadow:none}
+#cv{position:absolute;left:0;top:0;width:390px;height:844px;display:block}
+.hide{display:none!important}
+button{font-family:inherit;cursor:pointer}
+
+/* ---------- البوابات ---------- */
+#gates{position:absolute;inset:0;z-index:2;pointer-events:none}
+.gate{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;will-change:transform}
+.gp{position:absolute;left:calc(-4px*var(--u));top:0;width:calc(8px*var(--u));height:calc(30px*var(--u));background:#2a2450;border-radius:2px}
+.gb{position:absolute;left:calc(var(--gw) / -2);bottom:0;width:var(--gw);min-height:calc(var(--gt)*4.4);background:#fff;
+  border:3px solid #241f3d;border-radius:10px;
+  padding:calc(var(--gc)*.52 + 4px) calc(var(--gt)*.30) calc(var(--gt)*.38);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--gt)*.22);
+  box-shadow:0 4px 0 rgba(36,31,61,.30),0 0 0 2px rgba(255,255,255,.55);
+  transition:background .12s,border-color .12s}
+.gl{position:absolute;top:calc(var(--gc) * -0.50);right:calc(var(--gc) * -0.14);
+  width:var(--gc);height:var(--gc);border-radius:50%;background:var(--purple);color:#fff;
+  font-size:var(--gl);font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 0 var(--purple-d),0 0 0 3px #fff}
+.gh{font-size:var(--gt);line-height:1.35;color:#141126;font-weight:700;text-align:center;overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;max-height:calc(var(--gt)*8.2)}
+#stage.wide .gh{-webkit-line-clamp:5;max-height:calc(var(--gt)*6.85)}
+.gb.short{min-height:calc(var(--gt)*4)}
+.gb.short .gl{width:calc(var(--gc)*.80);height:calc(var(--gc)*.80);font-size:calc(var(--gl)*.8)}
+.gb.short .gh{font-size:calc(var(--gt)*1.08);line-height:1.3;-webkit-line-clamp:4;max-height:calc(var(--gt)*5.3)}
+#stage.wide .gb.short .gh{-webkit-line-clamp:3;max-height:calc(var(--gt)*4.1)}
+.gb.ok{border-color:var(--green);background:#eaf9ec}
+.gb.bad{border-color:var(--red);background:#ffeded}
+
+/* ---------- HUD ---------- */
+#hud{position:absolute;inset:0 0 auto 0;height:52px;z-index:5;pointer-events:none}
+.score{position:absolute;top:11px;left:11px;display:flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.78);border-radius:20px;padding:4px 10px 4px 8px;
+  font-size:min(calc(13px*var(--u)),19px);font-weight:600;color:var(--ink)}
+.coin{width:min(calc(15px*var(--u)),22px);height:min(calc(15px*var(--u)),22px);border-radius:50%;background:#f2c14e;border:2px solid #d8a63a;flex:0 0 auto}
+.score .unit{font-size:10.5px;font-weight:500;opacity:.7}
+.right-hud{position:absolute;top:11px;right:11px;display:flex;align-items:center;gap:7px;pointer-events:auto}
+.hearts{display:flex;gap:3px;font-size:min(calc(16px*var(--u)),23px);line-height:1}
+.hearts i{font-style:normal;color:var(--red);text-shadow:0 1px 0 rgba(0,0,0,.15)}
+.hearts i.off{color:rgba(36,31,61,.2);text-shadow:none}
+.stopbtn{width:min(calc(29px*var(--u)),40px);height:min(calc(29px*var(--u)),40px);border-radius:50%;background:#fff;border:2px solid #2a2450;
+  display:flex;align-items:center;justify-content:center;padding:0}
+.stopbtn span{width:9px;height:9px;background:#2a2450;border-radius:1.5px}
+
+/* ---------- لوحة السؤال ---------- */
+#panel{position:absolute;top:var(--ptop);left:50%;transform:translateX(-50%);width:var(--pw);
+  background:var(--cream);border:2.5px solid #2a2450;border-radius:14px;padding:9px 11px 10px;
+  box-shadow:0 6px 0 rgba(42,36,80,.16);z-index:4}
+#panel::before,#panel::after{content:'';position:absolute;bottom:-56px;width:7px;height:58px;
+  background:#2a2450;border-radius:2px}
+#panel::before{right:34px}
+#panel::after{left:34px}
+.tbar{height:min(calc(5px*var(--u)),7px);border-radius:3px;background:#e6e1f0;overflow:hidden;margin:0 0 7px}
+.tbar i{display:block;height:100%;width:100%;background:var(--purple);border-radius:3px;
+  transition:width .12s linear}
+.tbar i.low{background:var(--red)}
+.qhint{font-size:min(calc(10.5px*var(--u)),14px);color:var(--muted);text-align:center;margin-bottom:5px;line-height:1.3}
+.q-text{font-size:var(--qt);line-height:1.45;font-weight:600;text-align:center;color:var(--ink);
+  max-height:calc(var(--qt)*4.4);overflow:hidden}
+.q-opts{display:none!important}
+.opt{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #d9d2e8;
+  border-radius:9px;padding:var(--opv) calc(var(--opv) + 2px)}
+.lt{flex:0 0 calc(var(--ot)*1.85);height:calc(var(--ot)*1.85);border-radius:50%;background:var(--purple);color:#fff;font-size:calc(var(--ot)*.88);
+  font-weight:700;display:flex;align-items:center;justify-content:center}
+.tx{font-size:var(--ot);line-height:1.4;color:#1d1836;font-weight:500;flex:1;overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;max-height:calc(var(--ot)*2.95)}
+
+#stage.wide .tx{-webkit-line-clamp:1;max-height:calc(var(--ot)*1.55)}
+#stage.wide .qhint{margin-bottom:4px}
+#stage.wide .q-opts{gap:4px;margin-top:7px}
+
+/* ---------- أزرار الحركة ---------- */
+.tap{position:absolute;bottom:14px;width:min(calc(50px*var(--u)),66px);height:min(calc(50px*var(--u)),66px);border-radius:50%;
+  background:rgba(255,255,255,.42);border:2px solid rgba(42,36,80,.16);z-index:4;
+  font-size:22px;color:rgba(42,36,80,.55);display:flex;align-items:center;justify-content:center;
+  line-height:1;padding:0}
+#tapR{right:12px}
+#tapL{left:12px}
+
+/* ---------- شاشة البداية ---------- */
+#start{position:absolute;inset:0;z-index:6}
+.logo{position:absolute;top:52px;left:0;right:0;text-align:center;margin:0;
+  font-size:min(calc(47px*var(--u)),92px);line-height:.93;font-weight:700;color:#3f6fd8;letter-spacing:-1px;
+  text-shadow:0 2px 0 rgba(255,255,255,.45)}
+.logo span{display:block}
+.start-bottom{position:absolute;bottom:0;left:0;right:0;padding:0 min(calc(20px*var(--u)),70px) 30px;
+  display:flex;flex-direction:column;gap:11px}
+.cbar{display:flex;align-items:center;justify-content:center;gap:9px;background:#fff;
+  border:2px solid #2a2450;border-radius:10px;padding:11px 13px;font-size:min(calc(14px*var(--u)),20px);font-weight:600;
+  color:var(--ink);width:100%}
+.cbar .k{font-size:10.5px;color:var(--muted);font-weight:500;flex:0 0 auto}
+.cbar .v{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.go{background:var(--purple);color:#fff;border:none;border-radius:13px;padding:15px;
+  font-size:min(calc(17px*var(--u)),24px);font-weight:700;box-shadow:0 4px 0 var(--purple-d);width:100%}
+.go:active{transform:translateY(2px);box-shadow:0 2px 0 var(--purple-d)}
+
+/* ---------- توست ---------- */
+#toast{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%) scale(.85);opacity:0;
+  transition:opacity .16s,transform .16s;font-weight:700;font-size:18px;z-index:7;pointer-events:none;
+  background:rgba(255,255,255,.92);border-radius:22px;padding:5px 16px;box-shadow:0 2px 8px rgba(20,16,40,.12)}
+#toast.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#toast.good{color:var(--green)}
+#toast.bad{color:var(--red)}
+
+/* ---------- طبقات ---------- */
+.ov{position:absolute;inset:0;background:rgba(18,14,38,.58);display:flex;align-items:center;
+  justify-content:center;padding:20px;z-index:9}
+.card{background:var(--cream);border:2.5px solid #2a2450;border-radius:16px;padding:16px 15px;
+  width:100%;max-width:520px;box-shadow:0 8px 0 rgba(0,0,0,.22)}
+.card h2{margin:0 0 10px;font-size:min(calc(17px*var(--u)),23px);color:var(--ink);text-align:center}
+.ex-answer{background:#fff;border:1.5px solid #cfe9d5;border-radius:10px;padding:10px;
+  font-size:min(calc(13.5px*var(--u)),19px);line-height:1.5;font-weight:600;color:#1d6b32}
+.ex-page{display:inline-block;margin:9px 0 6px;background:#efe9ff;border:1px solid #d5cbff;
+  border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;color:var(--purple-d)}
+.ex-why{font-size:min(calc(13px*var(--u)),18px);line-height:1.75;color:var(--ink);margin:8px 0 10px}
+.ex-src{font-size:min(calc(10.5px*var(--u)),15px);line-height:1.6;color:#8a82ab;border-right:2px solid #e6e1f0;
+  padding-right:9px;margin:0 0 13px;max-height:72px;overflow:auto}
+.ex-src .lbl{font-weight:600;color:#7a72a0}
+.ex-lbl{font-size:10.5px;color:var(--muted);margin-bottom:5px}
+.btn{width:100%;border:none;border-radius:11px;padding:13px;font-size:15px;font-weight:700;
+  background:var(--purple);color:#fff;box-shadow:0 3px 0 var(--purple-d)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid #d9d3e6;box-shadow:0 3px 0 #e6e1f0}
+.btns{display:flex;flex-direction:column;gap:9px;margin-top:12px}
+
+/* نتيجة */
+.end-score{text-align:center;font-size:min(calc(46px*var(--u)),72px);font-weight:700;color:var(--purple-d);line-height:1}
+.end-unit{text-align:center;font-size:11px;color:var(--muted);margin-bottom:12px}
+.statrow{display:flex;gap:7px;margin-bottom:7px}
+.stat{flex:1;background:#fff;border:1.5px solid #e6e1f0;border-radius:10px;padding:8px 10px;text-align:center}
+.stat b{display:block;font-size:17px;color:var(--ink)}
+.stat span{font-size:10.5px;color:var(--muted)}
+.end-best{text-align:center;font-size:11.5px;color:var(--ink2);margin-top:10px}
+
+/* اختيار الدرس */
+#picker{position:absolute;inset:0;background:rgba(18,14,38,.5);z-index:10;display:flex;
+  flex-direction:column;justify-content:flex-end}
+.sheet{background:var(--cream);border-radius:18px 18px 0 0;border-top:2.5px solid #2a2450;
+  max-height:88%;display:flex;flex-direction:column}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;padding:13px 15px 4px}
+.sheet-head h3{margin:0;font-size:15px;color:var(--ink)}
+.sheet-head button{background:none;border:none;font-size:20px;color:var(--muted);padding:0 4px;line-height:1}
+.tabs{display:flex;gap:7px;padding:9px 14px 6px}
+.tab{flex:1;padding:8px 4px;border-radius:9px;border:1.5px solid #ded8ea;background:#fff;
+  font-size:12px;font-weight:600;color:var(--ink2)}
+.tab.on{background:var(--purple);color:#fff;border-color:var(--purple-d)}
+.plist{overflow:auto;padding:2px 14px 20px;-webkit-overflow-scrolling:touch}
+.pbook{font-size:10.5px;color:var(--muted);font-weight:600;margin:10px 2px 5px}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;
+  text-align:right;background:#fff;border:1.5px solid #e6e1f0;border-radius:10px;
+  padding:9px 11px;margin-bottom:6px}
+.prow.on{border-color:var(--purple);background:#f1eeff}
+.pt{font-size:12.5px;color:var(--ink);font-weight:600;line-height:1.35}
+.pn{font-size:10px;color:#8a82ab;white-space:nowrap;flex:0 0 auto}
+.bankline{text-align:center;font-size:10px;color:var(--muted);margin-top:2px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv" width="390" height="844"></canvas>
+  <div id="gates" class="hide"></div>
+
+  <div id="hud" class="hide">
+    <div class="score"><span class="coin"></span><b id="scoreN">0</b><span class="unit">نقطة</span></div>
+    <div class="right-hud">
+      <div class="hearts" id="hearts"><i>♥</i><i>♥</i><i>♥</i></div>
+      <button class="stopbtn" id="stopBtn" aria-label="إيقاف"><span></span></button>
+    </div>
+  </div>
+
+  <div id="panel" class="hide">
+    <div class="tbar"><i id="tbarFill"></i></div>
+    <div class="qhint" id="qHint">حرّك الماسكوت يمين وشمال · عدّي من البوابة اللي فيها الإجابة الصح</div>
+    <div class="q-text" id="qText"></div>
+    <div class="q-opts" id="qOpts"></div>
+  </div>
+
+  <button class="tap hide" id="tapR" aria-label="يمين">‹</button>
+  <button class="tap hide" id="tapL" aria-label="شمال">›</button>
+
+  <div id="start">
+    <h1 class="logo"><span>ركض</span><span>سريع</span></h1>
+    <div class="start-bottom">
+      <button class="cbar" id="challengeBar"><span class="k">التحدي</span><span class="v" id="cbName">—</span></button>
+      <button class="go" id="goBtn">الجري ←</button>
+      <div class="bankline" id="bankLine"></div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <div id="explain" class="ov hide">
+    <div class="card">
+      <h2 id="exTitle">ليه دي صح؟</h2>
+      <div class="ex-answer" id="exAnswer"></div>
+      <div class="ex-page" id="exPage"></div>
+      <div class="ex-why" id="exWhy"></div>
+      <div class="ex-src" id="exSrc"><span class="lbl">من الكتاب:</span> <span id="exEv"></span></div>
+      <button class="btn" id="exBtn">كمّل الجري</button>
+    </div>
+  </div>
+
+  <div id="pause" class="ov hide">
+    <div class="card">
+      <h2>وقفة</h2>
+      <div class="btns">
+        <button class="btn" id="pauseYes">كمّل الجري</button>
+        <button class="btn ghost" id="pauseOut">اخرج من التحدي</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="end" class="ov hide">
+    <div class="card">
+      <h2>خلصت التحدي</h2>
+      <div class="end-score" id="endScore">0</div>
+      <div class="end-unit">نقطة</div>
+      <div class="statrow">
+        <div class="stat"><b id="endOk">0</b><span>صح</span></div>
+        <div class="stat"><b id="endNo">0</b><span>غلط</span></div>
+      </div>
+      <div class="statrow">
+        <div class="stat"><b id="endAcc">0%</b><span>الدقة</span></div>
+        <div class="stat"><b id="endStreak">0</b><span>أطول سلسلة</span></div>
+      </div>
+      <div class="end-best" id="endBestLine"></div>
+      <div class="end-best" id="endWhy" style="margin-top:2px;opacity:.75"></div>
+      <div class="btns">
+        <button class="btn" id="againBtn">تحدي تاني</button>
+        <button class="btn ghost" id="changeBtn">تغيير الدرس</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="picker" class="hide">
+    <div class="sheet">
+      <div class="sheet-head"><h3>اختار الدرس</h3><button id="pickClose" aria-label="قفل">×</button></div>
+      <div class="tabs" id="pickTabs"></div>
+      <div class="plist" id="pickList"></div>
+    </div>
+  </div>
+</div>
+<script src="run.js"></script>
+</body>
+</html>

@@ -4189,6 +4189,22 @@ function bindAsk(l) {
    فبتشتغل من غير نت بعد التنزيل.
    ============================================================ */
 var QB = { code: '', lessonId: '', qs: [], i: 0, score: 0, answered: false, picked: -1, all: null };
+var QB_ATTEMPT = 0;
+/* تبديل ثابت لكل محاولة: البذرة = معرّف السؤال + رقم المحاولة.
+   البنك الأصلي كان فيه نمط دوري (1,2,3,0...) — ده بيكسره في كل محاولة. */
+function qbPerm(seed, n) {
+  var h = 2166136261;
+  for (var i = 0; i < seed.length; i++) { h ^= seed.charCodeAt(i); h = (h * 16777619) >>> 0; }
+  var idx = [], k;
+  for (k = 0; k < n; k++) idx.push(k);
+  var rnd = h || 1;
+  for (k = n - 1; k > 0; k--) {
+    rnd = (Math.imul(rnd, 1103515245) + 12345) >>> 0;
+    var j = rnd % (k + 1);
+    var t = idx[k]; idx[k] = idx[j]; idx[j] = t;
+  }
+  return idx;
+}
 
 function qbBank() {
   return window.TXContent.quizBank();
@@ -4264,7 +4280,13 @@ function qbStart(code, lessonId, count, bank) {
   var all = bank.lessons[lessonId].q.slice();
   /* خلط ثابت لكل محاولة: الترتيب بيتغيّر، والاختيارات الصح بتتوزّع */
   for (var i = all.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = all[i]; all[i] = all[j]; all[j] = t; }
-  QB = { code: code, lessonId: lessonId, qs: all.slice(0, Math.min(count, all.length)), i: 0, score: 0, answered: false, picked: -1, all: bank.lessons[lessonId] };
+  QB_ATTEMPT++;
+  var picked = all.slice(0, Math.min(count, all.length)).map(function (q) {
+    var perm = qbPerm(String(q[0]) + '|' + QB_ATTEMPT, q[2].length);
+    var opts = perm.map(function (k) { return q[2][k]; });
+    return [q[0], q[1], opts, perm.indexOf(q[3]), q[4], q[5]];
+  });
+  QB = { code: code, lessonId: lessonId, qs: picked, i: 0, score: 0, answered: false, picked: -1, all: bank.lessons[lessonId] };
   qbRender();
 }
 
@@ -4326,6 +4348,37 @@ function qbFinish() {
       var a = document.getElementById('qbAgain');
       if (a) a.onclick = function () { qbSetup(QB.code, QB.lessonId, { lessons: (function () { var o = {}; o[QB.lessonId] = QB.all; return o; })() }); };
     } });
+}
+
+
+/* ---- 47-game.js ---- */
+/* ============================================================
+   47-game — «ركض سريع»: لعبة مستقلة (run.html + run.js + fonts/)
+   بتتفتح في طبقة فوق التطبيق عشان الطالب يرجع بزرار واحد،
+   ومسارها نسبي فبتشتغل أوفلاين جوّه الـAPK ومن الموقع.
+   ============================================================ */
+function openGame() {
+  if (document.getElementById('txGame')) return;
+  var host = document.createElement('div');
+  host.id = 'txGame';
+  host.style.cssText = 'position:fixed;inset:0;z-index:9999;background:#0b1220;display:flex;flex-direction:column';
+  var bar = document.createElement('div');
+  bar.style.cssText = 'display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:#0b1220;color:#e5e7eb;font:600 14px/1.4 system-ui,sans-serif';
+  bar.innerHTML = '<span>🏃 ركض سريع</span>';
+  var close = document.createElement('button');
+  close.type = 'button';
+  close.textContent = 'رجوع للتطبيق';
+  close.style.cssText = 'background:#22C55E;color:#08120a;border:0;border-radius:999px;padding:7px 14px;font:700 13px system-ui,sans-serif';
+  close.onclick = function () { host.remove(); };
+  bar.appendChild(close);
+  var frame = document.createElement('iframe');
+  frame.src = 'game/run.html';
+  frame.title = 'ركض سريع';
+  frame.style.cssText = 'flex:1;width:100%;border:0;background:#0b1220';
+  host.appendChild(bar);
+  host.appendChild(frame);
+  document.body.appendChild(host);
+  try { history.pushState({ game: 1 }, '', location.hash); } catch (e) {}
 }
 
 
@@ -4567,10 +4620,18 @@ function screenTestsWired() {
       'الشرح وصفحة الكتاب شغالين عادي — والامتحانات بتفتح لوحدها أول ما الأسئلة توصل.</div>';
   }
   setScreen('<div class="screen">' + topbar('الاختبارات', { sub: bankN ? 'من بنك أسئلة متحقق من الكتاب' : 'بتتجهّز' }) +
-    '<div class="pad">' + banner + '<p style="color:var(--muted);font-size:13.5px;line-height:1.9;margin-bottom:12px">' +
+    '<div class="pad">' + banner +
+    '<button type="button" class="pick" id="txGameBtn" style="margin-bottom:14px;background:linear-gradient(135deg,#16a34a22,#22c55e11)">' +
+      '<span class="badge-sq" style="background:#22C55E">🏃</span>' +
+      '<span class="pk-t"><b>ركض سريع</b><span>لعبة أسئلة من الكتاب — تذاكر وتتسلى</span></span>' +
+      '<span class="pk-go">' + icon('left') + '</span></button>' +
+    '<p style="color:var(--muted);font-size:13.5px;line-height:1.9;margin-bottom:12px">' +
     (bankN ? 'اختار المادة، وبعدين نوع الامتحان. كل سؤال جوابه موجود في الكتاب، ونتيجتك بتتحفظ في «تقدّمي».'
            : 'اختار المادة تشوف دروسها؛ الامتحانات هتظهر هنا أول ما بنك الأسئلة يكفي.') + '</p>' + cards + '</div>' +
-    '<div class="gap-8"></div></div>', { active: 'tests', screen: 'tests' });
+    '<div class="gap-8"></div></div>', { active: 'tests', screen: 'tests', after: function () {
+    var g = document.getElementById('txGameBtn');
+    if (g) g.onclick = function () { openGame(); };
+  } });
 }
 
 /* الراوتر بينده screenTests — بنستخدم النسخة الموصولة بملفات الامتحانات */
