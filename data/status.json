@@ -1,0 +1,51 @@
+{
+ "generatedAt": "2026-12-27T14:55:22.048Z",
+ "pkg": "/downloads/tx/export/pkg_full",
+ "counts": {
+  "subjects": 12,
+  "totalLessons": 786,
+  "verifiedLessons": 27,
+  "pendingLessons": 756,
+  "verifiedQuestions": 230,
+  "rejectedQuestions": 99,
+  "audioSteps": 374,
+  "titlesAll": {
+   "lesson": 50,
+   "index": 0,
+   "placeholder": 736
+  },
+  "titleRejects": {
+   "page-range": 441,
+   "ocr-damage": 14,
+   "fragment": 38,
+   "chars": 125,
+   "unknown-words": 87,
+   "length": 17,
+   "short": 10,
+   "not-arabic": 4
+  },
+  "titles": {
+   "lesson": 21,
+   "index": 0,
+   "placeholder": 2,
+   "book-heading": 167
+  },
+  "textLessons": 23,
+  "imageLessons": 167,
+  "byTitle": {
+   "lesson": 21,
+   "index": 0,
+   "placeholder": 2,
+   "book-heading": 167
+  },
+  "exams": {
+   "lessonExams": 190,
+   "unitExams": 43,
+   "termExams": 17,
+   "finalExam": 12,
+   "questions": 917
+  }
+ },
+ "errors": 0,
+ "warnings": 0
+}
