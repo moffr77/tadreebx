@@ -1589,7 +1589,8 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
                emtehen2: false,  /* البنك الجديد (الترم التاني) — ده اللي مفتوح */
                lessonQuiz: true, /* كويزات ملفات الدروس القديمة (٢٣٠) */
                exams: true,      /* امتحانات المادة القديمة */
-               gameOldBank: true /* بنك اللعبة القديم */ };
+               gameOldBank: true, /* بنك اللعبة القديم */
+               gameNewBank: true  /* اللعبة ببنك مولّد من البنك الجديد وقت البناء */ };
 
 (function () {
   'use strict';
@@ -2698,8 +2699,10 @@ function screenLesson(lid, tabParam) {
   /* قسم كتاب = صفحات بس: مفيش شرح ولا سبورة ولا كويز — التابات بتتشال بدل ما تبان فاضية */
   var pagesOnly = (l.mode === 'pages') || (l.mode === 'image' && hasPages && !(l.sections || []).length && !(l.board && (l.board.steps || []).length));
   var hasQuiz = (l.quiz || []).length > 0;
+  var hasBoard = !!(l.board && (l.board.steps || []).length);
   var tabDefs = pagesOnly
-    ? [{ id: 'page', label: 'صفحات القسم', ico: 'book' }]
+    ? [{ id: 'page', label: 'الصفحات', ico: 'book' }]
+        .concat(hasBoard ? [{ id: 'board', label: 'السبورة', ico: 'board' }] : [])
         .concat(hasQuiz ? [{ id: 'quiz', label: 'الكويز', ico: 'question' }] : [])
         .concat([{ id: 'ask', label: 'اسأل', ico: 'chat' }])
     : [{ id: 'read', label: 'الشرح', ico: 'read' },
@@ -2717,7 +2720,7 @@ function screenLesson(lid, tabParam) {
     (a ? '<span class="chip green">' + icon('check') + 'خلصته · ' + ratioTxt(a.score, a.total) + '</span>' : '');
 
   var body = '';
-  if (pagesOnly && tab !== 'page' && tab !== 'ask' && !(tab === 'quiz' && hasQuiz)) tab = 'page';
+  if (pagesOnly && tab !== 'page' && tab !== 'ask' && !(tab === 'quiz' && hasQuiz) && !(tab === 'board' && hasBoard)) tab = 'page';
   if (tab === 'page') body = lessonPagesHtml(l, s);
   else if (tab === 'read') body = isImage ? pageOnlyNotice(l) : lessonReadHtml(l, s);
   else if (tab === 'board') body = lessonBoardHtml(l, s, mode);
@@ -2730,7 +2733,7 @@ function screenLesson(lid, tabParam) {
       topbar(l.title, { back: (pagesOnly && tab === 'ask') ? '#/lesson/' + lid + '/page' : '#/subject/' + l.subject, sub: s.name + (l.unit ? ' · ' + l.unit : '') }) +
       '<div class="lesson-head"><div class="chips">' + chips + '</div></div>' +
       /* دروس الصفحات: مفيش شريط تابات خالص — الـbookview بيغطيه، والزرارين في شريط الكتاب ('رجوع'/'اسأل') هما التنقل */
-      ((pagesOnly && !hasQuiz) ? '' : '<div class="tabs" role="tablist">' + tabs + '</div>') +
+      ((pagesOnly && !hasQuiz && !hasBoard) ? '' : '<div class="tabs" role="tablist">' + tabs + '</div>') +
       body +
       '<div class="gap-8"></div>' +
     '</div>';
@@ -4517,7 +4520,7 @@ function qbFinish() {
    ومسارها نسبي فبتشتغل أوفلاين جوّه الـAPK ومن الموقع.
    ============================================================ */
 function openGame() {
-  if (window.HIDDEN && HIDDEN.gameOldBank) {
+  if (window.HIDDEN && !HIDDEN.gameNewBank) {
     if (document.getElementById('txGame')) return;
     var soon = document.createElement('div');
     soon.id = 'txGame';
@@ -4793,7 +4796,7 @@ function screenTestsWired() {
   }
   setScreen('<div class="screen">' + topbar('الاختبارات', { sub: bankN ? 'من بنك أسئلة متحقق من الكتاب' : 'بتتجهّز' }) +
     '<div class="pad">' + banner +
-    ((window.HIDDEN && HIDDEN.gameOldBank)
+    (!(window.HIDDEN && HIDDEN.gameNewBank)
       ? '<div class="empty" style="margin-bottom:14px"><span class="em-i">🏃</span><b>ركض سريع</b>أسئلة اللعبة بتنزل قريب — بنولّدها من كتب الوزارة.</div>'
       : '<button type="button" class="pick" id="txGameBtn" style="margin-bottom:14px;background:linear-gradient(135deg,#16a34a22,#22c55e11)">' +
         '<span class="badge-sq" style="background:#22C55E">🏃</span>' +
