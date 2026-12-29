@@ -2717,7 +2717,7 @@ function screenLesson(lid, tabParam) {
     (a ? '<span class="chip green">' + icon('check') + 'خلصته · ' + ratioTxt(a.score, a.total) + '</span>' : '');
 
   var body = '';
-  if (pagesOnly && tab !== 'page' && tab !== 'ask') tab = 'page';
+  if (pagesOnly && tab !== 'page' && tab !== 'ask' && !(tab === 'quiz' && hasQuiz)) tab = 'page';
   if (tab === 'page') body = lessonPagesHtml(l, s);
   else if (tab === 'read') body = isImage ? pageOnlyNotice(l) : lessonReadHtml(l, s);
   else if (tab === 'board') body = lessonBoardHtml(l, s, mode);
@@ -2730,7 +2730,7 @@ function screenLesson(lid, tabParam) {
       topbar(l.title, { back: (pagesOnly && tab === 'ask') ? '#/lesson/' + lid + '/page' : '#/subject/' + l.subject, sub: s.name + (l.unit ? ' · ' + l.unit : '') }) +
       '<div class="lesson-head"><div class="chips">' + chips + '</div></div>' +
       /* دروس الصفحات: مفيش شريط تابات خالص — الـbookview بيغطيه، والزرارين في شريط الكتاب ('رجوع'/'اسأل') هما التنقل */
-      (pagesOnly ? '' : '<div class="tabs" role="tablist">' + tabs + '</div>') +
+      ((pagesOnly && !hasQuiz) ? '' : '<div class="tabs" role="tablist">' + tabs + '</div>') +
       body +
       '<div class="gap-8"></div>' +
     '</div>';
