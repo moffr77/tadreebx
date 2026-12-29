@@ -2687,6 +2687,7 @@ function screenLesson(lid, tabParam) {
   var mode = '';
   if (tab === 'board-full') { tab = 'board'; mode = 'full'; }
   if (['read', 'board', 'quiz', 'ask', 'page'].indexOf(tab) < 0) tab = (isImage ? 'page' : 'read');
+  if (tab === 'quiz' && !(l.quiz || []).length) tab = pagesOnly ? 'page' : 'read';
   if (l.mode === 'image' && !tabParam) tab = 'page';
   if (state.last !== lid) { state.last = lid; save(); }
 
@@ -2696,8 +2697,11 @@ function screenLesson(lid, tabParam) {
   var hasPages = !!((l.source && l.source.pages && l.source.pages.length) || (Array.isArray(l.pages) && l.pages.length));
   /* قسم كتاب = صفحات بس: مفيش شرح ولا سبورة ولا كويز — التابات بتتشال بدل ما تبان فاضية */
   var pagesOnly = (l.mode === 'pages') || (l.mode === 'image' && hasPages && !(l.sections || []).length && !(l.board && (l.board.steps || []).length));
+  var hasQuiz = (l.quiz || []).length > 0;
   var tabDefs = pagesOnly
-    ? [{ id: 'page', label: 'صفحات القسم', ico: 'book' }, { id: 'ask', label: 'اسأل', ico: 'chat' }]
+    ? [{ id: 'page', label: 'صفحات القسم', ico: 'book' }]
+        .concat(hasQuiz ? [{ id: 'quiz', label: 'الكويز', ico: 'question' }] : [])
+        .concat([{ id: 'ask', label: 'اسأل', ico: 'chat' }])
     : [{ id: 'read', label: 'الشرح', ico: 'read' },
        { id: 'board', label: 'السبورة', ico: 'board' }]
       .concat((l.quiz || []).length ? [{ id: 'quiz', label: 'الكويز', ico: 'question' }] : [])
@@ -4317,7 +4321,7 @@ function screenQuizBank(code, lessonId) {
         arNum(total) + ' سؤال في ' + arNum(nLessons) + ' درس.</p></div>' +
         '<div id="embCard"></div>' +
         (ls.length ? '<div class="actions">' + rows + '</div>' : '') +
-        (!ls.length && !gs.length ? '<div class="pad"><div class="empty"><span class="em-i">' + icon('book') + '</span><b>لسه مفيش أسئلة للمادة دي</b>بنك الأسئلة بيغطي العربي والكيمياء دلوقتي.</div></div>' : '') +
+        (!ls.length && !gs.length ? '<div class="pad"><div class="empty"><span class="em-i">' + icon('book') + '</span><b>أسئلة المادة دي بتنزل قريب</b>بنولّد الأسئلة من كتب الوزارة وبنراجعها قبل ما تنزل. الشرح وصفحات الكتاب شغالين عادي.</div></div>' : '') +
         '<div class="gap-8"></div></div>';
       setScreen(html, { active: 'library', screen: 'qbank', after: function () { qbEmbCardFill(code); } });
     });
@@ -4465,9 +4469,7 @@ function qbRender() {
       (evidence ? '<div style="font-size:13.5px;line-height:1.9">' + h(evidence) + '</div>' : '') +
       (QB.all && QB.all.emb ? '<div style="font-size:12.5px;color:var(--muted);margin-top:6px">' +
         (QB.all.unit ? h(QB.all.unit) : '') + (q[6] ? ' · ' + h(q[6]) : '') + '</div>' : '') +
-      /* رقم الصفحة بيتخزن للتحقق ومش بيتعرض للطالب */
-      (page && !(QB.all && QB.all.emb) ? '<div style="margin-top:10px">' +
-        '<button type="button" class="chip green" id="qbPage">' + icon('book') + 'صفحة ' + arNum(page) + ' من الكتاب</button></div>' : '') +
+      /* رقم الصفحة بيتخزن للتحقق ومش بيتعرض للطالب خالص */
       '</div></div>';
   }
   var html = '<div class="screen">' + topbar(QB.all.title, { back: '#/qbank/' + QB.code, sub: (s ? s.name + ' · ' : '') + 'سؤال ' + arNum(QB.i + 1) + ' من ' + arNum(QB.qs.length) }) +
