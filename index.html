@@ -774,7 +774,9 @@ p{margin:0}
   mask-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='2'/><feColorMatrix type='matrix' values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.94 0.06'/></filter><rect width='200' height='200' filter='url(%23m)'/></svg>");
   -webkit-mask-size:200px 200px;mask-size:200px 200px;
 }
-.bb-text .ln{display:block;opacity:0;will-change:clip-path,opacity}
+.bb-text .ln{display:block;opacity:0;will-change:clip-path,opacity;width:100%}
+.bb-text{display:flex;flex-direction:column;justify-content:center}
+.bbl.ltr{white-space:nowrap}
 .bb-text .ln.on{opacity:1;animation:bbWrite .42s cubic-bezier(.25,.8,.35,1) both}
 @keyframes bbWrite{
   from{opacity:.25;clip-path:inset(0 0 0 100%);filter:blur(.4px)}
@@ -2684,7 +2686,7 @@ function screenLesson(lid, tabParam) {
     return;
   }
   if (allIds().indexOf(l.subject) < 0) return replaceTo('#/library');
-  var tab = tabParam || ((l.mode === 'image' || l.mode === 'pages') ? 'page' : 'read');
+  var tab = tabParam || (((l.board && (l.board.steps || []).length)) ? 'board' : ((l.mode === 'image' || l.mode === 'pages') ? 'page' : 'read'));
   var mode = '';
   if (tab === 'board-full') { tab = 'board'; mode = 'full'; }
   if (['read', 'board', 'quiz', 'ask', 'page'].indexOf(tab) < 0) tab = (isImage ? 'page' : 'read');
@@ -3177,6 +3179,19 @@ function bbColor(c) {
 }
 
 /* ---------------- رسم عناصر الخطوة ---------------- */
+/* المعادلات: نص لاتيني/أرقام بس بيتعرض LTR معزول، والنص المخلوط بيتعزل مقطع مقطع */
+function bbBidi(t) {
+  var s = String(t || '');
+  if (!/[\u0600-\u06FF]/.test(s)) return { ltr: true, html: h(s) };
+  var out = '', re = /[A-Za-z0-9\u00B2\u00B3^+*\/=().,%\-]+/g, last = 0, m;
+  while ((m = re.exec(s))) {
+    out += h(s.slice(last, m.index));
+    out += '<bdi dir="ltr">' + h(m[0]) + '</bdi>';
+    last = m.index + m[0].length;
+  }
+  out += h(s.slice(last));
+  return { ltr: false, html: out };
+}
 function bbFigure(st) {
   var els = (st && st.draw) || [];
   var W = 300, H = 110, body = '', labels = [];
@@ -3227,9 +3242,11 @@ function bbFigure(st) {
     '</filter></defs><g filter="url(#bbRough)">' + body + '</g></svg>';
   var lab = labels.map(function (L) {
     var ty = (L.y < 0.12) ? '2px' : 'calc(-100% - 2px)';
-    return '<span class="bbl' + (L.big ? ' big' : '') + '" style="right:' + ((1 - L.x) * 100).toFixed(2) +
-      '%;top:' + (L.y * 100).toFixed(2) + '%;color:' + L.col +
-      ';transform:translate(50%,' + ty + ')">' + h(L.txt) + '</span>';
+    var B = bbBidi(L.txt);
+    return '<span class="bbl' + (L.big ? ' big' : '') + (B.ltr ? ' ltr' : '') + '" dir="' + (B.ltr ? 'ltr' : 'rtl') +
+      '" style="right:' + ((1 - L.x) * 100).toFixed(2) + '%;top:' + (L.y * 100).toFixed(2) + '%;color:' + L.col +
+      (B.ltr ? ';direction:ltr;unicode-bidi:isolate' : '') +
+      ';transform:translate(50%,' + ty + ')">' + B.html + '</span>';
   }).join('');
   return '<div class="bb-shapes">' + svg + '</div>' + lab;
 }
