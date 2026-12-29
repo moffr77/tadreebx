@@ -3470,6 +3470,9 @@ window.TX_BB_STEP = bbRenderStep;
 function bbShowPage(first) {
   var txt = bbEl('bbText');
   if (!txt) return;
+  txt.style.display = 'flex';
+  txt.style.flexDirection = 'column';
+  txt.style.justifyContent = 'center';
   var lines = BB.pages[BB.page] || [];
   txt.innerHTML = lines.map(function (ln, k) {
     return '<div class="ln" data-k="' + k + '">' + bx(ln) + '</div>';
