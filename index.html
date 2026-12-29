@@ -746,8 +746,8 @@ p{margin:0}
 }
 
 .bb-top{
-  position:absolute;z-index:4;top:0;right:0;left:0;height:40px;display:flex;align-items:center;gap:8px;
-  padding:0 14px;border-bottom:1px solid rgba(242,246,239,.14);
+  position:absolute;z-index:4;top:0;right:0;left:0;min-height:40px;display:flex;align-items:center;gap:8px;
+  padding:5px 14px;border-bottom:1px solid rgba(242,246,239,.14);
   background:linear-gradient(180deg,rgba(255,255,255,.05),transparent);
 }
 .bb-title{
@@ -760,7 +760,7 @@ p{margin:0}
 .bb-count{font-family:var(--kufi);font-size:10.5px;color:rgba(242,247,238,.62);white-space:nowrap}
 
 /* الرسم */
-.bb-fig{position:absolute;z-index:2;top:58px;right:12px;left:12px;height:34%;min-height:110px;max-height:240px;overflow:visible}
+.bb-fig{position:absolute;z-index:2;top:66px;right:12px;left:12px;height:34%;min-height:110px;max-height:240px;overflow:visible}
 .bb-fig svg{width:100%;height:100%;display:block;overflow:visible}
 .bb-fig text{font-family:var(--naskh);font-weight:700}
 
@@ -776,11 +776,14 @@ p{margin:0}
 }
 .bb-text .ln{display:block;opacity:0;max-height:0;overflow:hidden;will-change:clip-path,opacity;width:100%;transition:max-height .34s ease,opacity .26s ease}
 .bb-text{display:flex;flex-direction:column;justify-content:center}
-.bb-text{top:calc(34% + 66px)}
+.bb-text{top:calc(34% + 74px)}
 /* الخطوة اللي مفيهاش رسم: السبورة كلها للنص */
-.bb-surface.no-fig .bb-text{top:58px;font-size:17px;line-height:2.05}
+.bb-surface.no-fig .bb-text{top:66px;font-size:17px;line-height:2.05}
 .bb-surface.no-fig .bb-fig{display:none}
 .bb-surface.no-fig .bbl{display:none}
+/* خطوة فيها لافتة بس (مفيش شكل): شريط ٦٤px والنص تحته */
+.bb-surface.label-only .bb-fig{height:64px}
+.bb-surface.label-only .bb-text{top:calc(66px + 74px)}
 .bbl.ltr{white-space:nowrap}
 .bb-text .ln.on{opacity:1;max-height:130px;animation:bbWrite .42s cubic-bezier(.25,.8,.35,1) both}
 @keyframes bbWrite{
@@ -3454,11 +3457,17 @@ function bbRenderStep(i) {
   fig.innerHTML = bbFigure(st);
   bbClampLabels(fig);
   bbShortState();
-  var only = (st.draw && st.draw.length) ? st.draw.every(function (d) { return d.op === 'text'; }) : true;
+  var hasShape = (st.draw || []).some(function (d) { return d.op !== 'text'; });
+  var hasLabel = (st.draw || []).some(function (d) { return d.op === 'text' && d.label; });
+  var only  = !hasShape;                  /* خطوة نصية (مفيش شكل) */
+  var empty = !hasShape && !hasLabel;     /* خطوة فاضية تمامًا */
   fig.style.display = (st.draw && st.draw.length) ? '' : 'none';
   fig.style.height = only ? '58px' : '';
   var surfEl = bbEl('bbSurface');
-  if (surfEl) surfEl.classList.toggle('no-fig', !!only);
+  if (surfEl) {
+    surfEl.classList.toggle('no-fig', !!empty);
+    surfEl.classList.toggle('label-only', !!only && !empty);
+  }
   txt.style.top = '';
   if (cnt) cnt.textContent = 'خطوة ' + arNum(i + 1) + ' من ' + arNum(BB.steps.length);
   BB.pages = bbPaginate(st.say || '', txt);
@@ -3487,6 +3496,9 @@ function bbShowPage(first) {
   txt.style.animation = first ? 'none' : 'bbPage .34s ease both';
   var pg = bbEl('bbPage');
   if (pg) pg.textContent = BB.pages.length > 1 ? ('لوح ' + arNum(BB.page + 1) + ' من ' + arNum(BB.pages.length)) : '';
+  /* السبورة ما تبقاش فاضية: أول سطر يظهر فورًا مع بداية اللوح */
+  var l0 = txt.querySelector('.ln');
+  if (l0 && !l0.classList.contains('on')) { l0.classList.add('on'); if (BB.shown < 1) BB.shown = 1; }
 }
 
 function bbReveal(n) {
