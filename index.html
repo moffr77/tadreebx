@@ -746,21 +746,21 @@ p{margin:0}
 }
 
 .bb-top{
-  position:absolute;z-index:4;top:0;right:0;left:0;min-height:40px;display:flex;align-items:center;gap:8px;
-  padding:5px 14px;border-bottom:1px solid rgba(242,246,239,.14);
+  position:absolute;z-index:4;top:0;right:0;left:0;min-height:66px;display:flex;align-items:flex-start;gap:8px;
+  padding:6px 14px;border-bottom:1px solid rgba(242,246,239,.14);
   background:linear-gradient(180deg,rgba(255,255,255,.05),transparent);
 }
 .bb-title{
   flex:1;font-family:var(--kufi);font-weight:700;font-size:13.5px;color:#f2f7ee;
   /* سطرين بدل القص: أطول عنوان في المنهج لازم يبان كامل حتى مع وسم الصوت الطويل */
-  white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
-  line-height:1.35;word-break:break-word;
+  white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
+  line-height:1.32;word-break:break-word;
   text-shadow:0 0 1px rgba(255,255,255,.5),0 1px 2px rgba(0,0,0,.55);
 }
-.bb-count{font-family:var(--kufi);font-size:10.5px;color:rgba(242,247,238,.62);white-space:nowrap}
+.bb-count{font-family:var(--kufi);font-size:10.5px;color:rgba(242,247,238,.62);white-space:nowrap;margin-top:2px}
 
 /* الرسم */
-.bb-fig{position:absolute;z-index:2;top:66px;right:12px;left:12px;height:34%;min-height:110px;max-height:240px;overflow:visible}
+.bb-fig{position:absolute;z-index:2;top:76px;right:12px;left:12px;height:34%;min-height:110px;max-height:240px;overflow:visible}
 .bb-fig svg{width:100%;height:100%;display:block;overflow:visible}
 .bb-fig text{font-family:var(--naskh);font-weight:700}
 
@@ -776,14 +776,14 @@ p{margin:0}
 }
 .bb-text .ln{display:block;opacity:0;max-height:0;overflow:hidden;will-change:clip-path,opacity;width:100%;transition:max-height .34s ease,opacity .26s ease}
 .bb-text{display:flex;flex-direction:column;justify-content:center}
-.bb-text{top:calc(34% + 74px)}
+.bb-text{top:calc(34% + 84px)}
 /* الخطوة اللي مفيهاش رسم: السبورة كلها للنص */
-.bb-surface.no-fig .bb-text{top:66px;font-size:17px;line-height:2.05}
+.bb-surface.no-fig .bb-text{top:76px;font-size:17px;line-height:2.05}
 .bb-surface.no-fig .bb-fig{display:none}
 .bb-surface.no-fig .bbl{display:none}
 /* خطوة فيها لافتة بس (مفيش شكل): شريط ٦٤px والنص تحته */
 .bb-surface.label-only .bb-fig{height:64px}
-.bb-surface.label-only .bb-text{top:calc(66px + 74px)}
+.bb-surface.label-only .bb-text{top:calc(76px + 74px)}
 .bbl.ltr{white-space:nowrap}
 .bb-text .ln.on{opacity:1;max-height:130px;animation:bbWrite .42s cubic-bezier(.25,.8,.35,1) both}
 @keyframes bbWrite{
@@ -1050,6 +1050,9 @@ p{margin:0}
 /* quiz bank: correct/wrong visible by color */
 .btn.ok{border-color:#22C55E !important;background:rgba(34,197,94,.14) !important}
 .btn.bad{border-color:#EF4444 !important;background:rgba(239,68,68,.14) !important;opacity:.85}
+
+/* عنوان هيدر الصفحة: سطرين بحد أقصى، ولو لسه طويل الـJS بيقصّر بالكلمة من غير «...» */
+.topbar h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip;line-height:1.35}
 
 /* ============================================================
    شاشات قصيرة (≤٧٠٠px ارتفاع): كروم الدرس بيتقلّص والمساحة تكسب للسبورة.
@@ -2029,11 +2032,37 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
     if (!opts.keepScroll) window.scrollTo(0, 0);
     if (opts.after) opts.after();
     bindGo();
+    fitTopbar();
     if (!storageOK) {
       var b = document.getElementById('storageBanner');
       if (b) b.hidden = false;
     }
   }
+  /* عنوان الهيدر: سطرين كحد أقصى، ولو لسه طويل نقصّره بالكلمة من غير «...».
+     الاسم الكامل بيفضل في قائمة الدروس. */
+  function fitTopbar() {
+    var el = app.querySelector('.topbar h1');
+    if (!el) return;
+    var sub = el.querySelector('.sub');
+    var full = el.getAttribute('data-full');
+    if (!full) { full = el.textContent; el.setAttribute('data-full', full); }
+    var name = full;
+    if (sub) name = full.slice(0, full.length - sub.textContent.length).trim();
+    var ws = name.split(/\s+/).filter(Boolean), guard = 0;
+    var lh = parseFloat(getComputedStyle(el).lineHeight) || 22;
+    var max = lh * 2 + 2;
+    var apply = function (txt) {
+      el.innerHTML = h(txt) + (sub ? '<span class="sub">' + h(sub.textContent) + '</span>' : '');
+    };
+    el.style.webkitLineClamp = 'unset';
+    apply(name);
+    while (el.scrollHeight > max && ws.length > 2 && guard++ < 24) {
+      ws.pop();
+      apply(ws.join(' '));
+    }
+    el.style.webkitLineClamp = '';
+  }
+
   function navBar(active) {
     var items = [
       { id: 'home', label: 'الرئيسية', ico: 'home', hash: '#/home' },
@@ -3271,7 +3300,7 @@ function boardHtml(l) {
   return '<div class="bbwrap">' +
     '<div class="bb-frame">' +
       '<div class="bb-surface" id="bbSurface">' +
-        '<div class="bb-top"><span class="bb-title" id="bbTitle">' + h(l.title || '') + '</span>' +
+        '<div class="bb-top"><span class="bb-title" id="bbTitle" data-full="' + h(l.title || '') + '">' + h(l.title || '') + '</span>' +
           '<span class="bb-count" id="bbCount">خطوة ١ من ' + arNum(steps.length) + '</span>' +
           '<span class="bb-state" id="bbState">' + (AUDIO_READY ? 'بيتشرح بالصوت' : 'الشرح مكتوب') + '</span></div>' +
         '<div class="bb-fig" id="bbFig"></div>' +
@@ -3413,6 +3442,24 @@ function bbShortState() {
 
 /* ارتفاع السبورة = اللي فاضل من الشاشة فعلًا: بنقيس مكان السطح وبنطرح الشريط
    اللي تحته وشريط التنقل. مفيش رقم سحري، فأي تصغير في الكروم بيدخل جوه السبورة لوحده. */
+/* عنوان الدرس: ٣ سطور كحد أقصى. لو لسه مش داخل، نقصّر من الآخر كلمة كلمة
+   لحد ما يدخل — من غير «...» أبدًا. الاسم الكامل بيفضل في قائمة الدروس. */
+function bbFitTitle() {
+  var el = bbEl('bbTitle');
+  if (!el) return;
+  var full = el.getAttribute('data-full') || el.textContent || '';
+  var ws = full.split(/\s+/).filter(Boolean), guard = 0;
+  el.style.webkitLineClamp = 'unset';
+  var lh = parseFloat(getComputedStyle(el).lineHeight) || 18;
+  var max = lh * 3 + 2;
+  el.textContent = full;
+  while (el.scrollHeight > max && ws.length > 2 && guard++ < 24) {
+    ws.pop();
+    el.textContent = ws.join(' ');
+  }
+  el.style.webkitLineClamp = '';
+}
+
 function bbFit() {
   var surf = bbEl('bbSurface'), wrap = document.querySelector('.bbwrap');
   if (!surf || !wrap) return;
@@ -3454,6 +3501,7 @@ function bbRenderStep(i) {
   var fig = bbEl('bbFig'), txt = bbEl('bbText'), cnt = bbEl('bbCount');
   if (!fig || !txt) { BB.dead = true; return; }
   bbFit();
+  bbFitTitle();
   fig.innerHTML = bbFigure(st);
   bbClampLabels(fig);
   bbShortState();
