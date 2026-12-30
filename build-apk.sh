@@ -10,7 +10,7 @@ set -euo pipefail
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 WORK_DIR="${APK_WORK_DIR:-/tmp/apk}"
 TOOLCHAIN="${ANDROID_TOOLCHAIN_DIR:-/tmp/android}"
-VARIANT="${APK_VARIANT:-debug}"          # debug | release
+VARIANT="${APK_VARIANT:-release}"        # release (افتراضي، نفس اللي بينزل للطالب) | debug
 CONTENT="${TX_CONTENT:-/downloads/tx/export/pkg_full}"
 QUESTIONS_DIR="${TX_QUESTIONS_DIR:-/tmp/qbank}"
 OUT_APK="${APK_OUT:-$REPO_DIR/out/TadreebX.apk}"
