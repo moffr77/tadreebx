@@ -3268,17 +3268,19 @@ function bbFigure(st) {
     }
     body += t;
     if (d.label && d.op !== 'text') {
-      var la = d.labelAt || [(d.x || d.cx || 0.5), (d.y || d.cy || 0.1) - 0.06];
-      labels.push({ x: la[0], y: la[1], txt: d.label, col: col, big: false });
+      var la = d.labelAt, mid = false;
+      if (!la && d.op === 'rect') { la = [(d.x || 0) + (d.w || 0) / 2, (d.y || 0) + (d.h || 0) / 2]; mid = true; }
+      if (!la) la = [(d.x || d.cx || 0.5), (d.y || d.cy || 0.1) - 0.06];
+      labels.push({ x: la[0], y: la[1], txt: d.label, col: col, big: false, mid: mid });
     }
   });
   var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-hidden="true">' +
-    '<defs><filter id="bbRough" filterUnits="userSpaceOnUse" x="0" y="0" width="300" height="110">' +
+    '<defs><filter id="bbRough" filterUnits="userSpaceOnUse" x="-60" y="-22" width="420" height="154">' +
     '<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="9" result="n"/>' +
     '<feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>' +
     '</filter></defs><g filter="url(#bbRough)">' + body + '</g></svg>';
   var lab = labels.map(function (L) {
-    var ty = (L.y < 0.12) ? '2px' : 'calc(-100% - 2px)';
+    var ty = L.mid ? '-50%' : ((L.y < 0.12) ? '2px' : 'calc(-100% - 2px)');
     var B = bbBidi(L.txt);
     return '<span class="bbl' + (L.big ? ' big' : '') + (B.ltr ? ' ltr' : '') + '" dir="' + (B.ltr ? 'ltr' : 'rtl') +
       '" style="right:' + ((1 - L.x) * 100).toFixed(2) + '%;top:' + (L.y * 100).toFixed(2) + '%;color:' + L.col +
