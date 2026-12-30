@@ -34,6 +34,18 @@ WEB_DIR="$(ls -dt "$REPO_DIR"/dist.new.* 2>/dev/null | head -1)"
 [ -n "$WEB_DIR" ] || die "مفيش مخرج بناء ويب (dist.new.*)"
 log "✓ الويب: $WEB_DIR"
 
+# ٢ب) مزامنة Capacitor: بتولّد ملفات الكوردوفا (cordova.variables.gradle) وبتحدّث webDir
+log "• cap sync…"
+python3 - "$REPO_DIR/capacitor.config.json" "$(basename "$WEB_DIR")" <<'PYEOF'
+import json,sys
+p,name=sys.argv[1],sys.argv[2]
+c=json.load(open(p,encoding='utf-8'))
+c['webDir']=name
+json.dump(c,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+PYEOF
+( cd "$REPO_DIR" && npx --no-install cap sync android > "$WORK_DIR/cap-sync.log" 2>&1 ) || { tail -5 "$WORK_DIR/cap-sync.log" >&2; die "cap sync فشل"; }
+log "✓ cap sync"
+
 # ٣) نسخ المشروع لـ/tmp (القرص المحلي) — مش على /workspace
 log "• بنقل مشروع الأندرويد لـ$WORK_DIR"
 rm -rf "$WORK_DIR/android"
