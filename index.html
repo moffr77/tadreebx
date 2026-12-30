@@ -5974,6 +5974,17 @@ checkStorage();
   if (Date.now() > s.deadline) { submitSession(); render(); }
 })();
 
+
+/* ---------- الأوفلاين: تسجيل service worker ----------
+   بيخلي التطبيق يفتح من غير نت بعد أول زيارة. فشل التسجيل مايوقفش التطبيق. */
+(function () {
+  if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return;
+  if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+})();
+
 })();
 
 </script>
