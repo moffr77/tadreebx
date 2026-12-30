@@ -2036,7 +2036,9 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
       case 'subjects': return screenSubjects();
       case 'subject': return screenSubject(route.a);
       case 'lesson': return screenLesson(route.a, route.b);
-      case 'quiz': return screenQuiz(route.a);
+      /* #/quiz/<lesson> كان مسار ميت: الدالة مش موجودة والراوت بيرمي ReferenceError.
+         بنحوّله لكويز الدرس الحقيقي بدل ما الشاشة تفضل على اللي قبلها. */
+      case 'quiz': return go('#/lesson/' + route.a + '/quiz');
       case 'exam': return screenExam(route.a);
       case 'qbank': return screenQuizBank(route.a, route.b);
       case 'progress': return screenProgress();
