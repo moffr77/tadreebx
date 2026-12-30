@@ -4788,6 +4788,12 @@ function screenExam(sid) {
   if (!s || allIds().indexOf(sid) < 0) return replaceTo('#/tests');
   var sess = state.session;
   var active = sess && sess.kind === 'exam' && sess.sid === sid;
+  /* البنك الجديد (exams-<code>.json): امتحانات درس/وحدة/ترم/منهج.
+     الشاشة القديمة كانت بتحسب عدد الأسئلة من كويزات الدروس المخفية فبتطلع «٠ سؤال». */
+  if (!active && window.TXContent && typeof examSetupSheet === 'function' && !(window.HIDDEN && HIDDEN.exams)) {
+    screenTests();
+    return examSetupSheet(sid);
+  }
   var body;
 
   if (active && !sess.submitted) {
