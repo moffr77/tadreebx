@@ -1436,7 +1436,7 @@ window.TX_DATA = {
       var opts = (q.options || []).map(function (x) { return String(x == null ? '' : x).trim(); });
       if (opts.length !== 4) { QUIZ_DROP.opt4++; return; }
       if (q.a == null || q.a === '' || q.a < 0 || q.a > 3) { QUIZ_DROP.answer++; return; }
-      if (!l.authored && !((q.chunk || {}).page)) { QUIZ_DROP.chunk++; return; }
+      if (!l.authored && !q.verified && !((q.chunk || {}).page)) { QUIZ_DROP.chunk++; return; }
       if (opts.some(function (x) { return !x; })) { QUIZ_DROP.empty++; return; }
       if (new Set(opts).size !== opts.length) { QUIZ_DROP.dup++; return; }
       if (!String(q.q || '').trim()) { QUIZ_DROP.empty++; return; }
@@ -4969,7 +4969,7 @@ function examSetupSheet(sid) {
       /* لو الحقل فيه كود المادة بدل اسم وحدة، منعرضهوش للطالب */
       if (nm === sid || nm === (s.code || '') || nm === s.name) nm = '';
       row('unit' + i, 'list', no ? ('امتحان الوحدة ' + arNum(no) + (nm ? ' — ' + nm : '')) : ('امتحان وحدة ' + arNum(i + 1) + (nm ? ' — ' + nm : '')),
-        u.questions.length + ' سؤال · ' + (u.lessons || []).length + ' درس',
+        u.questions.length + ' سؤال' + (((u.lessons || []).length) ? (' · ' + (u.lessons || []).length + ' درس') : ''),
         u.questions.map(examQuestion), u.unit, EXAM_NEED.unit);
     });
     termExams.forEach(function (t) {
