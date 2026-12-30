@@ -3852,12 +3852,12 @@ function bbMount(l, mode) {
       b.classList.add('on'); b.setAttribute('aria-selected', 'true');
       if (spMenu) spMenu.hidden = true;
       if (spBtn) spBtn.setAttribute('aria-expanded', 'false');
-      paintSpeed();
       var now = Date.now();
       var el = Math.max(0, (now - BB.t0) * (BB.speed || 1));
       BB.speed = parseFloat(b.getAttribute('data-speed')) || 1;
       BB.t0 = now - el / BB.speed;
       if (BB.audio) { try { BB.audio.playbackRate = BB.speed; } catch (e) {} }
+      paintSpeed();
     };
   });
   if (BB.raf) cancelAnimationFrame(BB.raf);
