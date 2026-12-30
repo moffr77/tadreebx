@@ -1,0 +1,742 @@
+{
+ "english": {
+  "Social Media and Self-Image": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Exploring Modern Lifestyles": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Whose Responsibility Is It?‎": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Understanding Mental Health": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Leisure Time": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Creative Arts as Leisure Activities": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Sport and Physical Activity as Leisure": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Not Exactly a Relaxing Day": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Sites of Memory": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "The Museum as a Storyteller": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "The Viral Past": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Social Media and Historical Events": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Food Waste": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Beyond the Brand": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Digital Consumption": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Black Friday and Sales Culture": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "The Climate Crisis": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Renewable Energy - Powering a Sustainable Future": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Greening Projects in Egypt": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "Individual and Collective Actions": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  }
+ },
+ "chemistry": {
+  "تغيرات الحالة": {
+   "appLesson": "chem1-1-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "اتزان السائل والبخار وضغط البخار": {
+   "appLesson": "chem1-2-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "مخطط الطور": {
+   "appLesson": "chem1-3-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "قوانين الغازات": {
+   "appLesson": "chem1-4-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "معادلة الغاز المثالي": {
+   "appLesson": "chem1-5-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الضغط الكلي والضغط الجزئي": {
+   "appLesson": "chem1-6-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الغاز المثالي والغاز الحقيقي": {
+   "appLesson": "chem1-7-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "خصائص المحاليل": {
+   "appLesson": "chem1-8-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "ارتفاع درجة الغليان وانخفاض درجة التجمد": {
+   "appLesson": "chem1-9-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الضغط الأسموزي": {
+   "appLesson": "chem1-10-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الغرويات": {
+   "appLesson": "chem1-11-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "بنية البلورات الفلزية": {
+   "appLesson": "chem1-12-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "بنية البلورات الأيونية": {
+   "appLesson": "chem1-13-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "التفاعلات الكيميائية وتغيرات الإنثالبي": {
+   "appLesson": "chem1-1-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "قانون هس": {
+   "appLesson": "chem1-2-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الخلية الكهروكيميائية (١) خلية دانيال": {
+   "appLesson": "chem1-3-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الخلية الكهروكيميائية (٢) خلايا متنوعة": {
+   "appLesson": "chem1-4-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "التفاعلات عند الأقطاب الكهربائية (١)": {
+   "appLesson": "chem1-5-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "التحليل الكهربائي (٢) كمية الكهرباء": {
+   "appLesson": "chem1-6-2",
+   "score": 0.95,
+   "how": "auto"
+  },
+  "سرعة التفاعل": {
+   "appLesson": "chem1-7-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "العوامل المؤثرة في سرعة التفاعل": {
+   "appLesson": "chem1-8-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الاتزان الكيميائي": {
+   "appLesson": "chem1-9-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "مبدأ لوشاتيليه": {
+   "appLesson": "chem1-10-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الاتزان الأيوني": {
+   "appLesson": "chem1-11-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الأملاح والمحاليل المائية": {
+   "appLesson": "chem1-12-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "حاصل الإذابة": {
+   "appLesson": "chem1-13-2",
+   "score": 1.0,
+   "how": "auto"
+  }
+ },
+ "psych": {
+  "من الفلسفة إلى المعمل — كيف نشأ علم النفس؟": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أنت لست مجرد رد فعل — سر المثير والاستجابة": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "علم النفس في حياتك — أكثر مما تتخيل": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "كيف يفكر عالم النفس؟": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "كيف يبدأ السلوك؟ — الأسس البيولوجية والمعرفية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "لماذا أرى الأشياء بطريقتي؟ — أسرار الانتباه والإدراك": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "كيف نتعلم ونحتفظ بالمعلومات؟": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "كيف نفكر ونتخذ قراراتنا؟": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "من الطفولة إلى المراهقة — كيف أتغيّر؟": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "المراهقة وتكوين الهوية (من أنا؟)": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الانفعالات وتنظيمها (كيف أفهم مشاعري؟)": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "مهارات الحياة والتكيف النفسي": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  }
+ },
+ "physics": {
+  "متجهات السرعة والسرعة النسبية": {
+   "appLesson": "phys1-1-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "حركة المقذوفات الأفقية": {
+   "appLesson": "phys1-1-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "حركة المقذوفات بزاوية": {
+   "appLesson": "phys1-1-3",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "عزم القوة": {
+   "appLesson": "phys1-1-4",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "اتزان القوى": {
+   "appLesson": "phys1-1-5",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "القدرة والكفاءة": {
+   "appLesson": "phys1-1-6",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "كمية التحرك والدفع": {
+   "appLesson": "phys1-1-7",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "حفظ كمية الحركة": {
+   "appLesson": "phys1-1-8",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "كمية التحرك والطاقة الميكانيكية": {
+   "appLesson": "phys1-1-9",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الحركة الدائرية المنتظمة والقوة المركزية": {
+   "appLesson": "phys1-1-10",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الحركة الدائرية: الأفقية والرأسية": {
+   "appLesson": "phys1-1-11",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "قوانين كبلر والجاذبية الكونية": {
+   "appLesson": "phys1-1-12",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الحركة التوافقية البسيطة": {
+   "appLesson": "phys1-2-1",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "البندول الزنبركي": {
+   "appLesson": "phys1-2-2",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "البندول البسيط": {
+   "appLesson": "phys1-2-3",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "الموجات الجيبية": {
+   "appLesson": "phys1-2-4",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "تداخل الموجات والموجات الموقوفة": {
+   "appLesson": "phys1-2-5",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "انكسار الموجات": {
+   "appLesson": "phys1-2-6",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "تداخل موجات الصوت": {
+   "appLesson": "phys1-2-7",
+   "score": 0.79,
+   "how": "auto"
+  },
+  "تأثير دوبلر": {
+   "appLesson": "phys1-2-8",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "انكسار الضوء والانعكاس الكلي الداخلي": {
+   "appLesson": "phys1-2-9",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "العدسات والصور": {
+   "appLesson": "phys1-2-10",
+   "score": 1.0,
+   "how": "auto"
+  },
+  "تجربة الشق المزدوج ليونج": {
+   "appLesson": "phys1-2-11",
+   "score": 1.0,
+   "how": "auto"
+  }
+ },
+ "math": {
+  "نظرية ذات الحدين": {
+   "appLesson": "math1-1-1",
+   "score": null,
+   "how": "manual"
+  },
+  "نظرية متعددة الحدود": {
+   "appLesson": "math1-1-1",
+   "score": null,
+   "how": "manual"
+  },
+  "تطبيقات نظرية ذات الحدين": {
+   "appLesson": "math1-1-1",
+   "score": null,
+   "how": "manual"
+  },
+  "قسمة كثيرات الحدود وخارج القسمة والباقي": {
+   "appLesson": "math1-1-2",
+   "score": null,
+   "how": "manual"
+  },
+  "ضرب وقسمة المقادير النسبية": {
+   "appLesson": null,
+   "score": null,
+   "how": "manual"
+  },
+  "جمع وطرح المقادير النسبية والكسور المركبة": {
+   "appLesson": null,
+   "score": null,
+   "how": "manual"
+  },
+  "المتطابقات وإثباتها": {
+   "appLesson": "math1-1-4",
+   "score": null,
+   "how": "manual"
+  },
+  "المتتابعات والمتتابعة الحسابية": {
+   "appLesson": "math1-2-6",
+   "score": null,
+   "how": "manual"
+  },
+  "المتتابعة الهندسية ومجموعها": {
+   "appLesson": "math1-2-7",
+   "score": null,
+   "how": "manual"
+  },
+  "متتابعات الفروق والتجميع وعلاقات التكرار": {
+   "appLesson": "math1-2-8",
+   "score": null,
+   "how": "manual"
+  }
+ },
+ "coding": {
+  "تطور تكنولوجيا المعلومات والتحول الاجتماعي": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "كيف يعمل الذكاء الاصطناعي": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الذكاء الاصطناعي وتطبيقاته": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "تقنيات الأمن السيبراني": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "تصميم أمان الشبكات": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الاستجابة للحوادث وإدارة المخاطر": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "البنية العامة لتطبيقات الويب": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "طرق اتصال تطبيقات الويب": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أساسيات تقنية الواجهة الأمامية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أنواع الوسائط وخصائصها": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "تصميم المعلومات وتجربة المستخدم": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "طرق تقييم المواقع": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "عملية تحسين الموقع واختبار A/B": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  }
+ },
+ "accounting": {
+  "طبيعة المحاسبة ومستخدمو المعلومات المحاسبية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "المفاهيم والمبادئ المحاسبية والمعادلة المحاسبية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "قاعدة القيد المزدوج وتحليل العمليات": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "دفتر الأستاذ والترحيل والأرصدة": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "دفتر اليومية العامة وتسجيل العمليات": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الدفاتر المساعدة والرقابة الداخلية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "إعداد ميزان المراجعة": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أنواع الأخطاء المحاسبية وتصحيحها": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الحسابات الختامية وقائمة الدخل": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "قائمة المركز المالي للمنشأة الفردية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  }
+ },
+ "business": {
+  "مفهوم الأعمال وأهميتها": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "غايات منظمات الأعمال": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أشكال منظمات الأعمال وملكيتها": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أنواع المنظمات بحسب النشاط والهدف": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أهداف منظمات الأعمال": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "أصحاب المصلحة وتوازن المصالح": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "البيئة الداخلية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "البيئة الخارجية وتحليل SWOT": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "وظائف الإدارة": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "القيادة وأنماطها والدافعية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  }
+ },
+ "history": {
+  "بناء الدولة المصرية": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الدولة المصرية القديمة ومقاومة الاحتلال": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "التحولات الكبرى في مصر (العصر الوسيط)": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "التحولات الكبرى في مصر (العصر الحديث)": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "سياسات الاحتلال بمصر في العصر الحديث": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "صمود الشعب المصري ومقاومة الاحتلال": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "ثورة ٢٣ يوليو ١٩٥٢ والتحولات الكبرى في مصر": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "الهوية الوطنية في مواجهة الاستعمار الجديد": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  },
+  "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي": {
+   "appLesson": null,
+   "score": null,
+   "how": "bank-only"
+  }
+ },
+ "arabic": {
+  "نص معلوماتي — العلم بين القانون والضمير": {
+   "appLesson": "ar1-1-1",
+   "score": 0.95,
+   "how": "auto"
+  },
+  "نص أدبي — الخلق جوهر الفضيلة": {
+   "appLesson": "ar1-1-2",
+   "score": 0.95,
+   "how": "auto"
+  },
+  "النحو — الأسماء الخمسة وكان وأخواتها": {
+   "appLesson": null,
+   "score": 0.52,
+   "how": "auto"
+  },
+  "نص معلوماتي — التقنية وصناعة الرأي العام": {
+   "appLesson": "ar1-2-1",
+   "score": 0.95,
+   "how": "auto"
+  },
+  "الاستماع والتعبير — الهوية الرقمية وقرار في صمت": {
+   "appLesson": null,
+   "score": 0.5,
+   "how": "auto"
+  },
+  "النحو والبلاغة — أدوات الربط والأسلوب الخبري والإنشائي": {
+   "appLesson": null,
+   "score": 0.49,
+   "how": "auto"
+  },
+  "نص معلوماتي — حقوق الإنسان بين العالمية والخصوصية": {
+   "appLesson": "ar1-3-1",
+   "score": 0.95,
+   "how": "auto"
+  },
+  "النحو — البدل والمعطوف": {
+   "appLesson": null,
+   "score": 0.5,
+   "how": "auto"
+  },
+  "البلاغة والتعبير — تقديم المفعول والاستهلال والمقالة": {
+   "appLesson": null,
+   "score": 0.55,
+   "how": "auto"
+  }
+ }
+}

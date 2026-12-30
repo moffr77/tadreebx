@@ -2,7 +2,8 @@ import fs from 'fs';
 import { execSync } from 'child_process';
 import path from 'path';
 
-const ROOT = '/workspace/tadreebx';
+import { fileURLToPath } from 'url';
+const ROOT = process.env.TX_ROOT || path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, 'src');
 const PROJ = path.join(ROOT, 'tadreebx');
 const STAMP = Date.now();
