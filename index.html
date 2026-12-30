@@ -2348,7 +2348,7 @@ function screenSubjects() {
     var s = subj(id);
     return '<div class="pick locked" aria-checked="true">' +
       '<span class="badge-sq" style="background:' + s.color + '">' + h(s.icon) + '</span>' +
-      '<span class="pk-t"><b>' + h(s.name) + '</b><span>مادة مشتركة · ' + lessonsWord(lessonsOf(id).length) + '</span></span>' +
+      '<span class="pk-t"><b>' + h(s.name) + '</b><span>مادة مشتركة · ' + lessonsWord(catCount(id)) + '</span></span>' +
       '<span class="radio">' + icon('check') + '</span></div>';
   }).join('');
 
@@ -2356,7 +2356,7 @@ function screenSubjects() {
     var s = subj(id);
     return '<button type="button" class="pick" role="radio" aria-checked="' + (chosen === id ? 'true' : 'false') + '" data-spec="' + id + '">' +
       '<span class="badge-sq" style="background:' + s.color + '">' + h(s.icon) + '</span>' +
-      '<span class="pk-t"><b>' + h(s.name) + '</b><span>' + lessonsWord(lessonsOf(id).length) + ' · ' + h(p.name) + '</span></span>' +
+      '<span class="pk-t"><b>' + h(s.name) + '</b><span>' + lessonsWord(catCount(id)) + ' · ' + h(p.name) + '</span></span>' +
       '<span class="radio">' + icon('check') + '</span></button>';
   }).join('');
 
