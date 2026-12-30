@@ -3268,12 +3268,17 @@ function bbFigure(st) {
     }
     body += t;
     if (d.label && d.op !== 'text') {
-      var la = d.labelAt, mid = false;
-      /* لافتة المستطيل: لو labelAt واقع جوه حدود الصندوق، اتجاهله ووسّط اللافتة؛ لو بره الصندوق، بنحترمه */
+      var la = d.labelAt, mid = false, gap = null;
+      /* لافتة المستطيل: labelAt جوه الصندوق → تتوسّط. بره الصندوق → يتحترم مع فراغ ٦px عن حد الصندوق */
       if (la && d.op === 'rect' && la[1] >= (d.y || 0) - 1e-9 && la[1] <= (d.y || 0) + (d.h || 0) + 1e-9) la = null;
       if (!la && d.op === 'rect') { la = [(d.x || 0) + (d.w || 0) / 2, (d.y || 0) + (d.h || 0) / 2]; mid = true; }
       if (!la) la = [(d.x || d.cx || 0.5), (d.y || d.cy || 0.1) - 0.06];
-      labels.push({ x: la[0], y: la[1], txt: d.label, col: col, big: false, mid: mid });
+      if (d.op === 'rect' && !mid) {
+        var bt = (d.y || 0) * H, bb2 = ((d.y || 0) + (d.h || 0)) * H, ap = la[1] * H;
+        if (ap <= bt) gap = 'calc(-100% + ' + (bt - 6 - ap).toFixed(1) + 'px)';
+        else if (ap >= bb2) gap = (bb2 + 6 - ap).toFixed(1) + 'px';
+      }
+      labels.push({ x: la[0], y: la[1], txt: d.label, col: col, big: false, mid: mid, gap: gap });
     }
   });
   var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-hidden="true">' +
@@ -3282,7 +3287,7 @@ function bbFigure(st) {
     '<feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>' +
     '</filter></defs><g filter="url(#bbRough)">' + body + '</g></svg>';
   var lab = labels.map(function (L) {
-    var ty = L.mid ? '-50%' : ((L.y < 0.12) ? '2px' : 'calc(-100% - 2px)');
+    var ty = L.mid ? '-50%' : (L.gap || ((L.y < 0.12) ? '2px' : 'calc(-100% - 2px)'));
     var B = bbBidi(L.txt);
     return '<span class="bbl' + (L.big ? ' big' : '') + (B.ltr ? ' ltr' : '') + '" dir="' + (B.ltr ? 'ltr' : 'rtl') +
       '" style="right:' + ((1 - L.x) * 100).toFixed(2) + '%;top:' + (L.y * 100).toFixed(2) + '%;color:' + L.col +
