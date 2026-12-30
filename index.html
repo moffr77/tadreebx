@@ -3269,6 +3269,8 @@ function bbFigure(st) {
     body += t;
     if (d.label && d.op !== 'text') {
       var la = d.labelAt, mid = false;
+      /* لافتة المستطيل: لو labelAt واقع جوه حدود الصندوق، اتجاهله ووسّط اللافتة؛ لو بره الصندوق، بنحترمه */
+      if (la && d.op === 'rect' && la[1] >= (d.y || 0) - 1e-9 && la[1] <= (d.y || 0) + (d.h || 0) + 1e-9) la = null;
       if (!la && d.op === 'rect') { la = [(d.x || 0) + (d.w || 0) / 2, (d.y || 0) + (d.h || 0) / 2]; mid = true; }
       if (!la) la = [(d.x || d.cx || 0.5), (d.y || d.cy || 0.1) - 0.06];
       labels.push({ x: la[0], y: la[1], txt: d.label, col: col, big: false, mid: mid });
