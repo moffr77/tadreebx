@@ -14,6 +14,9 @@ VARIANT="${APK_VARIANT:-debug}"          # debug | release
 CONTENT="${TX_CONTENT:-/downloads/tx/export/pkg_full}"
 QUESTIONS_DIR="${TX_QUESTIONS_DIR:-/tmp/qbank}"
 OUT_APK="${APK_OUT:-$REPO_DIR/out/TadreebX.apk}"
+# الوضع: slim (افتراضي) = التطبيق والدروس والأسئلة بس، والصور والصوت بيتحمّلوا من الموقع.
+# TX_FULL=1 = كل حاجة جوه الـAPK (حجم كبير ~٢٧٩ ميجا).
+if [ "${TX_FULL:-0}" = "1" ]; then APK_MODE="full"; else APK_MODE="slim"; fi
 
 log() { printf '%s\n' "$*"; }
 die() { printf '✗ %s\n' "$*" >&2; exit 1; }
@@ -53,7 +56,20 @@ mkdir -p "$WORK_DIR"
 cp -r "$REPO_DIR/android" "$WORK_DIR/android" || die "نسخ مشروع الأندرويد فشل"
 mkdir -p "$WORK_DIR/android/app/src/main/assets"
 rm -rf "$WORK_DIR/android/app/src/main/assets/public"
-cp -r "$WEB_DIR" "$WORK_DIR/android/app/src/main/assets/public" || die "نسخ أصول الويب فشل"
+PUB="$WORK_DIR/android/app/src/main/assets/public"
+if [ "$APK_MODE" = "slim" ]; then
+  log "• وضع slim: الصور والصوت مش هيشحنوا جوه الـAPK"
+  mkdir -p "$PUB"
+  ( cd "$WEB_DIR" && tar -cf - --exclude='./data/pages' --exclude='./audio' . ) | ( cd "$PUB" && tar -xf - ) \
+    || die "نسخ أصول الويب (slim) فشل"
+  [ -s "$PUB/index.html" ] || die "index.html مش موجود بعد النسخ — البناء اتوقف"
+  if [ -d "$PUB/data/pages" ] || [ -d "$PUB/audio" ]; then die "slim: لسه فيه صور أو صوت في الأصول"; fi
+  find "$PUB" -type l -delete
+else
+  cp -r "$WEB_DIR" "$PUB" || die "نسخ أصول الويب فشل"
+  [ -s "$PUB/index.html" ] || die "index.html مش موجود بعد النسخ — البناء اتوقف"
+fi
+log "✓ الأصول: $(find "$PUB" -type f | wc -l) ملف · $(du -sh "$PUB" | cut -f1) · وضع $APK_MODE"
 ln -sfn "$REPO_DIR/node_modules" "$WORK_DIR/node_modules"
 
 # ٤) الجرادي (detached: أول تشغيل بينزّل Gradle نفسه)
@@ -76,5 +92,5 @@ SRC_APK="$(find "$WORK_DIR/android/app/build/outputs/apk" -name '*.apk' | head -
 [ -n "$SRC_APK" ] || die "مفيش APK بعد النجاح"
 mkdir -p "$(dirname "$OUT_APK")"
 cp "$SRC_APK" "$OUT_APK"
-log "✓ APK: $OUT_APK ($(stat -c%s "$OUT_APK") بايت)"
+log "✓ APK ($APK_MODE): $OUT_APK ($(stat -c%s "$OUT_APK") بايت)"
 log "  sha256: $(sha256sum "$OUT_APK" | cut -d' ' -f1)"
