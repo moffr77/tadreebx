@@ -1424,6 +1424,28 @@ window.TX_DATA = {
     });
   };
 
+
+  /* فلتر جودة كويز الدرس — نفس شروط verify.mjs في خط الإنتاج:
+     ٤ اختيارات، إجابة موجودة، مقطع بصفحة من الكتاب (غير الدروس المؤلَّفة)،
+     ومفيش اختيارات مكررة ولا اختيار فاضي. اللي يرسب بيتشال من العرض بس. */
+  var QUIZ_DROP = { opt4: 0, answer: 0, chunk: 0, dup: 0, empty: 0, total: 0, kept: 0 };
+  function qbKeep(l) {
+    var src = (l.quiz || []), out = [];
+    src.forEach(function (q) {
+      QUIZ_DROP.total++;
+      var opts = (q.options || []).map(function (x) { return String(x == null ? '' : x).trim(); });
+      if (opts.length !== 4) { QUIZ_DROP.opt4++; return; }
+      if (q.a == null || q.a === '' || q.a < 0 || q.a > 3) { QUIZ_DROP.answer++; return; }
+      if (!l.authored && !((q.chunk || {}).page)) { QUIZ_DROP.chunk++; return; }
+      if (opts.some(function (x) { return !x; })) { QUIZ_DROP.empty++; return; }
+      if (new Set(opts).size !== opts.length) { QUIZ_DROP.dup++; return; }
+      if (!String(q.q || '').trim()) { QUIZ_DROP.empty++; return; }
+      QUIZ_DROP.kept++; out.push(q);
+    });
+    return out;
+  }
+  window.TX_QUIZ_DROP = QUIZ_DROP;
+
   /* ملف درس واحد -> الشكل اللي التطبيق بيرسمه */
   TX.lesson = function (id, code) {
     if (TX._lessons[id]) return Promise.resolve(TX._lessons[id]);
@@ -1441,8 +1463,8 @@ window.TX_DATA = {
         textMode: l.textMode || 'text',
         textRatio: (typeof l.textRatio === 'number' ? l.textRatio : 0),
         board: l.board || null,
-        quiz: ((window.HIDDEN && HIDDEN.lessonQuiz) ? [] : (l.quiz || [])).map(function (q) { return { q: txFixDigits(q.q), options: (q.options || []).map(function (x) { return txFixDigits(x); }), a: q.a, why: txFixDigits(q.why || ''), chunk: q.chunk }; }),
-        asks: ((window.HIDDEN && HIDDEN.lessonQuiz) ? [] : (l.quiz || []).slice(0, 3)).map(function (q) { return q.q; })
+        quiz: qbKeep(l).map(function (q) { return { q: txFixDigits(q.q), options: (q.options || []).map(function (x) { return txFixDigits(x); }), a: q.a, why: txFixDigits(q.why || ''), chunk: q.chunk }; }),
+        asks: qbKeep(l).slice(0, 3).map(function (q) { return q.q; })
       };
       /* البنك الجديد: أسئلة الدرس بتتجمّع من emtehen2 (المربوطة بالدرس) — نفس شاشة الكويز */
       return TX.term2(lesson.subject).then(function (emb) {
@@ -1636,7 +1658,7 @@ window.TX_FIX_DIGITS = txFixDigits;
 var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
                emtehen: true,    /* بنك امتحن نفسك القديم ٤٢٩٣ */
                emtehen2: false,  /* البنك الجديد (الترم التاني) — ده اللي مفتوح */
-               lessonQuiz: true, /* كويزات ملفات الدروس القديمة (٢٣٠) */
+               lessonQuiz: false, /* كويزات الدروس بقت بتعدّي على فلتر جودة وقت التحميل (qbKeep في data.loader.js) */
                exams: false,     /* امتحانات المادة بتتولّد من البنك الجديد */
                gameOldBank: true, /* بنك اللعبة القديم */
                gameNewBank: true  /* اللعبة ببنك مولّد من البنك الجديد وقت البناء */ };
@@ -4930,7 +4952,10 @@ function examSetupSheet(sid) {
 
     var rows = [];
     function row(id, ico, title, sub, qs, label, need) {
-      var enough = qs.length >= (need || 1);
+      /* البوابة ديناميكية: الأقل من (المطلوب، المتاح) — عشان مفيش امتحان يتقفل للأبد
+         لما البنك يبقى أصغر من الحد. لو البنك كبر، البوابة تكبر لوحدها. */
+      var gate = Math.min(need || 1, qs.length || 1);
+      var enough = qs.length > 0 && qs.length >= gate;
       rows.push('<button type="button" class="pick" ' + (enough ? 'data-ex="' + id + '"' : 'disabled style="opacity:.55"') + '>' +
         '<span class="badge-sq soft">' + icon(ico) + '</span>' +
         '<span class="pk-t"><b>' + h(title) + '</b><span>' + h(sub) + '</span></span>' +
@@ -4941,7 +4966,9 @@ function examSetupSheet(sid) {
       if (!u.questions.length) return;
       var nm = String(u.unit || '').replace(/^الوحدة\s*\d+\s*[—-]\s*/, '').trim();
       var no = (String(u.unit || '').match(/\d+/) || [''])[0];
-      row('unit' + i, 'list', no ? ('امتحان الوحدة ' + arNum(no) + (nm ? ' — ' + nm : '')) : ('امتحان ' + nm),
+      /* لو الحقل فيه كود المادة بدل اسم وحدة، منعرضهوش للطالب */
+      if (nm === sid || nm === (s.code || '') || nm === s.name) nm = '';
+      row('unit' + i, 'list', no ? ('امتحان الوحدة ' + arNum(no) + (nm ? ' — ' + nm : '')) : ('امتحان وحدة ' + arNum(i + 1) + (nm ? ' — ' + nm : '')),
         u.questions.length + ' سؤال · ' + (u.lessons || []).length + ' درس',
         u.questions.map(examQuestion), u.unit, EXAM_NEED.unit);
     });
