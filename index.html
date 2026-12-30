@@ -1739,7 +1739,7 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
     });
   }
   /* عزل المقاطع اللي فيها لاتيني أو رموز رياضية بالـ LRI/PDI */
-  var BX = '0-9A-Za-z\u0660-\u0669\u00B2\u00B3\u00B9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF\u2070-\u209F';
+  var BX = '0-9A-Za-z_\u0660-\u0669\u00B2\u00B3\u00B9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF\u2070-\u209F';
   /* الأقواس والرموز الكيميائية جزء من المقام نفسه: Ksp = [Ag⁺] × [Cl⁻] لازم يتقري كوحدة */
   var BXI = BX + '\\[\\]\\(\\)\\{\\}\\u221A\u21CC\u21C4\u2192\u2190\u00B7\\.,:×÷=+\\-−%°\\/ \'\u2019';
   var RUN = new RegExp('[\\[\\(\\{]?[' + BX + '](?:[' + BXI + ']*[' + BX + '%\\]\\)\\}])?\\.?', 'g');
@@ -1750,8 +1750,16 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
   function keepRun(m) {
     return '\u2066' + (m.length <= 18 ? m.replace(/ /g, '\u00A0') : m) + '\u2069';
   }
+  var SUBD = { '0': '\u2080', '1': '\u2081', '2': '\u2082', '3': '\u2083', '4': '\u2084',
+               '5': '\u2085', '6': '\u2086', '7': '\u2087', '8': '\u2088', '9': '\u2089' };
+  /* H_2O => H₂O: الشرطة السفلية كانت بتكسر المقطع لثلاث وحدات فالـRTL بيقلبها */
+  function subs(m) {
+    return m.replace(/_([0-9]+)/g, function (all, d) {
+      return d.split('').map(function (c) { return SUBD[c] || c; }).join('');
+    });
+  }
   function iso(text) {
-    var str = String(text == null ? '' : text);
+    var str = subs(String(text == null ? '' : text));
     /* نص كله لاتيني/رياضي من غير أي حرف عربي: يتعزل كوحدة واحدة باتجاه LTR،
        وإلا الأقواس والحدود بتتقلب (Q − Ksp كانت بتطلع Ksp − Q) */
     if (str && !ARABIC.test(str)) return keepRun(str);
