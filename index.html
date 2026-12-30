@@ -3220,7 +3220,7 @@ function bbColor(c) {
 function bbBidi(t) {
   var s = String(t || '');
   if (!/[\u0600-\u06FF]/.test(s)) return { ltr: true, html: h(s) };
-  var out = '', re = /[A-Za-z0-9\u00B2\u00B3^+*\/=().,%\-]+/g, last = 0, m;
+  var out = '', re = /[A-Za-z0-9\u00B2\u00B3\u00B9\u2070-\u207F\u2080-\u209C\u00B7\u00B0\u00B1\u00D7\u2192\u2190\u21CC\u2261^+*\/=().,%\-]+/g, last = 0, m;
   while ((m = re.exec(s))) {
     out += h(s.slice(last, m.index));
     out += '<bdi dir="ltr">' + h(m[0]) + '</bdi>';
