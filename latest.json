@@ -1,13 +1,13 @@
 {
  "app": "TadreebX",
  "package": "com.tadreebx.app",
- "version": "1.2.0",
- "versionCode": 3,
- "size": 5698986,
- "sha256": "cbc5adc575e9c41ac3ea80bfe0208877a2c6214530b8ec5f8af1655160e68b42",
+ "version": "1.2.1",
+ "versionCode": 4,
+ "size": 5631554,
+ "sha256": "7394e96c1855dd5ad1483088bdc8aa35f52c68617b68046425c52198a8c507a6",
  "url": "https://github.com/moffr77/tadreebx/releases/latest/download/TadreebX.apk",
- "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.2.0",
- "builtAt": "2026-12-30T20:29:00+02:00",
+ "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.2.1",
+ "builtAt": "2026-12-30T23:45:00+02:00",
  "notes": "APK صغير: التطبيق والدروس والأسئلة جوه. الصور والصوت بيتحمّلوا من الموقع أول ما الطالب يفتح المادة. توقيع debug مؤقت للتجربة.",
  "bundled": {
   "lessons": 190,
@@ -21,5 +21,5 @@
   "pages": 3437,
   "mp3": 340
  },
- "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.2.0/TadreebX-1.2.0.apk"
+ "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.2.1/TadreebX-1.2.1.apk"
 }
