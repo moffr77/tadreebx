@@ -1,0 +1,71 @@
+/* ============================================================
+   إصلاحات وكيل المحتوى — مش تنسيقات الواجهة (ملفهم كما هو)
+   ============================================================ */
+
+/* عنوان الدرس في الشريط العلوي: الـline-height كان أضيق من ارتفاع حروف الكوفي
+   فـ overflow:hidden على الـh1 كان بيقص أعلى الحروف على 320px */
+.topbar h1{line-height:1.95;padding-top:1px}
+.topbar h1 .sub,.topbar .sub{line-height:1.7}
+
+/* عارض صفحة الكتاب: الصندوق ياخد نسبة الصورة نفسها بدل ارتفاع الشاشة كامل
+   (كان بيسيب شريط أسود كبير فوق الورقة) */
+.bookview .bv-stage{height:auto;min-height:0;aspect-ratio:3/4}
+
+/* شرائح الفهرس الأفقي: الطرف المقطوع يبان مقصود (تدرّج) + سناب */
+.toc{
+  scroll-snap-type:x proximity;
+  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+  mask-image:linear-gradient(to left,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+}
+.toc button{scroll-snap-align:center}
+
+/* ---- زرار التشغيل على السبورة ما يغطّيش آخر سطر ----
+   كان بيغطي السبورة كلها بطبقة غامقة والنص بيختفي تحتها. بقى شريط رفيع تحت. */
+.bb-play{
+  inset:auto 0 0 0 !important; top:auto !important;
+  background:linear-gradient(to top,rgba(4,18,14,.62),rgba(4,18,14,.18) 55%,transparent) !important;
+  align-items:flex-end !important; padding:0 0 10px !important;
+}
+.bb-play .disc{width:44px !important;height:44px !important;background:rgba(6,26,20,.55)}
+.bb-surface.light .bb-play{background:linear-gradient(to top,rgba(246,244,239,.92),rgba(246,244,239,.45) 55%,transparent) !important}
+.bb-surface.light .bb-play .disc{border-color:rgba(30,40,30,.55);background:rgba(255,255,255,.75)}
+
+/* ---- تنبيه النص غير المضمون ---- */
+.tx-warn{display:flex;gap:11px;align-items:flex-start;margin:12px 0 4px;padding:13px 14px;border-radius:14px;
+  background:rgba(196,132,20,.13);border:1px solid rgba(196,132,20,.42);color:#f2e6cf;font-size:12.5px;line-height:1.75}
+.tx-warn svg{flex:0 0 auto;width:18px;height:18px;margin-top:2px;stroke:#e0a63c}
+.tx-warn b{display:block;font-size:13px;margin-bottom:3px;color:#f6d79a}
+.tx-q{font-size:9.5px;font-weight:400;padding:2px 7px;border-radius:7px;background:rgba(196,132,20,.2);
+  border:1px solid rgba(196,132,20,.45);color:#e6c07a;vertical-align:middle}
+
+/* ---- عارض الصفحات: مساحة أكبر للصفحة وأزرار أصغر ---- */
+.bv-ctl{padding:4px 8px !important;gap:6px !important}
+.bv-ctl .btn.sm{padding:5px 10px !important;font-size:11px !important}
+.bv-ctl .btn.z{min-width:30px !important;padding:5px 0 !important}
+.bv-hint{font-size:10.5px !important;line-height:1.5 !important;margin:4px 0 2px !important}
+.bv-stage img{width:100% !important;height:auto !important;object-fit:contain !important}
+.bv-scroll{padding:0 4px !important}
+
+/* العداد: كلمة «صفحات» بتمنع لبس ٥ (دايرة) بـ٠ */
+#pgCount{font-size:12px !important;font-weight:700 !important}
+
+/* ---- المكتبة: رؤوس وحدات وشارات نوع الدرس ---- */
+.unit-head{display:flex;align-items:center;gap:8px;margin:14px 2px 6px;font-size:11.5px;font-weight:700;
+  color:rgba(242,247,238,.62);font-family:var(--kufi)}
+.unit-head span{font-size:10px;padding:1px 7px;border-radius:8px;background:rgba(242,247,238,.08)}
+.lesson-row .kind{font-size:10.5px;opacity:.75}
+.lesson-row.k-pages .kind{color:#8fb8ff}
+.lesson-row.k-board .kind{color:#8fe0b4}
+.lesson-row.k-text .kind{color:rgba(242,247,238,.6)}
+.lesson-row.k-pages{border-inline-start:2px solid rgba(143,184,255,.5)}
+.lesson-row.k-board{border-inline-start:2px solid rgba(143,224,180,.55)}
+
+/* ---- نص الأشكال على السبورة: SVG text مع direction=rtl كان بيرسم الكلمة معكوسة ---- */
+.bb-fig text{direction:ltr !important;unicode-bidi:isolate !important}
+
+/* quiz bank: correct/wrong visible by color */
+.btn.ok{border-color:#22C55E !important;background:rgba(34,197,94,.14) !important}
+.btn.bad{border-color:#EF4444 !important;background:rgba(239,68,68,.14) !important;opacity:.85}
+
+/* عنوان هيدر الصفحة: سطرين بحد أقصى، ولو لسه طويل الـJS بيقصّر بالكلمة من غير «...» */
+.topbar h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip;line-height:1.35}

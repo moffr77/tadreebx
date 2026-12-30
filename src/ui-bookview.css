@@ -1,0 +1,21 @@
+/* ============================================================
+   عارض صفحة الكتاب — مساحة آمنة تحت + ارتفاع من المساحة المتاحة
+   ============================================================ */
+.bookview{
+  position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;
+  background:#0b1226;
+}
+.bookview .bv-bar{
+  flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:10px 14px;
+  border-bottom:1px solid var(--line);font-family:var(--kufi);font-size:11.5px;color:var(--ink-2);
+  background:rgba(12,19,36,.92);
+}
+.bookview .bv-scroll{
+  flex:1 1 auto;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  padding-bottom:calc(var(--navh,74px) + env(safe-area-inset-bottom) + 8px);
+}
+.bookview img,.bookview .bv-page{
+  display:block;width:100%;height:auto;margin:0 auto;
+}
+:root{--navh:74px}
+@media (max-width:359px){:root{--navh:70px}}

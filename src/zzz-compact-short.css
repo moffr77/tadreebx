@@ -1,0 +1,18 @@
+/* ============================================================
+   شاشات قصيرة (≤٧٠٠px ارتفاع): كروم الدرس بيتقلّص والمساحة تكسب للسبورة.
+   ملف إضافي — مش بيلمس أي ملف تاني، وبيشتغل تحت ميديا كويري بس.
+   ارتفاع السبورة بيتظبط لوحده (bbFit في 31-board.js) فمفيش ثابت يتحدّث.
+   ============================================================ */
+@media (max-height:700px){
+  /* الشريط العلوي: سطر واحد — العنوان مكتوب أصلاً على السبورة تحته */
+  .topbar{min-height:0;padding-top:4px;padding-bottom:4px}
+  .topbar h1{font-size:15px;line-height:1.3;padding-top:0}
+  .topbar .sub{display:none}
+
+  /* شريحة «من الكتاب / المدة» */
+  .lesson-head{padding:4px 10px;gap:6px;min-height:0}
+  .lesson-head .btn,.lesson-head .chip{font-size:11px;padding:5px 9px}
+
+  /* المسافة الفاضية بين السبورة وشريط التنقل */
+  .gap-8{height:8px}
+}

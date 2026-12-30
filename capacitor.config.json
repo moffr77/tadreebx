@@ -1,0 +1,16 @@
+{
+  "appId": "com.tadreebx.app",
+  "appName": "TadreebX",
+  "webDir": "dist.new.1798648708882",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0b1220"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#22c55e"
+    }
+  }
+}

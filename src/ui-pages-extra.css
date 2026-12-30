@@ -1,0 +1,15 @@
+/* إضافات وكيل المحتوى فوق ملفات الواجهة — عارض صفحة الكتاب */
+.bookview .bv-bar{flex-wrap:wrap;row-gap:6px}
+.bookview .bv-ctl{flex:0 0 auto;display:flex;gap:7px;align-items:center;padding:8px 14px;border-bottom:1px solid var(--line);background:rgba(12,19,36,.92)}
+.bookview .bv-ctl .btn{flex:1 1 auto;min-width:0}
+.bookview .bv-ctl .btn.z{flex:0 0 40px;padding:0;justify-content:center}
+.bookview .bv-close{display:inline-flex;align-items:center;gap:5px;font-family:var(--kufi);font-size:11.5px;font-weight:700;
+  padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line-2);color:var(--ink-2)}
+.bookview .bv-close svg{width:14px;height:14px}
+.bookview .bv-stage{position:relative;height:auto;min-height:0;aspect-ratio:3/4;overflow:hidden;background:#0b1020;touch-action:none}
+.bookview .bv-stage img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;transform-origin:0 0;will-change:transform}
+.bookview .bv-hint{font-family:var(--kufi);font-size:10.5px;color:var(--muted);text-align:center;margin:10px 0 0}
+
+/* التابات: الـspan مايتضغطش جوه الـflex (ده كان سبب قص ذيول الحروف) */
+.tabs button{height:auto;min-height:62px;overflow:visible}
+.tabs button span{flex:0 0 auto;line-height:1.9;padding-bottom:1px}
