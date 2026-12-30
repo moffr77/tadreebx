@@ -3275,7 +3275,7 @@ function bbFigure(st) {
       if (!la) la = [(d.x || d.cx || 0.5), (d.y || d.cy || 0.1) - 0.06];
       if (d.op === 'rect' && !mid) {
         var bt = (d.y || 0) * H, bb2 = ((d.y || 0) + (d.h || 0)) * H, ap = la[1] * H;
-        if (ap <= bt) gap = 'calc(-100% + ' + (bt - 6 - ap).toFixed(1) + 'px)';
+        if (ap <= bt) { var dlt = bt - 6 - ap; gap = dlt < 0 ? 'calc(-100% - ' + (-dlt).toFixed(1) + 'px)' : 'calc(-100% + ' + dlt.toFixed(1) + 'px)'; }
         else if (ap >= bb2) gap = (bb2 + 6 - ap).toFixed(1) + 'px';
       }
       labels.push({ x: la[0], y: la[1], txt: d.label, col: col, big: false, mid: mid, gap: gap });
