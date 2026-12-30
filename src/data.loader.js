@@ -372,7 +372,7 @@
 function txArDigits(str) {
   return String(str).replace(/[0-9]+/g, function (run, off, all) {
     var before = all[off - 1] || '', after = all[off + run.length] || '';
-    if (/[A-Za-z]/.test(before) || /[A-Za-z]/.test(after)) return run;
+    if (/[A-Za-z_]/.test(before) || /[A-Za-z_]/.test(after)) return run; /* x_2 و H_2O: الشرطة السفلية جزء من الاسم اللاتيني، الأرقام تفضل لاتينية */
     return run.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
   });
 }
