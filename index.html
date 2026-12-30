@@ -1052,7 +1052,7 @@ p{margin:0}
 .btn.bad{border-color:#EF4444 !important;background:rgba(239,68,68,.14) !important;opacity:.85}
 
 /* عنوان هيدر الصفحة: سطرين بحد أقصى، ولو لسه طويل الـJS بيقصّر بالكلمة من غير «...» */
-.topbar h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip;line-height:1.35}
+.topbar h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip;line-height:1.35}
 
 /* ============================================================
    شاشات قصيرة (≤٧٠٠px ارتفاع): كروم الدرس بيتقلّص والمساحة تكسب للسبورة.
@@ -2050,7 +2050,7 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
     if (sub) name = full.slice(0, full.length - sub.textContent.length).trim();
     var ws = name.split(/\s+/).filter(Boolean), guard = 0;
     var lh = parseFloat(getComputedStyle(el).lineHeight) || 22;
-    var max = lh * 2 + 2;
+    var max = lh * 3 + 2;
     var apply = function (txt) {
       el.innerHTML = h(txt) + (sub ? '<span class="sub">' + h(sub.textContent) + '</span>' : '');
     };
