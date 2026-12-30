@@ -1752,10 +1752,15 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
   }
   var SUBD = { '0': '\u2080', '1': '\u2081', '2': '\u2082', '3': '\u2083', '4': '\u2084',
                '5': '\u2085', '6': '\u2086', '7': '\u2087', '8': '\u2088', '9': '\u2089' };
-  /* H_2O => H₂O: الشرطة السفلية كانت بتكسر المقطع لثلاث وحدات فالـRTL بيقلبها */
+  /* H_2O => H₂O: الشرطة السفلية كانت بتكسر المقطع لثلاث وحدات فالـRTL بيقلبها.
+     التحويل بيحصل لعنصر كيميائي بس (H, O, Ca, Fe...) عشان أسماء المتغيرات في دروس
+     البرمجة (x_2, _x2) تفضل زي ما هي مكتوبة. */
+  var ELEM = /^(H|He|Li|Be|B|C|N|O|F|Ne|Na|Mg|Al|Si|P|S|Cl|Ar|K|Ca|Sc|Ti|V|Cr|Mn|Fe|Co|Ni|Cu|Zn|Ga|Ge|As|Se|Br|Kr|Rb|Sr|Y|Zr|Nb|Mo|Tc|Ru|Rh|Pd|Ag|Cd|In|Sn|Sb|Te|I|Xe|Cs|Ba|La|Ce|Pr|Nd|Pm|Sm|Eu|Gd|Tb|Dy|Ho|Er|Tm|Yb|Lu|Hf|Ta|W|Re|Os|Ir|Pt|Au|Hg|Tl|Pb|Bi|Po|At|Rn)$/;
   function subs(m) {
-    return m.replace(/_([0-9]+)/g, function (all, d) {
-      return d.split('').map(function (c) { return SUBD[c] || c; }).join('');
+    return m.replace(/([A-Za-z()]+)_([0-9]+)(?=[A-Z(]|$)/g, function (all, pre, d) {
+      var syms = pre.match(/[A-Z][a-z]?/g) || [];
+      if (!syms.length || !ELEM.test(syms[syms.length - 1])) return all;
+      return pre + d.split('').map(function (c) { return SUBD[c] || c; }).join('');
     });
   }
   function iso(text) {
