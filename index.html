@@ -923,6 +923,24 @@ p{margin:0}
   .bb-play{font-size:11px}
 }
 
+
+/* أزرار تقديم/تأخير + شريط تقدم تحت السبورة: واضحة على الموبايل ومش فوق زرار التشغيل */
+.bb-nav{display:flex;align-items:center;gap:8px;margin:8px 2px 6px;direction:rtl}
+.bb-jump{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#eaf4e6;
+  font-family:var(--kufi);font-size:14.5px;font-weight:700;cursor:pointer;flex:0 0 auto;
+  box-shadow:0 2px 6px rgba(0,0,0,.28)}
+.bb-jump:active{transform:translateY(1px)}
+.bb-jump svg{width:15px;height:15px;flex:0 0 auto}
+.bb-jump#bbPrev svg{transform:scaleX(-1)}
+.bb-prog{flex:1 1 auto;display:flex;align-items:center;min-width:60px}
+.bb-prog input[type=range]{width:100%;height:28px;background:transparent;-webkit-appearance:none;appearance:none}
+.bb-prog input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:rgba(255,255,255,.22)}
+.bb-prog input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;margin-top:-7px;
+  border-radius:50%;background:#7ee0a5;border:2px solid #0b1220;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.bb-prog input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:rgba(255,255,255,.22)}
+.bb-prog input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#7ee0a5;border:2px solid #0b1220}
+
 /* ============================================================
    عارض صفحة الكتاب — مساحة آمنة تحت + ارتفاع من المساحة المتاحة
    ============================================================ */
@@ -3322,6 +3340,11 @@ function boardHtml(l) {
       '</div>' +
       '<div class="bb-tray" aria-hidden="true"><i></i><i></i><i class="c3"></i></div>' +
     '</div>' +
+    '<div class="bb-nav">' +
+      '<button type="button" class="bb-jump" id="bbPrev" aria-label="تأخير">' + icon('play') + '<span>تأخير</span></button>' +
+      '<div class="bb-prog"><input type="range" id="bbRange" min="1" max="' + steps.length + '" value="1" step="1" aria-label="انتقال لأي خطوة"></div>' +
+      '<button type="button" class="bb-jump" id="bbNext" aria-label="تقديم"><span>تقديم</span>' + icon('play') + '</button>' +
+    '</div>' +
     '<div class="bb-bar">' +
       '<button type="button" class="bb-btn" id="bbReplay">' + icon('refresh') + 'إعادة</button>' +
       '<button type="button" class="bb-btn" id="bbTheme">' + icon('book') + '<span id="bbThemeTxt">خضرا</span></button>' +
@@ -3507,6 +3530,7 @@ function bbRenderStep(i) {
   var st = BB.steps[i] || BB.steps[0];
   if (!st) return;
   BB.i = i;
+  var rng = bbEl('bbRange'); if (rng) rng.value = String(i + 1);
   var fig = bbEl('bbFig'), txt = bbEl('bbText'), cnt = bbEl('bbCount');
   if (!fig || !txt) { BB.dead = true; return; }
   bbFit();
@@ -3744,6 +3768,27 @@ function bbMount(l, mode) {
     bbPlayStep(BB.i);
     bbState(AUDIO_READY ? 'بيتشرح بالصوت' : 'الشرح مكتوب على السبورة');
   };
+  /* تقديم/تأخير + شريط تقدم: الطالب اللي فاته جزء يرجع له من غير ما يعيد من الأول */
+  function bbJump(d) {
+    var t = BB.i + d;
+    if (t < 0) t = 0;
+    if (t > BB.steps.length - 1) t = BB.steps.length - 1;
+    BB.started = true;
+    var p = bbEl('bbPlay'); if (p) p.hidden = true;
+    bbPlayStep(t);
+  }
+  var pv = bbEl('bbPrev'), nx = bbEl('bbNext'), rg = bbEl('bbRange');
+  if (pv) pv.onclick = function () { bbJump(-1); };
+  if (nx) nx.onclick = function () { bbJump(1); };
+  if (rg) {
+    rg.oninput = function () {
+      var v = parseInt(rg.value, 10) - 1;
+      if (isNaN(v)) return;
+      BB.started = true;
+      var p = bbEl('bbPlay'); if (p) p.hidden = true;
+      bbPlayStep(v);
+    };
+  }
   var rep = bbEl('bbReplay');
   if (rep) rep.onclick = function () {
     BB.playing = true; BB.started = true; BB.page = 0;
