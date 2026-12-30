@@ -1,0 +1,19 @@
+{
+ "app": "TadreebX",
+ "package": "com.tadreebx.app",
+ "version": "1.1.0",
+ "versionCode": 2,
+ "size": 278050683,
+ "sha256": "19644204f9d1b613672017b6a49fd7d75e52391b6f7bfaa49f103aec0dbec787",
+ "url": "https://github.com/moffr77/tadreebx/releases/download/v1.1.0/TadreebX-1.1.0.apk",
+ "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.1.0",
+ "builtAt": "2026-12-30T20:04:00+02:00",
+ "notes": "APK بيتبني من الريبو نفسه (Capacitor 6). توقيع debug مؤقت للتجربة.",
+ "content": {
+  "lessons": 190,
+  "bankQuestions": 1683,
+  "quizQuestions": 10938,
+  "mp3": 340,
+  "pages": 3437
+ }
+}
