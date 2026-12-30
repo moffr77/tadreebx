@@ -1,20 +1,25 @@
 {
  "app": "TadreebX",
  "package": "com.tadreebx.app",
- "version": "1.1.0",
- "versionCode": 2,
- "size": 278050683,
- "sha256": "19644204f9d1b613672017b6a49fd7d75e52391b6f7bfaa49f103aec0dbec787",
+ "version": "1.2.0",
+ "versionCode": 3,
+ "size": 5698986,
+ "sha256": "cbc5adc575e9c41ac3ea80bfe0208877a2c6214530b8ec5f8af1655160e68b42",
  "url": "https://github.com/moffr77/tadreebx/releases/latest/download/TadreebX.apk",
- "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.1.0",
- "builtAt": "2026-12-30T20:04:00+02:00",
- "notes": "APK بيتبني من الريبو نفسه (Capacitor 6). توقيع debug مؤقت للتجربة.",
- "content": {
+ "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.2.0",
+ "builtAt": "2026-12-30T20:29:00+02:00",
+ "notes": "APK صغير: التطبيق والدروس والأسئلة جوه. الصور والصوت بيتحمّلوا من الموقع أول ما الطالب يفتح المادة. توقيع debug مؤقت للتجربة.",
+ "bundled": {
   "lessons": 190,
   "bankQuestions": 1683,
   "quizQuestions": 10938,
-  "mp3": 340,
-  "pages": 3437
+  "pages": 0,
+  "mp3": 0
  },
- "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.1.0/TadreebX-1.1.0.apk"
+ "remote": {
+  "base": "https://moffr77.github.io/tadreebx/",
+  "pages": 3437,
+  "mp3": 340
+ },
+ "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.2.0/TadreebX-1.2.0.apk"
 }
