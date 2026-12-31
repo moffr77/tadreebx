@@ -247,6 +247,24 @@ function lessonReviewHtml(l) {
     return out.join('');
   }
 
+/* ---------- الشرح العربي المتحقق (simple / deep / example) ---------- */
+var EXP_KIND = { simple: 'ببساطة', deep: 'بالتفصيل', example: 'مثال', intro: 'مقدمة', summary: 'خلاصة' };
+function hasExp(l) { return (l.explanations || []).filter(function (e) { return e && String(e.text || '').trim(); }).length > 0; }
+function explanationsHtml(l) {
+  var list = (l.explanations || []).filter(function (e) { return e && String(e.text || '').trim(); });
+  if (!list.length) return '';
+  return '<div class="expwrap">' + list.map(function (e) {
+    var k = EXP_KIND[String(e.kind || '').trim()] || 'شرح';
+    var pg = (e.page == null || e.page === '') ? '' : arNum(e.page);
+    var q = String(e.quote || '').trim();
+    return '<div class="exp">' +
+      '<div class="exp-k"><span>' + h(k) + '</span>' + (pg ? '<span class="exp-p">من الكتاب، ص ' + pg + '</span>' : '') + '</div>' +
+      '<p>' + mdInline(e.text) + '</p>' +
+      (q ? '<details class="exp-q"><summary>الاقتباس من الكتاب</summary><blockquote>' + mdInline(q) + '</blockquote></details>' : '') +
+      '</div>';
+  }).join('') + '</div>';
+}
+
 function lessonReadHtml(l, s) {
   if (l.textMode === 'image' || !(l.sections || []).length) return lessonReviewHtml(l);
   /* المصدر من بيانات الدرس، ولو مش مسجّل بنكتب اسم المادة — مفيش ليبول «توضيحي» خلاص */
@@ -264,10 +282,13 @@ function lessonReadHtml(l, s) {
     (l.textQuality === 'bad' ? txTextWarn(l) : '') +
     '<div class="gap-3"></div>' +
     (String(l.intro || '').trim() ? '<div class="intro">' + bx(l.intro) + '</div>' : '') +
+    explanationsHtml(l) +
+    (hasExp(l) ? '<details class="rawtext"><summary>النص الخام من الكتاب</summary>' : '') +
     secs.map(function (sec, i) {
       return '<div class="card read" id="sec' + i + '"><h3>' + h(sec.h) + (sec.q === 'bad' ? ' <span class="tx-q">نص غير مضمون</span>' : '') + '</h3>' +
         mdBlocks(sec.p) + '</div>';
     }).join('') +
+    (hasExp(l) ? '</details>' : '') +
     '<div class="source">' + icon('book') + '<div><b>مصدر الدرس</b><span>' + src + '</span></div></div>' +
     '<div class="pad" style="display:flex;gap:9px">' +
       '<button type="button" class="btn primary" style="flex:1.4" data-go="#/lesson/' + l.id + '/board">' + icon('board') + 'شوف السبورة</button>' +

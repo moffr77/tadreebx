@@ -1108,6 +1108,21 @@ p{margin:0}
 .tbl-md th{background:#eef1f5;color:#14181d;font-weight:700;white-space:nowrap}
 .tbl-md td:empty::after{content:"\00a0";display:inline-block;min-height:18px;min-width:34px}
 
+/* ---------- الشرح العربي المتحقق ---------- */
+.expwrap{display:flex;flex-direction:column;gap:10px;margin:2px 0 14px}
+.exp{border:1px solid var(--line);border-radius:14px;padding:13px 14px;background:var(--glass)}
+.exp-k{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--kufi);font-size:12px;color:var(--muted);margin-bottom:7px}
+.exp-p{font-family:var(--kufi);font-size:11px;color:var(--muted-2);white-space:nowrap}
+.exp p{margin:0;font-size:15.5px;line-height:2;color:var(--ink-2)}
+.exp-q{margin-top:9px;border-top:1px dashed var(--line);padding-top:8px}
+.exp-q summary{font-family:var(--kufi);font-size:11.5px;color:var(--muted);cursor:pointer;list-style:none}
+.exp-q summary::-webkit-details-marker{display:none}
+.exp-q blockquote{margin:8px 0 0;padding:9px 11px;border-radius:10px;background:rgba(255,255,255,.03);border-right:2px solid var(--line);font-size:13.5px;line-height:1.9;color:var(--muted)}
+.rawtext{margin:6px 0 12px}
+.rawtext>summary{font-family:var(--kufi);font-size:12px;color:var(--muted);cursor:pointer;padding:9px 12px;border:1px dashed var(--line);border-radius:12px;list-style:none}
+.rawtext>summary::-webkit-details-marker{display:none}
+.rawtext[open]>summary{margin-bottom:10px}
+
 /* ============================================================
    شاشات قصيرة (≤٧٠٠px ارتفاع): كروم الدرس بيتقلّص والمساحة تكسب للسبورة.
    ملف إضافي — مش بيلمس أي ملف تاني، وبيشتغل تحت ميديا كويري بس.
@@ -1513,7 +1528,13 @@ window.TX_DATA = {
         textRatio: (typeof l.textRatio === 'number' ? l.textRatio : 0),
         board: l.board || null,
         quiz: qbKeep(l).map(function (q) { return { q: txFixDigits(q.q), options: (q.options || []).map(function (x) { return txFixDigits(x); }), a: q.a, why: txFixDigits(q.why || ''), chunk: q.chunk }; }),
-        asks: qbKeep(l).slice(0, 3).map(function (q) { return q.q; })
+        asks: qbKeep(l).slice(0, 3).map(function (q) { return q.q; }),
+        explanations: (l.explanations || []).filter(function (e) { return e && String(e.text || '').trim(); })
+          .map(function (e) {
+            var isAr = function (x) { return /[\u0621-\u064A]/.test(x); };
+            var t = String(e.text), q = String(e.quote || '');
+            return { kind: e.kind || '', text: isAr(t) ? txFixDigits(t) : t, page: e.page == null ? null : e.page, quote: isAr(q) ? txFixDigits(q) : q };
+          })
       };
       /* البنك الجديد: أسئلة الدرس بتتجمّع من emtehen2 (المربوطة بالدرس) — نفس شاشة الكويز */
       return TX.term2(lesson.subject).then(function (emb) {
@@ -3059,6 +3080,24 @@ function lessonReviewHtml(l) {
     return out.join('');
   }
 
+/* ---------- الشرح العربي المتحقق (simple / deep / example) ---------- */
+var EXP_KIND = { simple: 'ببساطة', deep: 'بالتفصيل', example: 'مثال', intro: 'مقدمة', summary: 'خلاصة' };
+function hasExp(l) { return (l.explanations || []).filter(function (e) { return e && String(e.text || '').trim(); }).length > 0; }
+function explanationsHtml(l) {
+  var list = (l.explanations || []).filter(function (e) { return e && String(e.text || '').trim(); });
+  if (!list.length) return '';
+  return '<div class="expwrap">' + list.map(function (e) {
+    var k = EXP_KIND[String(e.kind || '').trim()] || 'شرح';
+    var pg = (e.page == null || e.page === '') ? '' : arNum(e.page);
+    var q = String(e.quote || '').trim();
+    return '<div class="exp">' +
+      '<div class="exp-k"><span>' + h(k) + '</span>' + (pg ? '<span class="exp-p">من الكتاب، ص ' + pg + '</span>' : '') + '</div>' +
+      '<p>' + mdInline(e.text) + '</p>' +
+      (q ? '<details class="exp-q"><summary>الاقتباس من الكتاب</summary><blockquote>' + mdInline(q) + '</blockquote></details>' : '') +
+      '</div>';
+  }).join('') + '</div>';
+}
+
 function lessonReadHtml(l, s) {
   if (l.textMode === 'image' || !(l.sections || []).length) return lessonReviewHtml(l);
   /* المصدر من بيانات الدرس، ولو مش مسجّل بنكتب اسم المادة — مفيش ليبول «توضيحي» خلاص */
@@ -3076,10 +3115,13 @@ function lessonReadHtml(l, s) {
     (l.textQuality === 'bad' ? txTextWarn(l) : '') +
     '<div class="gap-3"></div>' +
     (String(l.intro || '').trim() ? '<div class="intro">' + bx(l.intro) + '</div>' : '') +
+    explanationsHtml(l) +
+    (hasExp(l) ? '<details class="rawtext"><summary>النص الخام من الكتاب</summary>' : '') +
     secs.map(function (sec, i) {
       return '<div class="card read" id="sec' + i + '"><h3>' + h(sec.h) + (sec.q === 'bad' ? ' <span class="tx-q">نص غير مضمون</span>' : '') + '</h3>' +
         mdBlocks(sec.p) + '</div>';
     }).join('') +
+    (hasExp(l) ? '</details>' : '') +
     '<div class="source">' + icon('book') + '<div><b>مصدر الدرس</b><span>' + src + '</span></div></div>' +
     '<div class="pad" style="display:flex;gap:9px">' +
       '<button type="button" class="btn primary" style="flex:1.4" data-go="#/lesson/' + l.id + '/board">' + icon('board') + 'شوف السبورة</button>' +

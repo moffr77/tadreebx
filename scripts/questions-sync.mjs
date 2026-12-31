@@ -81,7 +81,10 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
       try {
         const raw = local ? readLocal(String(item.id) + '.json')
                           : await getJson(base + '/' + encodeURIComponent(item.id) + '.json', item.hash);
-        fetched.push({ id: item.id, qs: normalizeQuestions(raw), meta: item });
+        const exps = (raw && Array.isArray(raw.explanations) ? raw.explanations : [])
+          .filter((e) => e && String(e.text || '').trim())
+          .map((e) => ({ kind: String(e.kind || '').trim(), text: String(e.text).trim(), page: e.page == null ? null : e.page, quote: String(e.quote || '').trim() }));
+        fetched.push({ id: item.id, qs: normalizeQuestions(raw), meta: item, exps });
       } catch (e) {
         missing.push(item.id + ' (' + e.message + ')');
       }
@@ -124,7 +127,8 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
     }
   }
   let mergedLessons = 0, mergedQuestions = 0, unmatched = [], viaApp = 0, viaTitle = 0;
-  for (const { id, qs } of fetched) {
+  let expLessons = 0, expBlocks = 0;
+  for (const { id, qs, exps } of fetched) {
     const meta = (fetched.find((f) => f.id === id) || {}).meta || {};
     const code = SUBJ[meta.subject] || '';
     /* ١) appLessonId من البوت = الحقيقة */
@@ -146,6 +150,12 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
     const p = byId.get(target);
     if (!p) { unmatched.push(String(id)); continue; }
     const l = JSON.parse(fs.readFileSync(p, 'utf8'));
+    /* الشرح العربي المتحقق — بيدخل الدرس نفسه، مش سؤال */
+    if (exps && exps.length) {
+      l.explanations = exps;
+      fs.writeFileSync(p, JSON.stringify(l));
+      expLessons++; expBlocks += exps.length;
+    }
     const keep = qs.filter((q) => q.q && q.options.length === 4 && typeof q.a === 'number' && q.a >= 0 && q.a <= 3);
     if (!keep.length) continue;
     const seen = new Set((l.quiz || []).map((q) => norm(q.q)));
@@ -157,5 +167,6 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
   if (unmatched.length) log('أسئلة البوت: ' + unmatched.length + ' درس في البوت مفيش له مقابل في التطبيق (مثال: ' + unmatched.slice(0, 3).join(' · ') + ')');
 
   log('أسئلة البوت: ' + mergedLessons + ' درس · ' + mergedQuestions + ' سؤال اتدموا (appLessonId ' + viaApp + ' · مطابقة عنوان ' + viaTitle + ')');
-  return { lessons: mergedLessons, questions: mergedQuestions, indexCount: index.length, unmatched: unmatched.length, viaApp, viaTitle };
+  if (expLessons) log('شرح متحقق: ' + expLessons + ' درس · ' + expBlocks + ' شرح');
+  return { lessons: mergedLessons, questions: mergedQuestions, indexCount: index.length, unmatched: unmatched.length, viaApp, viaTitle, expLessons, expBlocks };
 }

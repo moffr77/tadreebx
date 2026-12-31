@@ -243,7 +243,13 @@
         textRatio: (typeof l.textRatio === 'number' ? l.textRatio : 0),
         board: l.board || null,
         quiz: qbKeep(l).map(function (q) { return { q: txFixDigits(q.q), options: (q.options || []).map(function (x) { return txFixDigits(x); }), a: q.a, why: txFixDigits(q.why || ''), chunk: q.chunk }; }),
-        asks: qbKeep(l).slice(0, 3).map(function (q) { return q.q; })
+        asks: qbKeep(l).slice(0, 3).map(function (q) { return q.q; }),
+        explanations: (l.explanations || []).filter(function (e) { return e && String(e.text || '').trim(); })
+          .map(function (e) {
+            var isAr = function (x) { return /[\u0621-\u064A]/.test(x); };
+            var t = String(e.text), q = String(e.quote || '');
+            return { kind: e.kind || '', text: isAr(t) ? txFixDigits(t) : t, page: e.page == null ? null : e.page, quote: isAr(q) ? txFixDigits(q) : q };
+          })
       };
       /* البنك الجديد: أسئلة الدرس بتتجمّع من emtehen2 (المربوطة بالدرس) — نفس شاشة الكويز */
       return TX.term2(lesson.subject).then(function (emb) {
