@@ -1,15 +1,15 @@
 {
  "app": "TadreebX",
  "package": "com.tadreebx.app",
- "version": "1.2.2",
- "versionCode": 5,
- "size": 5631818,
- "sha256": "7e9131107a88ef741fba97301a171218978ccbf0fe599b64d5396ef2ab96e4d0",
+ "version": "1.3.0",
+ "versionCode": 6,
+ "size": 6553527,
+ "sha256": "1db45df5b45bf705ae16b3f934082c2299eef232b58ba6f8e3e98ed55f149876",
  "url": "https://github.com/moffr77/tadreebx/releases/latest/download/TadreebX.apk",
- "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.2.2",
- "builtAt": "2026-12-31T06:35:00+02:00",
- "notes": "APK صغير: التطبيق والدروس والأسئلة جوه. الصور والصوت بيتحمّلوا من الموقع أول ما الطالب يفتح المادة. توقيع debug مؤقت للتجربة.",
- "bundled": { "lessons": 190, "bankQuestions": 1683, "quizQuestions": 10938, "pages": 0, "mp3": 0 },
+ "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.3.0",
+ "builtAt": "2026-12-31T11:46:50+02:00",
+ "notes": "312 درس من الكتاب: تاريخ 31، محاسبة 14، برمجة 27، علم نفس 29، رياضيات 63. المحاسبة بجداول المعاملات (مدين/دائن فاضيين). إصلاح تحديث المحتوى: التطبيق بقى يجيب النسخة الجديدة بدل ما يفضل على القديمة.",
+ "bundled": { "lessons": 312, "bankQuestions": 1683, "quizQuestions": 10938, "pages": 0, "mp3": 0 },
  "remote": { "base": "https://moffr77.github.io/tadreebx/", "pages": 3437, "mp3": 340 },
- "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.2.2/TadreebX-1.2.2.apk"
+ "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.3.0/TadreebX-1.3.0.apk"
 }
