@@ -72,7 +72,7 @@
 
 /* جداول نص الدرس (المحاسبة وغيرها) */
 .tblwrap{overflow-x:auto;margin:10px 0}
-.tbl-md{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
-.tbl-md th,.tbl-md td{border:1px solid rgba(0,0,0,.14);padding:7px 9px;text-align:right;vertical-align:top}
-.tbl-md th{background:rgba(0,0,0,.05);font-weight:700;white-space:nowrap}
+.tbl-md{width:100%;border-collapse:collapse;font-size:14px;background:#fff;color:#14181d}
+.tbl-md th,.tbl-md td{border:1px solid rgba(0,0,0,.14);padding:7px 9px;text-align:right;vertical-align:top;color:#14181d}
+.tbl-md th{background:#eef1f5;color:#14181d;font-weight:700;white-space:nowrap}
 .tbl-md td:empty::after{content:"\00a0";display:inline-block;min-height:18px;min-width:34px}
