@@ -1,7 +1,7 @@
 {
  "id": "coding-1458",
  "title": "Information Design and User Experience for Websites",
- "title_source": "page-header",
+ "title_source": "header",
  "subject": "coding",
  "unit": "الوحدة 4 — الوحدة 4",
  "term": 1,
@@ -16,45 +16,118 @@
  },
  "text": [
   {
-   "h": "صفحة 84",
+   "h": "",
    "p": [
-    "4-2 - Information Design and User Experience for Websites\n3. The Four Principles of Design (CRAP Principles)\n(1) Designs that are easy to view and understand follow these four principles.\n| Principle | Description (purpose) | Specific techniques and examples |\n| --- | --- | --- |\n| (Contrast) | Make the priority of information clear and immediately highlight the most important elements | • Make headings large and bold to differentiate them from body text<br>• Use accent colors for important buttons (e.g., purchase) |\n| (Repetition) | Repeat specific characteristics so that the whole design has consistency, allowing users to navigate without getting lost | • Standardize the color, size, and font of headings on each page<br>• Match the design of bullet point icons |\n| (Alignment) | Align the position of each element to a common baseline, giving order to the entire screen | • Align the left edges of text and images precisely<br>• Make a consistent rule for whether to use center or left alignment |\n| (Proximity) | Place related information close together so that it can be perceived as a single group at a glance | • Group product images, names, and prices together<br>• Leave appropriate spacing (margins) between items |\nCRAP Design Principles\n4. User-Centered Design (UCD)\n(1) (User-Centered Design (UCD))...a design approach that designs websites and services from the perspective of the user, rather than the convenience of the creator.\n(2) In UCD, design begins from \"what the user needs\" and \"in what situation it will be used.\" Setting up a persona is one specific way of practicing UCD; by\nPAUSE & THINK\nWhy decide where information goes (wireframe) before choosing colors and fonts?\nKEY TERMS\nCRAP — contrast, repetition, alignment, proximity.\nuser-centered design — designing from the user's perspective.\n4-2 - Information Design and User Experience for Websites\n83"
-   ]
-  },
-  {
-   "h": "صفحة 85",
-   "p": [
-    "4-2 - Information Design and User Experience for Websites\nclarifying the user image, design decisions can be kept consistently aligned with the user's perspective.\n(3) Improving usability for users and accessibility for a wide range of people are important goals of UCD.\nWorked Example\n(1) Mark each statement (A-D) with O if true or × if false.\nA A persona is a typical user image of those who will use the website, set up as a concrete person.\nB A wireframe is a final-version design that includes color and design decoration.\nC \"Proximity\" in the four principles of design means grouping related information close together.\nD User-centered design is a design approach that prioritizes the convenience of the creator.\n(2) Match each description (a-d) with the most appropriate principle of design from the choices below (A-D).\na Highlight important information and visually indicate priority\nb Repeat the same style to give a unified appearance\nc Align the positions of elements to give an organized look\nd Group related information close together\n[Choices] A Contrast B Repetition C Alignment D Proximity\n✓ Solution\n(1)\nA Correct definition of a persona. Therefore, O.\nB A wireframe is a blueprint for determining the placement and priority of information, without including color or design decoration. Therefore, ×.\nC Correct definition of proximity. Therefore, O.\nD User-centered design is a design approach from the perspective of the user. Therefore, ×.\n(2)\na: Highlighting information is contrast. A\nb: Creating a unified appearance is repetition. B\nc: Aligning positions is alignment. C\nd: Grouping related information is proximity. D\nUser-centered design loops around the real user.\nPAUSE & THINK\nWhich principle groups related items together, and which makes the most important item stand out?\n4-2 - Information Design and User Experience for Websites\n84"
-   ]
-  },
-  {
-   "h": "صفحة 86",
-   "p": [
-    "4-2 - Information Design and User Experience for Websites\nTry\n1 Answer the following questions.\n1. What is the term for a typical user image of those who will use the website, set up as a concrete person?\n2. What is the term for a blueprint that shows the placement and priority of information on a web page?\n3. What are the four principles of design called when expressed by their English initials?\n4. What is the term for the design approach that designs websites and services from the perspective of the user? Also give its three-letter abbreviation.\n2 Answer the following questions.\n(1) From the following options (A-D), choose the one that is NOT an appropriate piece of information to include in setting up a persona.\nA The user's age and occupation\nB The user's purpose for using the website\nC The performance of the website's server\nD The challenges the user faces\n(2) For each of design improvements (a-d), indicate which of the four principles of design (A-D) it corresponds to.\na Making headings large and bold to distinguish them from body text\nb Grouping product names, prices, and photos close together\nC Aligning the left edges of text and images\nd Standardizing the font and color of headings across all pages\nA Contrast B Repetition C Alignment D Proximity\nThink as an Engineer — Investigate & Decide\nA community clinic in your city wants a simple website so patients can find opening hours, services, and directions. You lead the design.\n☐ Start by choosing colors and fonts\n☐ Start from the user, then design\n1 • Collect data. Ask about eight to ten classmates: \"If you opened a community clinic's website, what is the one thing you would look for first?\" Record the answers in a tally table.\n2 • Analyze your users. Group the answers into user types. Include at least one user who is not a typical smartphone visitor — for example an elderly\nEXAM-STYLE QUESTION\nExplain why a designer creates a persona and a wireframe before choosing colors and fonts. [6] Refer to: the user's needs and reaching agreement with stakeholders.\nPAUSE & THINK\nFor each improvement below, ask: does it highlight, unify, order, or group?\n4-2 - Information Design and User Experience for Websites\n85"
-   ]
-  },
-  {
-   "h": "صفحة 87",
-   "p": [
-    "4-2 - Information Design and User Experience for Websites\npatient with low vision, or someone with no home Internet using a library computer. Write what each type needs most.\n3 • Decide from your data. Using your tally, decide the priority order of the four home-page blocks and justify each position from your data, not your taste. Then choose one CRAP principle and say exactly how you would apply it for the user type you added. In pairs, compare tables and agree on the top block.\nGive evidence for your answer.\nStuck? Start with your tally: which need appeared most? Put that block at the top. Then ask of each block — highlight, unify, order, or group? Pick the CRAP principle that fixes the weakest spot for the user you added.\nIn a New Context\nA school wants to redesign its cluttered results page so parents can find their child's grades quickly. Name the persona you would define, one wireframe decision, and one CRAP principle you would apply, and say what each one improves.\nLesson Question — Answered\nThe lesson asked how designers plan a website around its users and what makes a page clear. Design begins from the user, not the creator. A persona pictures a typical user as a concrete person — age, occupation, purpose, and challenges — so the team can focus on what that user needs. A wireframe then fixes the placement and priority of information before any color or decoration, which keeps discussion on structure and helps stakeholders agree. To make the page clear, four principles are applied: contrast to highlight priority, repetition for consistency, alignment for order, and proximity to group related items. All of this is guided by user-centered design (UCD), which starts from what the user needs and aims to improve usability and accessibility. Good design, therefore, is planned from the user inward — who they are, what goes where, and how to make it clear.\nKEY TERMS\nusability — how easily users can use the site.\naccessibility — usable by a wide range of people.\n4-2 - Information Design and User Experience for Websites\n86"
-   ]
-  },
-  {
-   "h": "صفحة 88",
-   "p": [
-    "4-2 — Information Design and User Experience for Websites\nExercise\n1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.\n2 Read the following passage and answer each question.\nWhen designing a website, it is important to view it from the user's perspective. First, create a ( a ), in which a typical user image is set up as a concrete person, and clarify \"what this user needs.\" Next, create a ( b ), a blueprint for determining the placement and priority of information. In design, to improve viewability and clarity, the ( c )—contrast, repetition, alignment, and proximity—should be kept in mind.\n1. Fill in the blanks (a)–(c).\n3 Answer the following questions.\n(1) From the following options (A–D), choose the one that is NOT included in the four principles of design (CRAP principles).\nA Contrast\nB Encryption\nC Alignment\nD Proximity\n(2) From the following options (A–D), choose the one that most appropriately describes the concept of user-centered design.\nA Prioritize the design that the developer finds easy to use.\nB Place the highest importance on visual design.\nC Begin the design from the user needs.\nD Use as many of the latest technologies as possible.\nREFLECT & CHALLENGE\nReflect: On a website you find confusing, which CRAP principle seems most broken, and why? Challenge: Your clinic can fund only one accessibility improvement this year. For the low-vision or no-Internet user you identified, choose one CRAP principle to apply — and say what you would give up (a decoration or feature) to make room for it, and why that trade-off serves the user better.\nKey takeaway\nRemember:\nPersona (who) → wireframe (where) → CRAP (make it clear) → UCD (decide for the user). Design from the user inward.\n4-2 — Information Design and User Experience for Websites\n87"
-   ]
-  },
-  {
-   "h": "صفحة 89",
-   "p": [
-    "4-3 — Methods for Evaluating Websites\nLesson 4-3\nMethods for Evaluating Websites\nLearning Objectives\nDistinguish qualitative from quantitative evaluation, and explain the major indicators used in web analytics.\nExplain how heuristic evaluation works, and why combining both approaches gives a clearer picture of a website.\n4-3 — Methods for Evaluating Websites\n88"
-   ]
-  },
-  {
-   "h": "صفحة 90",
-   "p": [
-    "4-3 — Methods for Evaluating Websites\nHow do you know whether a website works well for its users? You can watch real users try it and ask what confuses them — that is qualitative evaluation. Or you can count how many people visit, how long they stay, and how many buy — that is quantitative evaluation. Numbers tell you how much is happening; users' voices tell you why. The best teams use both, together with expert checks, to see a site clearly and improve it.\n? Guiding question: How can a website be evaluated, and why is it useful to combine numbers with users' voices?\nKey Fact:\nWebsites are evaluated qualitatively (why — usability tests, interviews, heuristic checks) and quantitatively (how much — web analytics: PV, bounce rate, CVR); combining both gives the clearest picture.\nKey Concepts:\n• qualitative evaluation\n• quantitative evaluation\n• web analytics\n• PV / bounce rate / CVR\n• heuristic evaluation\nPoint!\n1. Qualitative and Quantitative Evaluation\n(1) Methods for evaluation generally fall into two main categories: (qualitative evaluation) and (quantitative evaluation). These evaluation methods are used in a wide range of applications, and the same concepts apply to website evaluation.\nKEY TERMS\nqualitative evaluation — the \"why\" from users' voices and behavior.\nquantitative evaluation — the \"how much\" from numerical data.\n| Evaluation method | Description (purpose) | Specific techniques |\n| --- | --- | --- |\n| Qualitative evaluation | Explore in depth the “reasons” behind users’ psychology and behavior, and evaluate qualitative aspects that cannot be expressed in numbers. | • Usability testing: observe actual operations to identify points that are hard to use. • Interviews: hear users’ direct voices to understand their needs and dissatisfactions. |\n| Quantitative evaluation | Use numerical data such as access counts and time, and evaluate the current state objectively and statistically. | • Web analytics: analyze metrics such as PV count and time spent. • A/B testing: compare two options to verify which leads to better results. |\nQualitative watches users; quantitative reads numbers.\n(2) Qualitative evaluation is suited to exploring the cause of “why is it hard to use,” while quantitative evaluation is suited to grasping the overall trend of “how much is it being used.” By combining both, more accurate evaluation is possible.\n2. Major Indicators in Web Analytics\n(1) (Web analytics)...a technique for analyzing how a website is accessed using numerical values; it is the central method of quantitative evaluation for websites. The following indicators are commonly used.\nPAUSE & THINK\nWould counting visits tell you why people leave a page? Which method would?\n4-3 — Methods for Evaluating Websites\n89"
+    "4-2 - Information Design and User Experience for Websites 3. The Four Principles of Design (CRAP Principles) (1) Designs that are easy to view and understand follow these four principles.",
+    "| Principle | Description (purpose) | Specific techniques and examples |",
+    "| --- | --- | --- |",
+    "| (Contrast) | Make the priority of information clear and immediately highlight the most important elements | • Make headings large and bold to differentiate them from body text<br>• Use accent colors for important buttons (e.g., purchase) | | (Repetition) | Repeat specific characteristics so that the whole design has consistency, allowing users to navigate without getting lost | • Standardize the color, size, and font of headings on each page<br>• Match the design of bullet point icons | | (Alignment) | Align the position of each element to a common baseline, giving order to the entire screen | • Align the left edges of text and images precisely<br>• Make a consistent rule for whether to use center or left alignment | | (Proximity) | Place related information close together so that it can be perceived as a single group at a glance | • Group product images, names, and prices together<br>• Leave appropriate spacing (margins) between items |",
+    "CRAP Design Principles",
+    "4. User-Centered Design (UCD)",
+    "(1) (User-Centered Design (UCD))...a design approach that designs websites and services from the perspective of the user, rather than the convenience of the creator.",
+    "(2) In UCD, design begins from \"what the user needs\" and \"in what situation it will be used.\" Setting up a persona is one specific way of practicing UCD; by Why decide where information goes (wireframe) before choosing colors and fonts? CRAP — contrast, repetition, alignment, proximity.",
+    "user-centered design — designing from the user's perspective.",
+    "4-2 - Information Design and User Experience for Websites 4-2 - Information Design and User Experience for Websites clarifying the user image, design decisions can be kept consistently aligned with the user's perspective.",
+    "(3) Improving usability for users and accessibility for a wide range of people are important goals of UCD.",
+    "Worked Example",
+    "(1) Mark each statement (A-D) with O if true or × if false.",
+    "A A persona is a typical user image of those who will use the website, set up as a concrete person.",
+    "B A wireframe is a final-version design that includes color and design decoration.",
+    "C \"Proximity\" in the four principles of design means grouping related information close together.",
+    "D User-centered design is a design approach that prioritizes the convenience of the creator.",
+    "(2) Match each description (a-d) with the most appropriate principle of design from the choices below (A-D).",
+    "a Highlight important information and visually indicate priority b Repeat the same style to give a unified appearance c Align the positions of elements to give an organized look",
+    "d Group related information close together",
+    "[Choices] A Contrast B Repetition C Alignment D Proximity",
+    "✓ Solution",
+    "(1) A Correct definition of a persona. Therefore, O.",
+    "B A wireframe is a blueprint for determining the placement and priority of information, without including color or design decoration. Therefore, ×.",
+    "C Correct definition of proximity. Therefore, O.",
+    "D User-centered design is a design approach from the perspective of the user. Therefore, ×.",
+    "(2)",
+    "a: Highlighting information is contrast. A",
+    "b: Creating a unified appearance is repetition. B",
+    "c: Aligning positions is alignment. C",
+    "d: Grouping related information is proximity. D",
+    "User-centered design loops around the real user.",
+    "Which principle groups related items together, and which makes the most important item stand out? 4-2 - Information Design and User Experience for Websites 4-2 - Information Design and User Experience for Websites",
+    "Try",
+    "1 Answer the following questions.",
+    "1. What is the term for a typical user image of those who will use the website, set up as a concrete person? 2. What is the term for a blueprint that shows the placement and priority of information on a web page? 3. What are the four principles of design called when expressed by their English initials? 4. What is the term for the design approach that designs websites and services from the perspective of the user? Also give its three-letter abbreviation.",
+    "2 Answer the following questions.",
+    "(1) From the following options (A-D), choose the one that is NOT an appropriate piece of information to include in setting up a persona.",
+    "A The user's age and occupation",
+    "B The user's purpose for using the website",
+    "C The performance of the website's server",
+    "D The challenges the user faces",
+    "(2) For each of design improvements (a-d), indicate which of the four principles of design (A-D) it corresponds to.",
+    "a Making headings large and bold to distinguish them from body text b Grouping product names, prices, and photos close together",
+    "C Aligning the left edges of text and images",
+    "d Standardizing the font and color of headings across all pages",
+    "A Contrast B Repetition C Alignment D Proximity",
+    "Think as an Engineer — Investigate & Decide",
+    "A community clinic in your city wants a simple website so patients can find opening hours, services, and directions. You lead the design.",
+    "☐ Start by choosing colors and fonts",
+    "☐ Start from the user, then design",
+    "1 • Collect data. Ask about eight to ten classmates: \"If you opened a community clinic's website, what is the one thing you would look for first?\" Record the answers in a tally table.",
+    "2 • Analyze your users. Group the answers into user types. Include at least one user who is not a typical smartphone visitor — for example an elderly",
+    "EXAM-STYLE QUESTION",
+    "Explain why a designer creates a persona and a wireframe before choosing colors and fonts. [6] Refer to: the user's needs and reaching agreement with stakeholders.",
+    "For each improvement below, ask: does it highlight, unify, order, or group? 4-2 - Information Design and User Experience for Websites 4-2 - Information Design and User Experience for Websites patient with low vision, or someone with no home Internet using a library computer. Write what each type needs most.",
+    "3 • Decide from your data. Using your tally, decide the priority order of the four home-page blocks and justify each position from your data, not your taste. Then choose one CRAP principle and say exactly how you would apply it for the user type you added. In pairs, compare tables and agree on the top block.",
+    "Give evidence for your answer.",
+    "Stuck? Start with your tally: which need appeared most? Put that block at the top. Then ask of each block — highlight, unify, order, or group? Pick the CRAP principle that fixes the weakest spot for the user you added.",
+    "In a New Context",
+    "A school wants to redesign its cluttered results page so parents can find their child's grades quickly. Name the persona you would define, one wireframe decision, and one CRAP principle you would apply, and say what each one improves.",
+    "Lesson Question — Answered",
+    "The lesson asked how designers plan a website around its users and what makes a page clear. Design begins from the user, not the creator. A persona pictures a typical user as a concrete person — age, occupation, purpose, and challenges — so the team can focus on what that user needs. A wireframe then fixes the placement and priority of information before any color or decoration, which keeps discussion on structure and helps stakeholders agree. To make the page clear, four principles are applied: contrast to highlight priority, repetition for consistency, alignment for order, and proximity to group related items. All of this is guided by user-centered design (UCD), which starts from what the user needs and aims to improve usability and accessibility. Good design, therefore, is planned from the user inward — who they are, what goes where, and how to make it clear.",
+    "usability — how easily users can use the site.",
+    "accessibility — usable by a wide range of people.",
+    "4-2 - Information Design and User Experience for Websites 4-2 — Information Design and User Experience for Websites",
+    "Exercise",
+    "1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.",
+    "2 Read the following passage and answer each question.",
+    "When designing a website, it is important to view it from the user's perspective. First, create a ( a ), in which a typical user image is set up as a concrete person, and clarify \"what this user needs.\" Next, create a ( b ), a blueprint for determining the placement and priority of information. In design, to improve viewability and clarity, the ( c )—contrast, repetition, alignment, and proximity—should be kept in mind.",
+    "1. Fill in the blanks (a)–(c).",
+    "3 Answer the following questions.",
+    "(1) From the following options (A–D), choose the one that is NOT included in the four principles of design (CRAP principles).",
+    "A Contrast",
+    "B Encryption",
+    "C Alignment",
+    "D Proximity",
+    "(2) From the following options (A–D), choose the one that most appropriately describes the concept of user-centered design.",
+    "A Prioritize the design that the developer finds easy to use.",
+    "B Place the highest importance on visual design.",
+    "C Begin the design from the user needs.",
+    "D Use as many of the latest technologies as possible.",
+    "REFLECT & CHALLENGE",
+    "Reflect: On a website you find confusing, which CRAP principle seems most broken, and why? Challenge: Your clinic can fund only one accessibility improvement this year. For the low-vision or no-Internet user you identified, choose one CRAP principle to apply — and say what you would give up (a decoration or feature) to make room for it, and why that trade-off serves the user better.",
+    "Key takeaway",
+    "Remember:",
+    "Persona (who) → wireframe (where) → CRAP (make it clear) → UCD (decide for the user). Design from the user inward.",
+    "4-2 — Information Design and User Experience for Websites",
+    "Lesson 4-3",
+    "Methods for Evaluating Websites",
+    "Learning Objectives",
+    "Distinguish qualitative from quantitative evaluation, and explain the major indicators used in web analytics.",
+    "Explain how heuristic evaluation works, and why combining both approaches gives a clearer picture of a website.",
+    "How do you know whether a website works well for its users? You can watch real users try it and ask what confuses them — that is qualitative evaluation. Or you can count how many people visit, how long they stay, and how many buy — that is quantitative evaluation. Numbers tell you how much is happening; users' voices tell you why. The best teams use both, together with expert checks, to see a site clearly and improve it.",
+    "? Guiding question: How can a website be evaluated, and why is it useful to combine numbers with users' voices?",
+    "Key Fact:",
+    "Websites are evaluated qualitatively (why — usability tests, interviews, heuristic checks) and quantitatively (how much — web analytics: PV, bounce rate, CVR); combining both gives the clearest picture.",
+    "Key Concepts:",
+    "• qualitative evaluation • quantitative evaluation • web analytics • PV / bounce rate / CVR • heuristic evaluation Point!",
+    "1. Qualitative and Quantitative Evaluation",
+    "(1) Methods for evaluation generally fall into two main categories: (qualitative evaluation) and (quantitative evaluation). These evaluation methods are used in a wide range of applications, and the same concepts apply to website evaluation.",
+    "qualitative evaluation — the \"why\" from users' voices and behavior.",
+    "quantitative evaluation — the \"how much\" from numerical data.",
+    "| Evaluation method | Description (purpose) | Specific techniques |",
+    "| --- | --- | --- |",
+    "| Qualitative evaluation | Explore in depth the “reasons” behind users’ psychology and behavior, and evaluate qualitative aspects that cannot be expressed in numbers. | • Usability testing: observe actual operations to identify points that are hard to use. • Interviews: hear users’ direct voices to understand their needs and dissatisfactions. | | Quantitative evaluation | Use numerical data such as access counts and time, and evaluate the current state objectively and statistically. | • Web analytics: analyze metrics such as PV count and time spent. • A/B testing: compare two options to verify which leads to better results. | Qualitative watches users; quantitative reads numbers.",
+    "(2) Qualitative evaluation is suited to exploring the cause of “why is it hard to use,” while quantitative evaluation is suited to grasping the overall trend of “how much is it being used.” By combining both, more accurate evaluation is possible.",
+    "2. Major Indicators in Web Analytics",
+    "(1) (Web analytics)...a technique for analyzing how a website is accessed using numerical values; it is the central method of quantitative evaluation for websites. The following indicators are commonly used.",
+    "Would counting visits tell you why people leave a page? Which method would?"
    ]
   }
  ],

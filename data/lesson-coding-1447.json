@@ -1,7 +1,7 @@
 {
  "id": "coding-1447",
  "title": "How AI Works",
- "title_source": "page-header",
+ "title_source": "header",
  "subject": "coding",
  "unit": "الوحدة 1 — الوحدة 1",
  "term": 1,
@@ -16,51 +16,123 @@
  },
  "text": [
   {
-   "h": "صفحة 14",
+   "h": "",
    "p": [
-    "1-2 - How AI Works\nWhen you use a phone, AI is often at work. A spam filter sorts your email, a store recommends products you might buy, a translation app changes one language into another, and ChatGPT generates text from a prompt. These are all examples of AI, but they are not all the same kind. AI includes machine learning, within machine learning is deep learning, and today's generative AI systems are built on deep learning — a series of nested technologies, each more specialized than the last.\n? Guiding question: What is AI, and how are machine learning, deep learning, and generative AI related?\nExplore • In Pairs\nWith a partner, list three tasks a phone or computer does for you that seem to need \"intelligence\" (for example, sorting spam, recommending a video, or translating text). Then predict: does the computer follow fixed rules, or does it learn from examples? Give one reason.\nPoint!\n1. What is Artificial Intelligence (AI)?\n(1) (AI (Artificial Intelligence))...a general term for technologies that reproduce or perform intelligent human behavior (learning, reasoning, judgment, etc.) on a computer.\ne.g., speech recognition, image recognition, translation\n2. The Relationship between AI and Machine Learning\n(1) Within AI technologies, there is machine learning; within machine learning, there is deep learning; and within deep learning, there is generative AI. The broad field of AI includes increasingly specialized technologies as a series of nested categories.\n1-2 - How AI Works\n13"
-   ]
-  },
-  {
-   "h": "صفحة 15",
-   "p": [
-    "1-2 - How AI Works\nHierarchy of AI Technologies\nAI (Artificial Intelligence)\nReproducing human intelligent behavior\nMachine Learning\nLearning patterns from data\nDeep Learning\nUsing neural networks\nGenerative AI\ne.g. ChatGPT, image generation\nHierarchy of AI Technologies\n(2) (Machine Learning)...one of the learning technologies that makes AI work. It learns patterns from data to make predictions and judgments.\ne.g., spam filters, product recommendations\n(3) (Deep Learning)...an advanced technology within machine learning that uses neural networks. It learns complex patterns using large-scale data.\ne.g., image analysis for autonomous driving, speech synthesis\n(4) (Neural network)...a system modeled after the workings of the nerve cells (neurons) of the human brain. By connecting many components, it learns from data and becomes capable of making complex judgments. It is the core technology supporting recent advances in AI.\nA neural network: simple parts, connected in layers\nInput layer\nHidden layer\nHidden layer\nOutput layer\nA neural network connects many simple components.\n(5) (Generative AI)...AI technology that uses deep learning to generate new data (text, images, audio, programs, etc.).\ne.g., ChatGPT, image generation AIs\nGenerative AI creates new text, images, and audio\nPrompt\nGenerative AI\nText\nImage\nAudio\nGenerative AI creates new text, images, and audio.\n1-2 - How AI Works\n14"
-   ]
-  },
-  {
-   "h": "صفحة 16",
-   "p": [
-    "1-2 - How AI Works\nWorked Example\n(1) Mark each statement (A-D) with O if true or x if false.\nA Machine learning is one of the technologies that makes AI work.\nB Deep learning is a completely different technology from machine learning.\nC Generative AI is a technology that uses deep learning to generate new data.\nD AI and machine learning have the same meaning.\n(2) Match each description (a-c) with the most appropriate term from the choices below (A-C).\na A technology that learns patterns from data to make predictions and judgments\nb A technology that uses neural networks to learn complex patterns\nc A technology that generates new data such as text and images\n[Choices] A Machine learning B Deep learning C Generative AI\n✓ Solution\n(1)\nA Machine learning is one of the learning technologies that makes AI work. Therefore, O.\nB Deep learning is a type of machine learning (an advanced technology within machine learning). Therefore, x.\nC Correct description of generative AI. Therefore, O.\nD AI is a broad concept, and machine learning is one of the technologies within it. They do not have the same meaning. Therefore, x.\n(2)\na: Learning patterns from data is machine learning. A\nb: Using neural networks is deep learning. B\nc: Generating new data is generative AI. C\n1-2 - How AI Works\n15"
-   ]
-  },
-  {
-   "h": "صفحة 17",
-   "p": [
-    "1-2 - How AI Works\nTry\n1 Answer the following questions.\n1. What is the general term, expressed by a two-letter abbreviation, for technologies that reproduce or perform intelligent human behavior on a computer?\n2. What is the term for the learning technology that makes AI work by learning patterns from data to make predictions and judgments?\n3. What is the term for the advanced technology within machine learning that uses neural networks?\n4. What is the term for the AI technology that uses deep learning to generate new data?\n2 Answer the following questions.\n(1) From the following options (A-D), choose the one that correctly describes the relationship between AI, machine learning, deep learning, and generative AI.\nA AI > Deep Learning > Machine Learning > Generative AI\nB Machine Learning > AI > Generative AI > Deep Learning\nC AI > Machine Learning > Deep Learning > Generative AI\nD Generative AI > Deep Learning > Machine Learning > AI\n(2) From the following options (A-D), choose the one that is NOT an appropriate example of generative AI.\nA ChatGPT\nB Image generation AI\nC Spam filter\nD Audio generation AI\nThink as an Engineer — Investigate & Decide\nStarting from the Think It Through note about hallucination, investigate further and decide.\n1 • Investigate. Find one documented example where a generative AI gave an answer that sounded correct but was actually wrong (a \"hallucination\"). Record its source — a news article, an official report, or a prompt you tested yourself with a screenshot — and note where you found it. Do not rely on an example recalled from memory without a source.\n2 • Weigh it up. Note one benefit and one risk of using generative AI to write a school report — for the student, and for the teacher.\n3 • Decide. Should generative AI be allowed for homework in your school? Recommend one rule and give two reasons.\n1-2 - How AI Works\n16"
-   ]
-  },
-  {
-   "h": "صفحة 18",
-   "p": [
-    "1-2 - How AI Works\nStuck? One benefit is speed; one risk is that the answer may be factually incorrect, so it must be checked.\nKEY TERMS\ndeep learning - uses neural networks to learn complex patterns.\ngenerative AI - uses deep learning to generate new data.\nIn a New Context\nA farmer wants to use Al to distinguish healthy crops from diseased ones in photographs. Using what you learned about deep learning and image analysis, explain what the Al would need to learn from, and identify one reason its judgment might be wrong.\nLesson Question - Answered\nThe lesson question asked what Al is and how machine learning, deep learning, and generative Al are related. Al is a general term for technologies that reproduce or perform intelligent human behavior on a computer, and machine learning, deep learning, and generative Al are increasingly specialized fields nested within it rather than parallel to it. The key idea from this lesson is that these are not four separate technologies to learn in isolation, but one broad field understood at different levels of specialization.\nExercise\nREFLECT & CHALLENGE\nReflect: Before this lesson, did you think Al was one single technology? How has your idea changed? Which of the four - Al, machine learning, deep learning, generative AI - was hardest to tell apart, and why?\nChallenge: Generative Al can create text, images, and audio. Suggest one useful use and one possible misuse, and say how the misuse could be reduced.\n1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.\n2 Read the following passage and answer each question.\nThe general term for technologies that reproduce or perform intelligent human behavior on a computer is ( a ). One of the learning technologies that makes ( a ) work by learning patterns from data is ( b ). Within ( b ), an advanced technology that uses neural networks is ( c ). Furthermore, the technology that uses ( c ) to generate new data is ( d ).\n1. Fill in the blanks (a)-(d).\n1-2 - How AI Works\n17"
-   ]
-  },
-  {
-   "h": "صفحة 19",
-   "p": [
-    "1-2 - How AI Works\n3 Answer the following questions.\n(1) For each example (a-d), indicate which of the following is most closely related: A Machine learning, B Deep learning, C Generative AI.\na Automatically sorting spam emails\nb Recognizing pedestrians in the road in autonomous driving\nc Automatically generating new images from text\nd Recommending products based on a user's purchase history\n(2) From the following options (A-D), choose the one that most appropriately describes the relationship between AI, machine learning, deep learning, and generative AI.\nA Machine learning is a type of AI, and deep learning is a type of machine learning.\nB AI is a type of machine learning, and generative AI is a type of AI.\nC Deep learning and machine learning are completely different technologies.\nD Generative AI is a technology that generates data without using machine learning.\nKey takeaway\nRemember:\nAI is the broad field; machine learning sits inside it, deep learning inside machine learning, and today's generative AI is built on deep learning - from the broadest idea to the most specialized.\n1-2 - How AI Works\n18"
-   ]
-  },
-  {
-   "h": "صفحة 20",
-   "p": [
-    "1-3 - AI in Daily Life and Industry\nLesson 1-3\nAI in Daily Life and Industry\n- | Learning Objectives\n• Give examples of how AI is used in daily life and various industries.\n• Explain what AI is good at and what requires caution when using AI.\n1-3 - AI in Daily Life and Industry\n19"
-   ]
-  },
-  {
-   "h": "صفحة 21",
-   "p": [
-    "1-3 - AI in Daily Life and Industry\nAI is already part of many everyday services. A video site recommends the next clip, a voice assistant answers a spoken question, a translation tool converts text on a foreign menu, and a phone unlocks by recognizing your face. In industry, AI analyzes medical images, predicts when a machine will fail, and plans delivery routes. AI is effective at identifying patterns in data, but it is not suited to every task, and some uses require caution.\nKey Fact:\nAI is good at finding patterns in data, but human judgment is still needed where ethics, privacy, and responsibility are involved.\nKey Concepts:\n• recommendation system\n• voice assistant\n• machine translation\n• face recognition\n• image-diagnosis AI\n• predictive maintenance\n• black-box problem\n• hallucination\n? Guiding question: Where is AI used in daily life and industry, what is AI good at, and what needs caution?\nExplore • In Pairs\nWith a partner, list three services you used this week that think used AI (for example, a video recommendation, a voice assistant, or a translation). For each, predict what data the AI needed to do its job. Then decide together: which one would matter most if it made a mistake?\nPoint!\n1. Use of AI in Daily Life\n(1) Various AI technologies are already in use around us.\n| Service | Role of AI | Examples |\n| --- | --- | --- |\n| **Recommendation systems** | Predict preferences from past behavior data and display recommendations. | YouTube, Amazon, Spotify, etc. |\n| **Voice assistants** | Recognize a voice, understand commands, and execute them. | Siri, Google Assistant, etc. |\n| **Machine translation** | Automatically translate text into different languages. | Google Translate, DeepL, etc. |\n| **Face recognition** | Automatically detect and identify human faces in photographs. | Smartphone unlocking, etc. |\nRecommenders match new items to your past choices.\nEveryday AI services\nFour everyday-life AI services\nKEY TERMS\nrecommendation system — a system that predicts preferences from past behavior data and displays recommendations.\n1-3 - AI in Daily Life and Industry\n20"
+    "When you use a phone, AI is often at work. A spam filter sorts your email, a store recommends products you might buy, a translation app changes one language into another, and ChatGPT generates text from a prompt. These are all examples of AI, but they are not all the same kind. AI includes machine learning, within machine learning is deep learning, and today's generative AI systems are built on deep learning — a series of nested technologies, each more specialized than the last.",
+    "? Guiding question: What is AI, and how are machine learning, deep learning, and generative AI related?",
+    "Explore • In Pairs",
+    "With a partner, list three tasks a phone or computer does for you that seem to need \"intelligence\" (for example, sorting spam, recommending a video, or translating text). Then predict: does the computer follow fixed rules, or does it learn from examples? Give one reason.",
+    "Point!",
+    "1. What is Artificial Intelligence (AI)?",
+    "(1) (AI (Artificial Intelligence))...a general term for technologies that reproduce or perform intelligent human behavior (learning, reasoning, judgment, etc.) on a computer.",
+    "e.g., speech recognition, image recognition, translation 2. The Relationship between AI and Machine Learning (1) Within AI technologies, there is machine learning; within machine learning, there is deep learning; and within deep learning, there is generative AI. The broad field of AI includes increasingly specialized technologies as a series of nested categories.",
+    "Hierarchy of AI Technologies",
+    "AI (Artificial Intelligence)",
+    "Reproducing human intelligent behavior",
+    "Machine Learning",
+    "Learning patterns from data",
+    "Deep Learning",
+    "Using neural networks",
+    "Generative AI",
+    "e.g. ChatGPT, image generation",
+    "Hierarchy of AI Technologies",
+    "(2) (Machine Learning)...one of the learning technologies that makes AI work. It learns patterns from data to make predictions and judgments.",
+    "e.g., spam filters, product recommendations",
+    "(3) (Deep Learning)...an advanced technology within machine learning that uses neural networks. It learns complex patterns using large-scale data.",
+    "e.g., image analysis for autonomous driving, speech synthesis (4) (Neural network)...a system modeled after the workings of the nerve cells (neurons) of the human brain. By connecting many components, it learns from data and becomes capable of making complex judgments. It is the core technology supporting recent advances in AI.",
+    "A neural network: simple parts, connected in layers",
+    "Input layer",
+    "Hidden layer",
+    "Hidden layer",
+    "Output layer",
+    "A neural network connects many simple components.",
+    "(5) (Generative AI)...AI technology that uses deep learning to generate new data (text, images, audio, programs, etc.).",
+    "e.g., ChatGPT, image generation AIs",
+    "Generative AI creates new text, images, and audio",
+    "Prompt",
+    "Generative AI",
+    "Text",
+    "Image",
+    "Audio",
+    "Generative AI creates new text, images, and audio.",
+    "Worked Example",
+    "(1) Mark each statement (A-D) with O if true or x if false.",
+    "A Machine learning is one of the technologies that makes AI work.",
+    "B Deep learning is a completely different technology from machine learning.",
+    "C Generative AI is a technology that uses deep learning to generate new data.",
+    "D AI and machine learning have the same meaning.",
+    "(2) Match each description (a-c) with the most appropriate term from the choices below (A-C).",
+    "a A technology that learns patterns from data to make predictions and judgments b A technology that uses neural networks to learn complex patterns c A technology that generates new data such as text and images [Choices] A Machine learning B Deep learning C Generative AI",
+    "✓ Solution",
+    "(1) A Machine learning is one of the learning technologies that makes AI work. Therefore, O.",
+    "B Deep learning is a type of machine learning (an advanced technology within machine learning). Therefore, x.",
+    "C Correct description of generative AI. Therefore, O.",
+    "D AI is a broad concept, and machine learning is one of the technologies within it. They do not have the same meaning. Therefore, x.",
+    "(2) a: Learning patterns from data is machine learning. A",
+    "b: Using neural networks is deep learning. B",
+    "c: Generating new data is generative AI. C",
+    "Try",
+    "1 Answer the following questions.",
+    "1. What is the general term, expressed by a two-letter abbreviation, for technologies that reproduce or perform intelligent human behavior on a computer? 2. What is the term for the learning technology that makes AI work by learning patterns from data to make predictions and judgments? 3. What is the term for the advanced technology within machine learning that uses neural networks? 4. What is the term for the AI technology that uses deep learning to generate new data? 2 Answer the following questions.",
+    "(1) From the following options (A-D), choose the one that correctly describes the relationship between AI, machine learning, deep learning, and generative AI.",
+    "A AI > Deep Learning > Machine Learning > Generative AI B Machine Learning > AI > Generative AI > Deep Learning C AI > Machine Learning > Deep Learning > Generative AI D Generative AI > Deep Learning > Machine Learning > AI (2) From the following options (A-D), choose the one that is NOT an appropriate example of generative AI.",
+    "A ChatGPT",
+    "B Image generation AI",
+    "C Spam filter",
+    "D Audio generation AI",
+    "Think as an Engineer — Investigate & Decide",
+    "Starting from the Think It Through note about hallucination, investigate further and decide.",
+    "1 • Investigate. Find one documented example where a generative AI gave an answer that sounded correct but was actually wrong (a \"hallucination\"). Record its source — a news article, an official report, or a prompt you tested yourself with a screenshot — and note where you found it. Do not rely on an example recalled from memory without a source.",
+    "2 • Weigh it up. Note one benefit and one risk of using generative AI to write a school report — for the student, and for the teacher.",
+    "3 • Decide. Should generative AI be allowed for homework in your school? Recommend one rule and give two reasons.",
+    "Stuck? One benefit is speed; one risk is that the answer may be factually incorrect, so it must be checked.",
+    "KEY TERMS",
+    "deep learning - uses neural networks to learn complex patterns.",
+    "generative AI - uses deep learning to generate new data.",
+    "In a New Context",
+    "A farmer wants to use Al to distinguish healthy crops from diseased ones in photographs. Using what you learned about deep learning and image analysis, explain what the Al would need to learn from, and identify one reason its judgment might be wrong.",
+    "Lesson Question - Answered",
+    "The lesson question asked what Al is and how machine learning, deep learning, and generative Al are related. Al is a general term for technologies that reproduce or perform intelligent human behavior on a computer, and machine learning, deep learning, and generative Al are increasingly specialized fields nested within it rather than parallel to it. The key idea from this lesson is that these are not four separate technologies to learn in isolation, but one broad field understood at different levels of specialization.",
+    "Exercise",
+    "REFLECT & CHALLENGE",
+    "Reflect: Before this lesson, did you think Al was one single technology? How has your idea changed? Which of the four - Al, machine learning, deep learning, generative AI - was hardest to tell apart, and why? Challenge: Generative Al can create text, images, and audio. Suggest one useful use and one possible misuse, and say how the misuse could be reduced.",
+    "1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.",
+    "2 Read the following passage and answer each question.",
+    "The general term for technologies that reproduce or perform intelligent human behavior on a computer is ( a ). One of the learning technologies that makes ( a ) work by learning patterns from data is ( b ). Within ( b ), an advanced technology that uses neural networks is ( c ). Furthermore, the technology that uses ( c ) to generate new data is ( d ).",
+    "1. Fill in the blanks (a)-(d).",
+    "3 Answer the following questions.",
+    "(1) For each example (a-d), indicate which of the following is most closely related: A Machine learning, B Deep learning, C Generative AI.",
+    "a Automatically sorting spam emails",
+    "b Recognizing pedestrians in the road in autonomous driving",
+    "c Automatically generating new images from text",
+    "d Recommending products based on a user's purchase history (2) From the following options (A-D), choose the one that most appropriately describes the relationship between AI, machine learning, deep learning, and generative AI.",
+    "A Machine learning is a type of AI, and deep learning is a type of machine learning.",
+    "B AI is a type of machine learning, and generative AI is a type of AI.",
+    "C Deep learning and machine learning are completely different technologies.",
+    "D Generative AI is a technology that generates data without using machine learning.",
+    "Key takeaway",
+    "Remember:",
+    "AI is the broad field; machine learning sits inside it, deep learning inside machine learning, and today's generative AI is built on deep learning - from the broadest idea to the most specialized.",
+    "Lesson 1-3",
+    "AI in Daily Life and Industry",
+    "- | Learning Objectives • Give examples of how AI is used in daily life and various industries.",
+    "• Explain what AI is good at and what requires caution when using AI.",
+    "AI is already part of many everyday services. A video site recommends the next clip, a voice assistant answers a spoken question, a translation tool converts text on a foreign menu, and a phone unlocks by recognizing your face. In industry, AI analyzes medical images, predicts when a machine will fail, and plans delivery routes. AI is effective at identifying patterns in data, but it is not suited to every task, and some uses require caution.",
+    "Key Fact:",
+    "AI is good at finding patterns in data, but human judgment is still needed where ethics, privacy, and responsibility are involved.",
+    "Key Concepts:",
+    "• recommendation system • voice assistant • machine translation • face recognition • image-diagnosis AI • predictive maintenance • black-box problem • hallucination ? Guiding question: Where is AI used in daily life and industry, what is AI good at, and what needs caution?",
+    "Explore • In Pairs",
+    "With a partner, list three services you used this week that think used AI (for example, a video recommendation, a voice assistant, or a translation). For each, predict what data the AI needed to do its job. Then decide together: which one would matter most if it made a mistake? Point!",
+    "1. Use of AI in Daily Life",
+    "(1) Various AI technologies are already in use around us.",
+    "| Service | Role of AI | Examples |",
+    "| --- | --- | --- |",
+    "| **Recommendation systems** | Predict preferences from past behavior data and display recommendations. | YouTube, Amazon, Spotify, etc. | | **Voice assistants** | Recognize a voice, understand commands, and execute them. | Siri, Google Assistant, etc. | | **Machine translation** | Automatically translate text into different languages. | Google Translate, DeepL, etc. | | **Face recognition** | Automatically detect and identify human faces in photographs. | Smartphone unlocking, etc. | Recommenders match new items to your past choices.",
+    "Everyday AI services",
+    "Four everyday-life AI services",
+    "KEY TERMS",
+    "recommendation system — a system that predicts preferences from past behavior data and displays recommendations."
    ]
   }
  ],

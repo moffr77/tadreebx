@@ -1,7 +1,7 @@
 {
  "id": "coding-1456",
  "title": "Fundamentals of Frontend Technology",
- "title_source": "page-header",
+ "title_source": "header",
  "subject": "coding",
  "unit": "الوحدة 3 — الوحدة 3",
  "term": 1,
@@ -16,39 +16,110 @@
  },
  "text": [
   {
-   "h": "صفحة 72",
+   "h": "",
    "p": [
-    "3-3 - Fundamentals of Frontend Technology\nWorked Example\n(1) Mark each statement (A-D) with O if true or x if false.\nA HTML is a technology that defines the structure (skeleton) of a web page.\nB CSS is a technology that adds behavior to a web page.\nC Responsive design is a concept in which the layout is automatically adjusted according to different screen sizes.\nD Using a framework eliminates the need to write all code from scratch and allows efficient development.\n(2) Match each role (a-c) with the most appropriate technology from the choices below (A-C).\na Defines the structure of a web page\nb Specifies the appearance of a web page\nc Adds behavior and interactivity to a web page\n[Choices] A HTML B CSS C JavaScript\nSolution\n(1)\nA HTML defines the structure of a web page. Therefore, O.\nB CSS is a technology that specifies the appearance of a web page. Adding behavior is JavaScript. Therefore, x.\nC Correct definition of responsive design. Therefore, O.\nD Correct description of the benefit of frameworks. Therefore, O.\n(2)\na: Defining structure is HTML. A\nb: Specifying appearance is CSS. B\nc: Adding behavior is JavaScript. C\nPAUSE & THINK\nWhy does a screen reader understand a page better when it uses <header>, <nav>, and <main> instead of plain boxes?\nEXAM-STYLE QUESTION\nExplain how HTML, CSS, and JavaScript each contribute to a library page that lists books, is styled, and filters the results as the user types. [6] Refer to: structure, appearance, behavior.\n71"
-   ]
-  },
-  {
-   "h": "صفحة 73",
-   "p": [
-    "3-3 - Fundamentals of Frontend Technology\nTry\n1 Answer the following questions.\n1. What is the four-letter abbreviation for the technology that defines the structure (skeleton) of a web page?\n2. What is the three-letter abbreviation for the technology that specifies the appearance of a web page (colors, layout, size, etc.)?\n3. What is the term for the technology that adds behavior and interactivity to a web page?\n4. What is the term for the design concept in which the layout is automatically adjusted according to different screen sizes?\n2 Answer the following questions.\n(1) From the following options (A-D), choose the one that is NOT an appropriate benefit of using semantic HTML.\nA Screen reader software can correctly understand the structure of the page.\nB Search engines can more easily understand the content of a web page.\nC The display speed of a web page necessarily becomes faster.\nD Information becomes easier to convey to users with visual impairments.\n(2) From the following options (A-D), choose the one that most appropriately describes a framework.\nA A language for defining the structure of a web page\nB A structure for making web application development more efficient\nC A technology for encrypting data and sending it safely\nD A design concept for supporting different screen sizes\nThink as an Engineer - Investigate & Decide\nA student club wants a simple web page that lists its events, is styled in the club's colors, and has a button showing how many people have signed up.\nWrite everything in one file\nUse HTML, CSS, and JavaScript for their proper roles\n1 • Observe first. Open one web page you use often and note two things on it that change when you click or type. Then, for three features of the club page - the list of events, the club's colors and layout, and the live sign-up counter - say which technology (HTML, CSS, or JavaScript) does each, and why.\n2 • Make it reach everyone. Name one change that would make the page easier to read on a phone (responsive design), and one semantic-HTML choice that would help a screen reader.\nPAUSE & THINK\nWhich of the benefits below is about how the page looks, and which is about how well others can find and read it?\n72"
-   ]
-  },
-  {
-   "h": "صفحة 74",
-   "p": [
-    "3-3 - Fundamentals of Frontend Technology\n3 • Decide. Recommend whether the club should separate HTML, CSS, and JavaScript, and give two reasons. In pairs, compare your role assignments and agree together on what the sign-up counter needs.\nGive evidence for your answer.\nStuck? HTML holds the content; CSS styles it; JavaScript makes it react and update.\nIn a New Context\nA news site must look good on phones and be found easily by search engines. Using what you learned, name one responsive-design choice and one semantic-HTML choice it should make, and say what each one improves.\nLesson Question - Answered\nThe lesson asked how HTML, CSS, and JavaScript work together and what makes a modern frontend strong. A web page is built from three technologies with independent roles: HTML defines the structure, CSS specifies the appearance, and JavaScript adds behavior and interactivity - combined, they create the page. A modern frontend goes further: semantic HTML uses meaningful tags so screen readers and search engines understand the page (improving accessibility and SEO); responsive design adjusts the layout to any screen size, with a mobile-first approach; and frameworks such as React, Vue, and Next.js provide ready-made functions so developers build efficiently without writing everything from scratch. A modern web page is therefore not one technology but a combination - structured, styled, interactive, meaningful, adaptable, and efficient to build.\nExercise\nKEY TERMS\naccessibility — usable by people with impairments.\nSEO — being found by search engines.\nREFLECT & CHALLENGE\nReflect: Of structure, style, and behavior, which do you notice most when a web page is badly made, and why? Challenge: Name one website you use and describe one thing HTML, CSS, and JavaScript each do on it.\n73"
-   ]
-  },
-  {
-   "h": "صفحة 75",
-   "p": [
-    "3-3 - Fundamentals of Frontend Technology\n1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.\n2 Read the following passage and answer each question.\nWeb pages are mainly composed of three technologies: ( a ), which defines the structure of the page; ( b ), which specifies the appearance; and ( c ), which adds behavior and interactivity. The concept of adjusting the layout according to different screen sizes such as PCs, smartphones, and tablets is called ( d ).\n1. Fill in the blanks (a)-(d).\n3 Answer the following questions.\n(1) For each of tasks (a-f), indicate which technology is used to achieve it: A HTML, B CSS, C JavaScript.\na Describing the structure of headings and paragraphs\nb Changing the color and size of text\nc Updating part of the screen when a button is pressed\nd Placing images and links\ne Setting the background color of the entire page\nf Validating the contents entered into a form\n(2) From the following options (A-D), choose the one that most appropriately describes the reason responsive design is needed.\nA To improve the display speed of websites\nB Because websites are accessed from various devices such as PCs, smartphones, and tablets\nC To raise rankings in search engines\nD To add behavior to web pages\nKey takeaway\nRemember:\nHTML structures, CSS styles, JavaScript behaves - and semantic HTML, responsive design, and frameworks make a modern frontend meaningful, adaptable, and efficient.\n74"
-   ]
-  },
-  {
-   "h": "صفحة 76",
-   "p": [
-    "4-1 - Types and Characteristics of Media\nLesson 4-1\nTypes and Characteristics of Media\nLearning Objectives\nCompare the characteristics of different media, and explain the strengths and constraints of websites.\nChoose suitable media for a given purpose and audience, and justify the choice.\n4-1 - Types and Characteristics of Media\n75"
-   ]
-  },
-  {
-   "h": "صفحة 77",
-   "p": [
-    "4-1 - Types and Characteristics of Media\nBefore building a website, it helps to ask: why a website at all? TV reaches millions at once but only one way. Radio can be received almost anywhere but conveys sound only. A newspaper lasts on paper without the Internet. A website combines text, images, and video, updates at any time, and can even respond through forms — while SNS (social networking services) spreads news the fastest of all. Each medium has its own strengths and constraints, so the smart choice depends on the message and the audience.\nKey Fact:\nEach medium has different strengths and constraints; choosing the right medium — often several combined — depends on the purpose and the target audience.\nKey Concepts:\n• TV / radio / newspaper\n• website / SNS\n• one-way / two-way\n• strengths / constraints\n• combining media\n? Guiding question: What are the strengths and constraints of different media, and how do you choose the right one for a purpose and audience?\nPoint!\n1. Comparison of the Characteristics of Different Media\n(1) Each medium for conveying information has different characteristics. When planning a website, it is important to understand the differences from other media.\nKEY TERMS\none-way — from sender to receiver only.\ntwo-way — users can respond and share.\n| Medium | Information conveyed | Characteristics |\n| --- | --- | --- |\n| TV | Video + audio | Reaches many people simultaneously. Appeals to sight and hearing. One-way, from sender to receiver. |\n| Radio | Audio | Appeals only to hearing. Can be received almost anywhere and alongside other tasks. One-way. |\n| Newspaper | Text + images | Remains physically as a printed medium. Can be read without an Internet connection. One-way. |\n| Website | Text + images + video + audio | Diverse information can be combined. Can be updated at any time. Basically one-way, but two-way interaction is also possible through forms, comments, etc. |\n| SNS | Text + images + video + audio | Highly effective at spreading information rapidly. Users can post and share information. Two-way. |\n2. Strengths and Constraints of Websites\n(1) Strengths of websites\n① Diverse information such as text, images, and video can be combined and presented.\n② Information can be updated at any time.\n③ Can be accessed from almost anywhere in the world.\n④ Two-way interaction with users is possible through forms, comments, etc.\n⑤ Can be used with just a browser; no dedicated app installation is required.\nTraditional and digital media, side by side.\n4-1 - Types and Characteristics of Media\n76"
+    "3-3 - Fundamentals of Frontend Technology",
+    "Worked Example",
+    "(1) Mark each statement (A-D) with O if true or x if false.",
+    "A HTML is a technology that defines the structure (skeleton) of a web page.",
+    "B CSS is a technology that adds behavior to a web page.",
+    "C Responsive design is a concept in which the layout is automatically adjusted according to different screen sizes.",
+    "D Using a framework eliminates the need to write all code from scratch and allows efficient development.",
+    "(2) Match each role (a-c) with the most appropriate technology from the choices below (A-C).",
+    "a Defines the structure of a web page",
+    "b Specifies the appearance of a web page",
+    "c Adds behavior and interactivity to a web page",
+    "[Choices] A HTML B CSS C JavaScript",
+    "Solution",
+    "(1) A HTML defines the structure of a web page. Therefore, O.",
+    "B CSS is a technology that specifies the appearance of a web page. Adding behavior is JavaScript. Therefore, x.",
+    "C Correct definition of responsive design. Therefore, O.",
+    "D Correct description of the benefit of frameworks. Therefore, O.",
+    "(2)",
+    "a: Defining structure is HTML. A",
+    "b: Specifying appearance is CSS. B",
+    "c: Adding behavior is JavaScript. C",
+    "PAUSE & THINK",
+    "Why does a screen reader understand a page better when it uses <header>, <nav>, and <main> instead of plain boxes?",
+    "EXAM-STYLE QUESTION",
+    "Explain how HTML, CSS, and JavaScript each contribute to a library page that lists books, is styled, and filters the results as the user types. [6] Refer to: structure, appearance, behavior.",
+    "3-3 - Fundamentals of Frontend Technology",
+    "Try",
+    "1 Answer the following questions.",
+    "1. What is the four-letter abbreviation for the technology that defines the structure (skeleton) of a web page? 2. What is the three-letter abbreviation for the technology that specifies the appearance of a web page (colors, layout, size, etc.)? 3. What is the term for the technology that adds behavior and interactivity to a web page? 4. What is the term for the design concept in which the layout is automatically adjusted according to different screen sizes? 2 Answer the following questions.",
+    "(1) From the following options (A-D), choose the one that is NOT an appropriate benefit of using semantic HTML.",
+    "A Screen reader software can correctly understand the structure of the page.",
+    "B Search engines can more easily understand the content of a web page.",
+    "C The display speed of a web page necessarily becomes faster.",
+    "D Information becomes easier to convey to users with visual impairments.",
+    "(2) From the following options (A-D), choose the one that most appropriately describes a framework.",
+    "A A language for defining the structure of a web page B A structure for making web application development more efficient C A technology for encrypting data and sending it safely D A design concept for supporting different screen sizes",
+    "Think as an Engineer - Investigate & Decide",
+    "A student club wants a simple web page that lists its events, is styled in the club's colors, and has a button showing how many people have signed up.",
+    "Write everything in one file",
+    "Use HTML, CSS, and JavaScript for their proper roles 1 • Observe first. Open one web page you use often and note two things on it that change when you click or type. Then, for three features of the club page - the list of events, the club's colors and layout, and the live sign-up counter - say which technology (HTML, CSS, or JavaScript) does each, and why.",
+    "2 • Make it reach everyone. Name one change that would make the page easier to read on a phone (responsive design), and one semantic-HTML choice that would help a screen reader.",
+    "PAUSE & THINK",
+    "Which of the benefits below is about how the page looks, and which is about how well others can find and read it?",
+    "3-3 - Fundamentals of Frontend Technology",
+    "3 • Decide. Recommend whether the club should separate HTML, CSS, and JavaScript, and give two reasons. In pairs, compare your role assignments and agree together on what the sign-up counter needs.",
+    "Give evidence for your answer.",
+    "Stuck? HTML holds the content; CSS styles it; JavaScript makes it react and update.",
+    "In a New Context",
+    "A news site must look good on phones and be found easily by search engines. Using what you learned, name one responsive-design choice and one semantic-HTML choice it should make, and say what each one improves.",
+    "Lesson Question - Answered",
+    "The lesson asked how HTML, CSS, and JavaScript work together and what makes a modern frontend strong. A web page is built from three technologies with independent roles: HTML defines the structure, CSS specifies the appearance, and JavaScript adds behavior and interactivity - combined, they create the page. A modern frontend goes further: semantic HTML uses meaningful tags so screen readers and search engines understand the page (improving accessibility and SEO); responsive design adjusts the layout to any screen size, with a mobile-first approach; and frameworks such as React, Vue, and Next.js provide ready-made functions so developers build efficiently without writing everything from scratch. A modern web page is therefore not one technology but a combination - structured, styled, interactive, meaningful, adaptable, and efficient to build.",
+    "Exercise",
+    "KEY TERMS",
+    "accessibility — usable by people with impairments.",
+    "SEO — being found by search engines.",
+    "REFLECT & CHALLENGE",
+    "Reflect: Of structure, style, and behavior, which do you notice most when a web page is badly made, and why? Challenge: Name one website you use and describe one thing HTML, CSS, and JavaScript each do on it.",
+    "3-3 - Fundamentals of Frontend Technology",
+    "1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.",
+    "2 Read the following passage and answer each question.",
+    "Web pages are mainly composed of three technologies: ( a ), which defines the structure of the page; ( b ), which specifies the appearance; and ( c ), which adds behavior and interactivity. The concept of adjusting the layout according to different screen sizes such as PCs, smartphones, and tablets is called ( d ).",
+    "1. Fill in the blanks (a)-(d).",
+    "3 Answer the following questions.",
+    "(1) For each of tasks (a-f), indicate which technology is used to achieve it: A HTML, B CSS, C JavaScript.",
+    "a Describing the structure of headings and paragraphs",
+    "b Changing the color and size of text",
+    "c Updating part of the screen when a button is pressed",
+    "d Placing images and links",
+    "e Setting the background color of the entire page",
+    "f Validating the contents entered into a form",
+    "(2) From the following options (A-D), choose the one that most appropriately describes the reason responsive design is needed.",
+    "A To improve the display speed of websites",
+    "B Because websites are accessed from various devices such as PCs, smartphones, and tablets",
+    "C To raise rankings in search engines",
+    "D To add behavior to web pages",
+    "Key takeaway",
+    "Remember:",
+    "HTML structures, CSS styles, JavaScript behaves - and semantic HTML, responsive design, and frameworks make a modern frontend meaningful, adaptable, and efficient.",
+    "Lesson 4-1",
+    "Types and Characteristics of Media",
+    "Learning Objectives",
+    "Compare the characteristics of different media, and explain the strengths and constraints of websites.",
+    "Choose suitable media for a given purpose and audience, and justify the choice.",
+    "Before building a website, it helps to ask: why a website at all? TV reaches millions at once but only one way. Radio can be received almost anywhere but conveys sound only. A newspaper lasts on paper without the Internet. A website combines text, images, and video, updates at any time, and can even respond through forms — while SNS (social networking services) spreads news the fastest of all. Each medium has its own strengths and constraints, so the smart choice depends on the message and the audience.",
+    "Key Fact:",
+    "Each medium has different strengths and constraints; choosing the right medium — often several combined — depends on the purpose and the target audience.",
+    "Key Concepts:",
+    "• TV / radio / newspaper • website / SNS • one-way / two-way • strengths / constraints • combining media ? Guiding question: What are the strengths and constraints of different media, and how do you choose the right one for a purpose and audience? Point!",
+    "1. Comparison of the Characteristics of Different Media (1) Each medium for conveying information has different characteristics. When planning a website, it is important to understand the differences from other media.",
+    "KEY TERMS",
+    "one-way — from sender to receiver only.",
+    "two-way — users can respond and share.",
+    "| Medium | Information conveyed | Characteristics |",
+    "| --- | --- | --- |",
+    "| TV | Video + audio | Reaches many people simultaneously. Appeals to sight and hearing. One-way, from sender to receiver. | | Radio | Audio | Appeals only to hearing. Can be received almost anywhere and alongside other tasks. One-way. | | Newspaper | Text + images | Remains physically as a printed medium. Can be read without an Internet connection. One-way. | | Website | Text + images + video + audio | Diverse information can be combined. Can be updated at any time. Basically one-way, but two-way interaction is also possible through forms, comments, etc. | | SNS | Text + images + video + audio | Highly effective at spreading information rapidly. Users can post and share information. Two-way. |",
+    "2. Strengths and Constraints of Websites",
+    "(1) Strengths of websites ① Diverse information such as text, images, and video can be combined and presented.",
+    "② Information can be updated at any time.",
+    "③ Can be accessed from almost anywhere in the world.",
+    "④ Two-way interaction with users is possible through forms, comments, etc.",
+    "⑤ Can be used with just a browser; no dedicated app installation is required.",
+    "Traditional and digital media, side by side."
    ]
   }
  ],

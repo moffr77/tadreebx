@@ -1,7 +1,7 @@
 {
  "id": "coding-1459",
  "title": "Methods for Evaluating Websites",
- "title_source": "page-header",
+ "title_source": "header",
  "subject": "coding",
  "unit": "الوحدة 4 — الوحدة 4",
  "term": 1,
@@ -16,27 +16,80 @@
  },
  "text": [
   {
-   "h": "صفحة 91",
+   "h": "",
    "p": [
-    "4-3 - Methods for Evaluating Websites\n| Indicator | Meaning | Description |\n| --- | --- | --- |\n| (PV (Page View)) | The total number of times a page has been viewed. | A basic indicator that measures how widely the site is seen and how much exposure it gets. |\n| (Bounce rate) | The proportion of visits that ended after viewing only the first page. | An indicator of whether the page content matched the user's expectations and whether further actions were prompted. |\n| (Conversion rate (CVR)) | The proportion of visits that achieved a target action (purchase, registration, etc.). | A very important indicator that measures how much the site contributes to business results (profits). |\nAnalytics tracks visits, bounce, and conversions.\n3. Heuristic Evaluation\n(1) (Heuristic evaluation)...a method in which experts identify problems in a website's UI (user interface) based on rules of thumb (heuristics). It is a form of qualitative evaluation, used along with usability testing and other methods to investigate the causes of usability problems.\n(2) Major evaluation perspectives\n① Consistency...whether the design and operations are unified across the site.\n② Error prevention...whether the design makes it hard for users to make mistakes.\n③ Visibility of system status...whether system status is clearly indicated to users (e.g., processing indicators, input error messages).\nKEY TERMS\nPV — total page views.\nbounce rate — the share of visits that end after only one page.\nCVR — the share of visits that reach the target action.\nHeuristic review checks a site against usability rules.\nPAUSE & THINK\nMatch the question to the method: \"how many?\" vs \"why?\"\n💡 Worked Example\n(1) Mark each statement (A–D) with ○ if true or × if false.\nA Qualitative evaluation is a method that uses numerical data to evaluate quantitatively.\nB PV (Page View) is an indicator showing the number of times a page has been viewed.\nC The bounce rate is an indicator showing the proportion of visits that achieved a target action.\nD Heuristic evaluation is a method in which experts identify UI problems based on rules of thumb.\n(2) Match each description (a–c) with the most appropriate indicator from the choices below (A–C).\na The number of times a page has been viewed\nb The proportion of visits that ended after viewing only the first page\nc The proportion of visits that achieved a target action\n[Choices] A PV (Page View) B Bounce rate C Conversion rate\n✓ Solution\n4-3 - Methods for Evaluating Websites\n90"
-   ]
-  },
-  {
-   "h": "صفحة 92",
-   "p": [
-    "4-3 - Methods for Evaluating Websites\n(1)\nA Qualitative evaluation observes user voices and behavior to evaluate qualitatively. Using numerical data is quantitative evaluation. Therefore, ×.\nB Correct definition of PV. Therefore, ○.\nC The bounce rate is the proportion of visits that ended after viewing only the first page. The proportion of target action achievement is the conversion rate. Therefore, ×.\nD Correct definition of heuristic evaluation. Therefore, ○.\n(2)\na: The number of page views is PV. A\nb: The proportion who left after only the first page is the bounce rate. B\nc: The proportion who achieved a target is the conversion rate. C\nTry\n1 Answer the following questions.\n1. What is the term for the method that evaluates qualitatively by observing user voices and behavior?\n2. What is the term for the method that evaluates quantitatively using numerical data?\n3. What is the two-letter abbreviation for the indicator showing the number of times a page has been viewed?\n4. What is the term for the method in which experts identify UI problems based on rules of thumb?\n2 Answer the following questions.\n(1) From the following options (A–D), choose all terms that are part of quantitative evaluation methods.\nA Usability testing\nB Web analytics\nC Interviews\nD A/B testing\nEXAM-STYLE QUESTION\nExplain why a website team should use both qualitative and quantitative evaluation rather than only one. [6] Refer to: what numbers show and what users' voices show.\nPAUSE & THINK\nWhich of the four above rely on numbers, and which on people's words?\n4-3 - Methods for Evaluating Websites\n91"
-   ]
-  },
-  {
-   "h": "صفحة 93",
-   "p": [
-    "4-3 - Methods for Evaluating Websites\n(2) From the following options (A–D), choose the one that most appropriately describes the conversion rate.\nA The proportion of times a page has been viewed\nB The proportion of visits that ended after viewing only the first page\nC The proportion of visits that achieved a target action (product purchase, member registration, etc.)\nD The proportion of viewed pages relative to the total number of pages on the site\n⚙️ Think as an Engineer — Investigate & Decide\nA small online bookstore in your city wants to know whether its website really works for customers. You plan how to evaluate it.\n☐ Rely on the owner's opinion\n☐ Use both quantitative and qualitative methods\n1 • Collect data. Ask five classmates who have used an online bookstore to visit any online shop and, for each, record one number you could measure (e.g., how many pages they viewed) and one thing they said was confusing. Put the results in a small table.\n2 • Analyze the signals. Suppose the bookstore's PV is high but its conversion rate is very low. What might that mean — and which method (quantitative or qualitative) would tell you why? Then consider one customer the data may hide — for example, someone shopping only on a small phone screen, or a first-time visitor — and note one difficulty they might face that a raw PV count would never show.\n3 • Decide. Recommend which two evaluation methods the bookstore should use first and give two reasons drawn from the table you built in step\n1. In pairs, compare your choices and agree together on the single most useful indicator to track.\nGive evidence for your answer.\nStuck? Start from the gap in the data: a high PV with a low CVR means people arrive but don't act — so the numbers only point to where to look. Pick the qualitative method (a short usability test or an interview) that answers the exact question your numbers raised.\n4-3 - Methods for Evaluating Websites\n92"
-   ]
-  },
-  {
-   "h": "صفحة 94",
-   "p": [
-    "4-3 - Methods for Evaluating Websites\n🌐 In a New Context\nA school's new website gets many visits, but most people leave after the first page. Name one quantitative indicator that reveals this problem, one qualitative method to find its cause, and one likely fix.\nKEY TERMS\nweb analytics — numbers on how a site is accessed.\nheuristic evaluation — experts check the UI by rules of thumb.\n? Lesson Question — Answered\nThe lesson asked how a website can be evaluated and why numbers and users' voices are combined. Evaluation falls into two kinds. Quantitative evaluation uses numerical data — through web analytics indicators such as PV (how many views), bounce rate (how many leave after the first page), and CVR (how many reach a target action) — to show how much a site is used. Qualitative evaluation explores the reasons behind users' behavior through usability testing, interviews, and heuristic evaluation, in which experts check the UI against rules of thumb. Numbers reveal what is happening but not why; users' voices and expert checks reveal the causes. Combining both — the “how much” and the “why” — gives the most accurate evaluation and the clearest path to improvement.\n★ REFLECT & CHALLENGE\nReflect: If you could see only one metric for a site you use, would you choose PV, bounce rate, or CVR — and why?\nChallenge: A page has a high bounce rate. Design a short qualitative test that would reveal the cause, and say what you would change first.\nExercise\n1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.\n2 Read the following passage and answer each question.\nMethods for evaluating a website include ( a ) evaluation, which observes user voices and behavior, and ( b ) evaluation, which analyzes using numerical data. Typical indicators used in ( b ) evaluation are ( c ), which shows the number of times a page has been viewed; ( d ), which shows the proportion of visits that ended after viewing only the first page; and ( e ), which shows the proportion of visits that achieved a target action.\n1. Fill in the blanks (a)–(e).\n3 Answer the following questions.\n(1) For each of evaluation methods (a–c), indicate which it falls under: A Qualitative evaluation, B Quantitative evaluation.\na Have users actually explore the website and observe its usability\nb Tally the access counts and page views of the website\nc Interview users to hear their impressions and improvement requests\n4-3 - Methods for Evaluating Websites\n93"
+    "| Indicator | Meaning | Description |",
+    "| --- | --- | --- |",
+    "| (PV (Page View)) | The total number of times a page has been viewed. | A basic indicator that measures how widely the site is seen and how much exposure it gets. | | (Bounce rate) | The proportion of visits that ended after viewing only the first page. | An indicator of whether the page content matched the user's expectations and whether further actions were prompted. | | (Conversion rate (CVR)) | The proportion of visits that achieved a target action (purchase, registration, etc.). | A very important indicator that measures how much the site contributes to business results (profits). | Analytics tracks visits, bounce, and conversions.",
+    "3. Heuristic Evaluation",
+    "(1) (Heuristic evaluation)...a method in which experts identify problems in a website's UI (user interface) based on rules of thumb (heuristics). It is a form of qualitative evaluation, used along with usability testing and other methods to investigate the causes of usability problems.",
+    "(2) Major evaluation perspectives ① Consistency...whether the design and operations are unified across the site.",
+    "② Error prevention...whether the design makes it hard for users to make mistakes.",
+    "③ Visibility of system status...whether system status is clearly indicated to users (e.g., processing indicators, input error messages).",
+    "KEY TERMS",
+    "PV — total page views.",
+    "bounce rate — the share of visits that end after only one page.",
+    "CVR — the share of visits that reach the target action.",
+    "Heuristic review checks a site against usability rules.",
+    "PAUSE & THINK",
+    "Match the question to the method: \"how many?\" vs \"why?\"",
+    "💡 Worked Example",
+    "(1) Mark each statement (A–D) with ○ if true or × if false.",
+    "A Qualitative evaluation is a method that uses numerical data to evaluate quantitatively.",
+    "B PV (Page View) is an indicator showing the number of times a page has been viewed.",
+    "C The bounce rate is an indicator showing the proportion of visits that achieved a target action.",
+    "D Heuristic evaluation is a method in which experts identify UI problems based on rules of thumb.",
+    "(2) Match each description (a–c) with the most appropriate indicator from the choices below (A–C).",
+    "a The number of times a page has been viewed",
+    "b The proportion of visits that ended after viewing only the first page c The proportion of visits that achieved a target action [Choices] A PV (Page View) B Bounce rate C Conversion rate",
+    "✓ Solution",
+    "(1) A Qualitative evaluation observes user voices and behavior to evaluate qualitatively. Using numerical data is quantitative evaluation. Therefore, ×.",
+    "B Correct definition of PV. Therefore, ○.",
+    "C The bounce rate is the proportion of visits that ended after viewing only the first page. The proportion of target action achievement is the conversion rate. Therefore, ×.",
+    "D Correct definition of heuristic evaluation. Therefore, ○.",
+    "(2)",
+    "a: The number of page views is PV. A",
+    "b: The proportion who left after only the first page is the bounce rate. B c: The proportion who achieved a target is the conversion rate. C",
+    "Try",
+    "1 Answer the following questions.",
+    "1. What is the term for the method that evaluates qualitatively by observing user voices and behavior? 2. What is the term for the method that evaluates quantitatively using numerical data? 3. What is the two-letter abbreviation for the indicator showing the number of times a page has been viewed? 4. What is the term for the method in which experts identify UI problems based on rules of thumb? 2 Answer the following questions.",
+    "(1) From the following options (A–D), choose all terms that are part of quantitative evaluation methods.",
+    "A Usability testing",
+    "B Web analytics",
+    "C Interviews",
+    "D A/B testing",
+    "EXAM-STYLE QUESTION",
+    "Explain why a website team should use both qualitative and quantitative evaluation rather than only one. [6] Refer to: what numbers show and what users' voices show.",
+    "PAUSE & THINK",
+    "Which of the four above rely on numbers, and which on people's words? (2) From the following options (A–D), choose the one that most appropriately describes the conversion rate.",
+    "A The proportion of times a page has been viewed",
+    "B The proportion of visits that ended after viewing only the first page C The proportion of visits that achieved a target action (product purchase, member registration, etc.) D The proportion of viewed pages relative to the total number of pages on the site",
+    "⚙️ Think as an Engineer — Investigate & Decide",
+    "A small online bookstore in your city wants to know whether its website really works for customers. You plan how to evaluate it.",
+    "☐ Rely on the owner's opinion",
+    "☐ Use both quantitative and qualitative methods",
+    "1 • Collect data. Ask five classmates who have used an online bookstore to visit any online shop and, for each, record one number you could measure (e.g., how many pages they viewed) and one thing they said was confusing. Put the results in a small table.",
+    "2 • Analyze the signals. Suppose the bookstore's PV is high but its conversion rate is very low. What might that mean — and which method (quantitative or qualitative) would tell you why? Then consider one customer the data may hide — for example, someone shopping only on a small phone screen, or a first-time visitor — and note one difficulty they might face that a raw PV count would never show.",
+    "3 • Decide. Recommend which two evaluation methods the bookstore should use first and give two reasons drawn from the table you built in step 1. In pairs, compare your choices and agree together on the single most useful indicator to track.",
+    "Give evidence for your answer.",
+    "Stuck? Start from the gap in the data: a high PV with a low CVR means people arrive but don't act — so the numbers only point to where to look. Pick the qualitative method (a short usability test or an interview) that answers the exact question your numbers raised.",
+    "🌐 In a New Context",
+    "A school's new website gets many visits, but most people leave after the first page. Name one quantitative indicator that reveals this problem, one qualitative method to find its cause, and one likely fix.",
+    "KEY TERMS",
+    "web analytics — numbers on how a site is accessed.",
+    "heuristic evaluation — experts check the UI by rules of thumb.",
+    "? Lesson Question — Answered",
+    "The lesson asked how a website can be evaluated and why numbers and users' voices are combined. Evaluation falls into two kinds. Quantitative evaluation uses numerical data — through web analytics indicators such as PV (how many views), bounce rate (how many leave after the first page), and CVR (how many reach a target action) — to show how much a site is used. Qualitative evaluation explores the reasons behind users' behavior through usability testing, interviews, and heuristic evaluation, in which experts check the UI against rules of thumb. Numbers reveal what is happening but not why; users' voices and expert checks reveal the causes. Combining both — the “how much” and the “why” — gives the most accurate evaluation and the clearest path to improvement.",
+    "★ REFLECT & CHALLENGE",
+    "Reflect: If you could see only one metric for a site you use, would you choose PV, bounce rate, or CVR — and why? Challenge: A page has a high bounce rate. Design a short qualitative test that would reveal the cause, and say what you would change first.",
+    "Exercise",
+    "1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.",
+    "2 Read the following passage and answer each question.",
+    "Methods for evaluating a website include ( a ) evaluation, which observes user voices and behavior, and ( b ) evaluation, which analyzes using numerical data. Typical indicators used in ( b ) evaluation are ( c ), which shows the number of times a page has been viewed; ( d ), which shows the proportion of visits that ended after viewing only the first page; and ( e ), which shows the proportion of visits that achieved a target action.",
+    "1. Fill in the blanks (a)–(e).",
+    "3 Answer the following questions.",
+    "(1) For each of evaluation methods (a–c), indicate which it falls under: A Qualitative evaluation, B Quantitative evaluation.",
+    "a Have users actually explore the website and observe its usability b Tally the access counts and page views of the website c Interview users to hear their impressions and improvement requests"
    ]
   }
  ],

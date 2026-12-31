@@ -1,7 +1,7 @@
 {
  "id": "coding-1461",
  "title": "Data Cleaning and Transformation",
- "title_source": "page-header",
+ "title_source": "header",
  "subject": "coding",
  "unit": "الوحدة 5 — الوحدة 5",
  "term": 2,
@@ -16,45 +16,108 @@
  },
  "text": [
   {
-   "h": "صفحة 16",
+   "h": "",
    "p": [
-    "5-2 - Data Cleaning and Transformation\n| Type of conversion | Description | Example |\n| --- | --- | --- |\n| Conversion from string to numeric | Convert numbers stored as strings into numeric values that can be used in calculations | “123” → 123 |\n| Unification of date format | Align dates with different notations into a single format | “2026/4/1,” “2026-04-01,” “01 Apr 2026” → 2026-04-01 |\n| Unification of notation | Combine values with the same meaning into a single notation | A mix of “Male/Female” and “M/F” → standardized to “Male/Female” |\n(2) If formats are not aligned, data cannot be aggregated correctly. For example, if numbers are stored as strings, sums and means cannot be calculated; if date notations are not unified, data from the same day will be treated as belonging to different days. For this reason, data type conversion is a step that must be checked before analysis.\n5. Normalization and Standardization\n(1) When the units or ranges (scales) of data differ greatly between variables, variables with larger values may strongly influence the analysis results. To prevent this, processing is performed to align the scale of data. Typical methods are (normalization) and (standardization).\n| Method | Description | Main purpose |\n| --- | --- | --- |\n| Normalization | Convert data to a range from 0 to 1 | Align data with different units into a comparable form |\n| Standardization | Convert data to a form with mean 0 and standard deviation 1 | Position values relative to the spread of the data |\n(2) For example, when analyzing variables with different units and scales together, such as height (cm) and weight (kg), normalization can align both into the range from 0 to 1, making them easier to compare. Specifically, if height data ranges from 160 cm to 180 cm, normalizing converts 160 cm → 0, 170 cm → 0.5, 180 cm → 1, so the minimum becomes 0 and the maximum becomes 1.\n(3) Standardization aligns data based on how far each value is from the mean. For example, when test scores from multiple subjects are standardized, even if the mean and spread differ between subjects, the position of each student can be compared.\n6. Reshaping Data According to Purpose\n(1) Processing that changes the arrangement or grouping of data according to the purpose of the analysis is called (data reshaping). The following three operations are typical.\nPAUSE & THINK\nHeight in cm and weight in kg — why might the bigger numbers dominate an analysis?\nNormalization rescales variables to a common range."
-   ]
-  },
-  {
-   "h": "صفحة 17",
-   "p": [
-    "5-2 - Data Cleaning and Transformation\n| Operation | Description | Example |\n| --- | --- | --- |\n| (Pivot) | Reshape vertically arranged data into a table of row × column combinations | Reshape data with date, product, and sales arranged vertically into a “date × product” table |\n| (Join) | Connect multiple datasets via a common item | Connect a student roster and a grade sheet by “student ID” into a single table |\n| (Aggregation) | Calculate sums, means, etc. for each group and summarize | Compute monthly totals from daily sales |\nPivoting: Reshape into a Cross-Tabulated Table\nPivoting: reshaping long-format data into a cross-tabulated table\n(2) Which operation to perform depends on the purpose of the analysis. For example, if you want to see “monthly sales trends,” you need to aggregate daily sales data by month. It is important to clarify the purpose of the analysis first, and then plan how to reshape the data.\n✔ Worked Example\n(1) Mark each statement (A–D) with ○ if true or × if false.\nA Data cleaning is work performed before data collection.\nB The responses to missing values are deletion, imputation, and flagging—three in total.\nC All outliers are caused by input or measurement errors, so they must always be deleted.\nD Standardization is processing that converts data to a form with mean 0 and standard deviation 1.\n(2) Match each description (a–c) with the most appropriate processing from the choices below (A–C).\na Conversion of data to a range from 0 to 1\nb Processing that connects different datasets via a common item\nc Processing that calculates sums, means, etc. for each group and summarizes\nPAUSE & THINK\nIs a store's one huge sales day always an error — or could it be real?"
-   ]
-  },
-  {
-   "h": "صفحة 18",
-   "p": [
-    "5-2 - Data Cleaning and Transformation\n[Choices] A Aggregation B Join C Normalization\n✓ Solution\n(1)\nA Data cleaning is the work of arranging collected data, and is performed after collection. Therefore, ×.\nB Correct as the responses to missing values. Therefore, ○.\nC Outliers include both abnormal values caused by input errors and values that reflect reality. They are not always deleted. Therefore, ×.\nD Correct definition of standardization. Therefore, ○.\n(2)\na: Conversion to 0–1 is normalization. C\nb: Connecting via a common item is join. B\nc: Summarizing by group is aggregation. A\nTry\n1 Answer the following questions.\n1. What is the term for the processing that fills in the missing parts of data with values such as the mean or median?\n2. What is the term for the processing that converts data to a range from 0 to 1?\n3. What is the term for the processing that converts data to a form with mean 0 and standard deviation 1?\n4. What is the term for the operation that connects multiple datasets via a common item?\n2 Answer the following questions.\n(1) From the following options (A–D), choose the one that is NOT an appropriate response to missing values.\nA When there are few missing values and the impact on the whole is small, delete rows containing missing values.\nB When missing values are scattered randomly, fill in the missing parts with values such as the mean.\nC When the missingness itself has meaning, leave a marker indicating that the value was missing and analyze the data.\nD Impute the mean and analyze data on items where most of the data is missing.\nEXAM-STYLE QUESTION\nExplain, using “garbage in, garbage out,” why data preparation matters as much as the analysis itself. [6] Refer to: one cleaning fix and one transformation."
-   ]
-  },
-  {
-   "h": "صفحة 19",
-   "p": [
-    "5-2 - Data Cleaning and Transformation\n(2) For each of situations (a, b), choose the most appropriate data processing from the choices below (A, B).\na You want to align date data with mixed notations such as “2026/4/1,” “2026-04-01,” and “01 Apr 2026.”\nb You want to compare variables with different units and scales together, such as height (cm) and weight (kg).\n[Choices] A Data type conversion (standardization of date format) B Normalization\n(3) From the following options (A–D), choose the one that most appropriately describes the handling of outliers.\nA Outliers are all errors in the data, so delete all of them as soon as they are found.\nB For outliers, identify the cause first; correct or delete them if they are due to input errors, and in principle keep them if they reflect reality.\nC Outliers do not affect analysis, so no special handling is needed.\nD Outliers can always be resolved by replacing them with the mean.\nThink as an Engineer — Investigate & Decide\nYour class collected a survey on daily screen time, but the raw table is messy: some cells are blank, one entry reads “9999” hours, dates are written three different ways, and two rows look identical. You prepare the data for analysis.\n☐ Analyze the raw table as is ☐ Clean and transform it first\n1 • Inspect the data. List each problem you can see find; for each, say which category it is (missing value, outlier, duplicate, or format issue) and note in one phrase how it would distort the analysis if left unfixed.\n2 • Decide a fix and its risk. For the blank cells, choose deletion, imputation, or flagging and justify it from the proportion of blanks. For “9999,” say how you would check its cause — a typo, a wrong unit (minutes entered as hours), or a code entered for a refused answer — before removing it. Name one respondent whose true answer a careless fix might erase.\n3 • Plan the transformation. State the one format conversion you must run so the dates aggregate correctly, and whether you would normalize the screen-time column. In pairs, compare cleaning plans and agree on which single fix carries the greatest risk of distorting the results — and why.\nGive evidence for your answer.\nPAUSE & THINK\nIf most of a column is blank, does filling it with the mean help — or invent data?\nKEY TERMS\npivot — long rows → row × column table.\njoin — link datasets by a common item.\naggregation — summarize by group."
-   ]
-  },
-  {
-   "h": "صفحة 20",
-   "p": [
-    "5-2 - Data Cleaning and Transformation\nStuck? Handle one problem type at a time in order: unify formats first, then check the outlier's cause, then decide the blanks, then remove only true duplicates — and never delete a value before you know why it is there.\nIn a New Context\nA shop's sales table lists each day's sales for products A, B, and C on separate rows, but the manager wants one row per day with a column per product. Name the reshaping operation needed, and name the operation instead required to get each product's monthly total.\nLesson Question — Answered\nThe lesson asked why data must be cleaned and transformed before analysis and what choices each fix involves. Collected data is rarely usable as is, and flawed data yields flawed conclusions no matter how careful the later calculation — garbage in, garbage out. Cleaning handles missing values (by deletion, imputation, or flagging, chosen from their proportion and meaning), outliers (judged by cause: correct or delete errors, keep real values), and duplicates (removed only when genuinely duplicated). Transformation makes data comparable and analyzable: data type conversion unifies formats (string to numeric, date formats, notation), normalization rescales to 0–1 and standardization to mean 0 and standard deviation 1 so no variable dominates by size, and reshaping — pivot, join, aggregation — arranges data to fit the question. Each step is a judgment guided by the purpose, not a fixed rule.\nExercise\n1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.\n2 Read the following passage and answer each question.\nIf collected data is used directly in analysis, incorrect conclusions may be drawn. For this reason, ( a ), which addresses issues, and ( b ), which arranges the format to fit the purpose of the analysis, are necessary. For missing values, an appropriate response is chosen from deletion, ( c ), and flagging, depending on the proportion of missing values and the purpose of the analysis. Also, when\nREFLECT & CHALLENGE\nReflect: Why can “filling in” missing data sometimes mislead more than leaving it out? Challenge: You have one survey column where 70% of answers are blank. Argue whether to impute, flag, or drop the column, and state the one condition under which your choice would change.\n5-2 - Data Cleaning and Transformation\n19"
-   ]
-  },
-  {
-   "h": "صفحة 21",
-   "p": [
-    "5-2 - Data Cleaning and Transformation\nunits or ranges differ greatly between variables, the scale is aligned through ( d ), which converts data to a range from 0 to 1, or ( e ), which converts data to a form with mean 0 and standard deviation 1.\n1. Fill in the blanks (a)–(e).\n3 Answer the following questions.\n(1) From the following options (A–D), choose the one that corresponds to data type conversion.\nA Filling in missing values with the mean.\nB Standardizing notations such as “2026/4/1” and “01 Apr 2026” into “2026-04-01.”\nC Aligning the scales of height and weight to between 0 and 1.\nD Aggregating daily sales into monthly totals.\n(2) From the following options (A–D), choose the one that most appropriately describes normalization and standardization.\nA Normalization is processing that converts data to a form with mean 0 and standard deviation 1.\nB Standardization is processing that converts data to a range from 0 to 1.\nC Normalization is used to align data with different units into a comparable form.\nD Standardization is used to enlarge the scale of variables.\n(3) For each processing (a–c), indicate which corresponds to pivot, join, or aggregation.\na Connecting a student roster and a grade sheet by “student ID” into a single table.\nb Calculating monthly totals from daily sales data.\nc Reshaping daily product sales into the form of a “date × product” table.\n[Choices] A Pivot B Join C Aggregation\nKey takeaway\nRemember:\nClean first (missing values, outliers, duplicates), then transform (convert types, normalize or standardize, reshape by pivot, join, aggregation). Every fix is a judgment set by the purpose — garbage in, garbage out.\n5-2 - Data Cleaning and Transformation\n20"
-   ]
-  },
-  {
-   "h": "صفحة 22",
-   "p": [
-    "5-3 - Open Data and APIs\nLesson 5-3\nOpen Data and\nAPIs\nLearning Objectives\n• Explain what open data is and identify major reliable sources of it.\n• Describe how data is obtained through an API, and explain the importance of terms of use and source citation.\n5-3 - Open Data and APIs\n21"
+    "| Type of conversion | Description | Example |",
+    "| Conversion from string to numeric | Convert numbers stored as strings into numeric values that can be used in calculations | “123” → 123 | | Unification of date format | Align dates with different notations into a single format | “2026/4/1,” “2026-04-01,” “01 Apr 2026” → 2026-04-01 | | Unification of notation | Combine values with the same meaning into a single notation | A mix of “Male/Female” and “M/F” → standardized to “Male/Female” | (2) If formats are not aligned, data cannot be aggregated correctly. For example, if numbers are stored as strings, sums and means cannot be calculated; if date notations are not unified, data from the same day will be treated as belonging to different days. For this reason, data type conversion is a step that must be checked before analysis.",
+    "5. Normalization and Standardization",
+    "(1) When the units or ranges (scales) of data differ greatly between variables, variables with larger values may strongly influence the analysis results. To prevent this, processing is performed to align the scale of data. Typical methods are (normalization) and (standardization).",
+    "| Method | Description | Main purpose |",
+    "| Normalization | Convert data to a range from 0 to 1 | Align data with different units into a comparable form | | Standardization | Convert data to a form with mean 0 and standard deviation 1 | Position values relative to the spread of the data | (2) For example, when analyzing variables with different units and scales together, such as height (cm) and weight (kg), normalization can align both into the range from 0 to 1, making them easier to compare. Specifically, if height data ranges from 160 cm to 180 cm, normalizing converts 160 cm → 0, 170 cm → 0.5, 180 cm → 1, so the minimum becomes 0 and the maximum becomes 1.",
+    "(3) Standardization aligns data based on how far each value is from the mean. For example, when test scores from multiple subjects are standardized, even if the mean and spread differ between subjects, the position of each student can be compared.",
+    "6. Reshaping Data According to Purpose",
+    "(1) Processing that changes the arrangement or grouping of data according to the purpose of the analysis is called (data reshaping). The following three operations are typical.",
+    "Height in cm and weight in kg — why might the bigger numbers dominate an analysis? Normalization rescales variables to a common range.",
+    "| Operation | Description | Example |",
+    "| (Pivot) | Reshape vertically arranged data into a table of row × column combinations | Reshape data with date, product, and sales arranged vertically into a “date × product” table | | (Join) | Connect multiple datasets via a common item | Connect a student roster and a grade sheet by “student ID” into a single table | | (Aggregation) | Calculate sums, means, etc. for each group and summarize | Compute monthly totals from daily sales |",
+    "Pivoting: Reshape into a Cross-Tabulated Table",
+    "Pivoting: reshaping long-format data into a cross-tabulated table (2) Which operation to perform depends on the purpose of the analysis. For example, if you want to see “monthly sales trends,” you need to aggregate daily sales data by month. It is important to clarify the purpose of the analysis first, and then plan how to reshape the data.",
+    "✔ Worked Example",
+    "(1) Mark each statement (A–D) with ○ if true or × if false.",
+    "A Data cleaning is work performed before data collection.",
+    "B The responses to missing values are deletion, imputation, and flagging—three in total.",
+    "C All outliers are caused by input or measurement errors, so they must always be deleted.",
+    "D Standardization is processing that converts data to a form with mean 0 and standard deviation 1.",
+    "(2) Match each description (a–c) with the most appropriate processing from the choices below (A–C).",
+    "a Conversion of data to a range from 0 to 1",
+    "b Processing that connects different datasets via a common item c Processing that calculates sums, means, etc. for each group and summarizes Is a store's one huge sales day always an error — or could it be real?",
+    "[Choices] A Aggregation B Join C Normalization",
+    "✓ Solution",
+    "(1) A Data cleaning is the work of arranging collected data, and is performed after collection. Therefore, ×.",
+    "B Correct as the responses to missing values. Therefore, ○.",
+    "C Outliers include both abnormal values caused by input errors and values that reflect reality. They are not always deleted. Therefore, ×.",
+    "D Correct definition of standardization. Therefore, ○.",
+    "(2)",
+    "a: Conversion to 0–1 is normalization. C",
+    "b: Connecting via a common item is join. B",
+    "c: Summarizing by group is aggregation. A",
+    "Try",
+    "1 Answer the following questions.",
+    "1. What is the term for the processing that fills in the missing parts of data with values such as the mean or median? 2. What is the term for the processing that converts data to a range from 0 to 1? 3. What is the term for the processing that converts data to a form with mean 0 and standard deviation 1? 4. What is the term for the operation that connects multiple datasets via a common item? 2 Answer the following questions.",
+    "(1) From the following options (A–D), choose the one that is NOT an appropriate response to missing values.",
+    "A When there are few missing values and the impact on the whole is small, delete rows containing missing values.",
+    "B When missing values are scattered randomly, fill in the missing parts with values such as the mean.",
+    "C When the missingness itself has meaning, leave a marker indicating that the value was missing and analyze the data.",
+    "D Impute the mean and analyze data on items where most of the data is missing.",
+    "EXAM-STYLE QUESTION",
+    "Explain, using “garbage in, garbage out,” why data preparation matters as much as the analysis itself. [6] Refer to: one cleaning fix and one transformation.",
+    "(2) For each of situations (a, b), choose the most appropriate data processing from the choices below (A, B).",
+    "a You want to align date data with mixed notations such as “2026/4/1,” “2026-04-01,” and “01 Apr 2026.” b You want to compare variables with different units and scales together, such as height (cm) and weight (kg).",
+    "[Choices] A Data type conversion (standardization of date format) B Normalization (3) From the following options (A–D), choose the one that most appropriately describes the handling of outliers.",
+    "A Outliers are all errors in the data, so delete all of them as soon as they are found.",
+    "B For outliers, identify the cause first; correct or delete them if they are due to input errors, and in principle keep them if they reflect reality.",
+    "C Outliers do not affect analysis, so no special handling is needed.",
+    "D Outliers can always be resolved by replacing them with the mean.",
+    "Think as an Engineer — Investigate & Decide",
+    "Your class collected a survey on daily screen time, but the raw table is messy: some cells are blank, one entry reads “9999” hours, dates are written three different ways, and two rows look identical. You prepare the data for analysis.",
+    "☐ Analyze the raw table as is ☐ Clean and transform it first 1 • Inspect the data. List each problem you can see find; for each, say which category it is (missing value, outlier, duplicate, or format issue) and note in one phrase how it would distort the analysis if left unfixed.",
+    "2 • Decide a fix and its risk. For the blank cells, choose deletion, imputation, or flagging and justify it from the proportion of blanks. For “9999,” say how you would check its cause — a typo, a wrong unit (minutes entered as hours), or a code entered for a refused answer — before removing it. Name one respondent whose true answer a careless fix might erase.",
+    "3 • Plan the transformation. State the one format conversion you must run so the dates aggregate correctly, and whether you would normalize the screen-time column. In pairs, compare cleaning plans and agree on which single fix carries the greatest risk of distorting the results — and why.",
+    "Give evidence for your answer.",
+    "If most of a column is blank, does filling it with the mean help — or invent data?",
+    "KEY TERMS",
+    "pivot — long rows → row × column table.",
+    "join — link datasets by a common item.",
+    "aggregation — summarize by group.",
+    "Stuck? Handle one problem type at a time in order: unify formats first, then check the outlier's cause, then decide the blanks, then remove only true duplicates — and never delete a value before you know why it is there.",
+    "In a New Context",
+    "A shop's sales table lists each day's sales for products A, B, and C on separate rows, but the manager wants one row per day with a column per product. Name the reshaping operation needed, and name the operation instead required to get each product's monthly total.",
+    "Lesson Question — Answered",
+    "The lesson asked why data must be cleaned and transformed before analysis and what choices each fix involves. Collected data is rarely usable as is, and flawed data yields flawed conclusions no matter how careful the later calculation — garbage in, garbage out. Cleaning handles missing values (by deletion, imputation, or flagging, chosen from their proportion and meaning), outliers (judged by cause: correct or delete errors, keep real values), and duplicates (removed only when genuinely duplicated). Transformation makes data comparable and analyzable: data type conversion unifies formats (string to numeric, date formats, notation), normalization rescales to 0–1 and standardization to mean 0 and standard deviation 1 so no variable dominates by size, and reshaping — pivot, join, aggregation — arranges data to fit the question. Each step is a judgment guided by the purpose, not a fixed rule.",
+    "Exercise",
+    "1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.",
+    "2 Read the following passage and answer each question.",
+    "If collected data is used directly in analysis, incorrect conclusions may be drawn. For this reason, ( a ), which addresses issues, and ( b ), which arranges the format to fit the purpose of the analysis, are necessary. For missing values, an appropriate response is chosen from deletion, ( c ), and flagging, depending on the proportion of missing values and the purpose of the analysis. Also, when",
+    "REFLECT & CHALLENGE",
+    "Reflect: Why can “filling in” missing data sometimes mislead more than leaving it out? Challenge: You have one survey column where 70% of answers are blank. Argue whether to impute, flag, or drop the column, and state the one condition under which your choice would change.",
+    "units or ranges differ greatly between variables, the scale is aligned through ( d ), which converts data to a range from 0 to 1, or ( e ), which converts data to a form with mean 0 and standard deviation 1.",
+    "1. Fill in the blanks (a)–(e).",
+    "3 Answer the following questions.",
+    "(1) From the following options (A–D), choose the one that corresponds to data type conversion.",
+    "A Filling in missing values with the mean.",
+    "B Standardizing notations such as “2026/4/1” and “01 Apr 2026” into “2026-04-01.” C Aligning the scales of height and weight to between 0 and 1.",
+    "D Aggregating daily sales into monthly totals.",
+    "(2) From the following options (A–D), choose the one that most appropriately describes normalization and standardization.",
+    "A Normalization is processing that converts data to a form with mean 0 and standard deviation 1.",
+    "B Standardization is processing that converts data to a range from 0 to 1.",
+    "C Normalization is used to align data with different units into a comparable form.",
+    "D Standardization is used to enlarge the scale of variables.",
+    "(3) For each processing (a–c), indicate which corresponds to pivot, join, or aggregation.",
+    "a Connecting a student roster and a grade sheet by “student ID” into a single table.",
+    "b Calculating monthly totals from daily sales data.",
+    "c Reshaping daily product sales into the form of a “date × product” table.",
+    "[Choices] A Pivot B Join C Aggregation",
+    "Key takeaway",
+    "Remember:",
+    "Clean first (missing values, outliers, duplicates), then transform (convert types, normalize or standardize, reshape by pivot, join, aggregation). Every fix is a judgment set by the purpose — garbage in, garbage out.",
+    "5-3 - Open Data and APIs",
+    "Lesson 5-3",
+    "Open Data and",
+    "APIs",
+    "Learning Objectives",
+    "• Explain what open data is and identify major reliable sources of it.",
+    "• Describe how data is obtained through an API, and explain the importance of terms of use and source citation.",
+    "5-3 - Open Data and APIs"
    ]
   }
  ],
