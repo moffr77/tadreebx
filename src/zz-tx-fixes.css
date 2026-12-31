@@ -69,3 +69,10 @@
 
 /* عنوان هيدر الصفحة: سطرين بحد أقصى، ولو لسه طويل الـJS بيقصّر بالكلمة من غير «...» */
 .topbar h1{white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip;line-height:1.35}
+
+/* جداول نص الدرس (المحاسبة وغيرها) */
+.tblwrap{overflow-x:auto;margin:10px 0}
+.tbl-md{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+.tbl-md th,.tbl-md td{border:1px solid rgba(0,0,0,.14);padding:7px 9px;text-align:right;vertical-align:top}
+.tbl-md th{background:rgba(0,0,0,.05);font-weight:700;white-space:nowrap}
+.tbl-md td:empty::after{content:"\00a0";display:inline-block;min-height:18px;min-width:34px}

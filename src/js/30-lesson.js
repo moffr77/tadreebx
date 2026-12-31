@@ -199,6 +199,32 @@ function lessonReviewHtml(l) {
     '</div>';
 }
 
+
+  /* جداول Markdown في نص الدرس: صفوف تبدأ بـ | تتحول لجدول حقيقي */
+  function mdInline(t) { return bx(String(t)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/^\*\s+/, '• '); }
+  function mdTable(rows) {
+    var cells = rows.filter(function (r) { return !/^\|[\s\-|:]+\|?$/.test(r); })
+      .map(function (r) { return r.replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (c) { return c.trim(); }); });
+    if (!cells.length) return '';
+    var head = cells[0], body = cells.slice(1);
+    return '<div class="tblwrap"><table class="tbl-md"><thead><tr>' +
+      head.map(function (c) { return '<th>' + bx(c) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' +
+      body.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + bx(c) + '</td>'; }).join('') + '</tr>'; }).join('') +
+      '</tbody></table></div>';
+  }
+  function mdBlocks(arr) {
+    var out = [], i = 0;
+    while (i < arr.length) {
+      if (/^\s*\|/.test(arr[i])) {
+        var rows = [];
+        while (i < arr.length && /^\s*\|/.test(arr[i])) { rows.push(String(arr[i]).trim()); i++; }
+        out.push(mdTable(rows));
+      } else { out.push('<p>' + mdInline(arr[i]) + '</p>'); i++; }
+    }
+    return out.join('');
+  }
+
 function lessonReadHtml(l, s) {
   if (l.textMode === 'image' || !(l.sections || []).length) return lessonReviewHtml(l);
   /* المصدر من بيانات الدرس، ولو مش مسجّل بنكتب اسم المادة — مفيش ليبول «توضيحي» خلاص */
@@ -218,7 +244,7 @@ function lessonReadHtml(l, s) {
     (String(l.intro || '').trim() ? '<div class="intro">' + bx(l.intro) + '</div>' : '') +
     secs.map(function (sec, i) {
       return '<div class="card read" id="sec' + i + '"><h3>' + h(sec.h) + (sec.q === 'bad' ? ' <span class="tx-q">نص غير مضمون</span>' : '') + '</h3>' +
-        sec.p.map(function (p) { return '<p>' + bx(p) + '</p>'; }).join('') + '</div>';
+        mdBlocks(sec.p) + '</div>';
     }).join('') +
     '<div class="source">' + icon('book') + '<div><b>مصدر الدرس</b><span>' + src + '</span></div></div>' +
     '<div class="pad" style="display:flex;gap:9px">' +

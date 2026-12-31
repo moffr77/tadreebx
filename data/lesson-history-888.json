@@ -1,9 +1,9 @@
 {
  "id": "history-888",
- "title": "صمود الشعب المصري ومقاومة الاحتلال",
- "title_source": "lesson-next-line",
+ "title": "الوحدة الثانية — سياسة الاحتلال في التعليم والتوسع وتقليص الإنفاق",
+ "title_source": "delivery-names",
  "subject": "history",
- "unit": "الوحدة 1 — الكتاب",
+ "unit": "الوحدة الثانية",
  "term": 1,
  "mode": "text",
  "source": {
@@ -221,7 +221,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "صمود الشعب المصري ومقاومة الاحتلال",
+  "title": "الوحدة الثانية — سياسة الاحتلال في التعليم والتوسع وتقليص الإنفاق",
   "steps": []
  },
  "quiz": [],
