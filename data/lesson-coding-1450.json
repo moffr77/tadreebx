@@ -1,7 +1,7 @@
 {
  "id": "coding-1450",
- "title": "Cryptographic Technologies and Authentication",
- "title_source": "header",
+ "title": "تقنيات التشفير والمصادقة",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 1 — الوحدة 1",
  "term": 1,
@@ -246,7 +246,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "Cryptographic Technologies and Authentication",
+  "title": "تقنيات التشفير والمصادقة",
   "steps": []
  },
  "quiz": [],

@@ -1,7 +1,7 @@
 {
  "id": "coding-1452",
- "title": "Incident Response and Risk Management",
- "title_source": "header",
+ "title": "الاستجابة للحوادث وإدارة المخاطر",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 2 — الوحدة 2",
  "term": 1,
@@ -201,7 +201,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "Incident Response and Risk Management",
+  "title": "الاستجابة للحوادث وإدارة المخاطر",
   "steps": []
  },
  "quiz": [],

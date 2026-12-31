@@ -1,7 +1,7 @@
 {
  "id": "coding-1449",
- "title": "Ethical Issues with AI",
- "title_source": "header",
+ "title": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 1 — الوحدة 1",
  "term": 1,
@@ -234,7 +234,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "Ethical Issues with AI",
+  "title": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
   "steps": []
  },
  "quiz": [],

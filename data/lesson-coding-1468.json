@@ -1,7 +1,7 @@
 {
  "id": "coding-1468",
- "title": "Neural Networks and Deep Learning",
- "title_source": "header",
+ "title": "الشبكات العصبية والتعلم العميق",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 7 — الوحدة 7",
  "term": 2,
@@ -297,7 +297,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "Neural Networks and Deep Learning",
+  "title": "الشبكات العصبية والتعلم العميق",
   "steps": []
  },
  "quiz": [],

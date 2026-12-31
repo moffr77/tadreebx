@@ -1,7 +1,7 @@
 {
  "id": "coding-1455",
- "title": "Web Application Communication Methods",
- "title_source": "header",
+ "title": "طرق اتصال تطبيقات الويب",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 3 — الوحدة 3",
  "term": 1,
@@ -226,7 +226,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "Web Application Communication Methods",
+  "title": "طرق اتصال تطبيقات الويب",
   "steps": []
  },
  "quiz": [],

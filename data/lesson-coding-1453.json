@@ -1,7 +1,7 @@
 {
  "id": "coding-1453",
- "title": "The Overall Structure of Web Applications",
- "title_source": "header",
+ "title": "البنية العامة لتطبيقات الويب",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 2 — الوحدة 2",
  "term": 1,
@@ -247,7 +247,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "The Overall Structure of Web Applications",
+  "title": "البنية العامة لتطبيقات الويب",
   "steps": []
  },
  "quiz": [],

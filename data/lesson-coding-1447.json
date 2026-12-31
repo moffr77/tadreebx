@@ -1,7 +1,7 @@
 {
  "id": "coding-1447",
- "title": "How AI Works",
- "title_source": "header",
+ "title": "كيف يعمل الذكاء الاصطناعي",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 1 — الوحدة 1",
  "term": 1,
@@ -174,7 +174,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "How AI Works",
+  "title": "كيف يعمل الذكاء الاصطناعي",
   "steps": []
  },
  "quiz": [],

@@ -1,7 +1,7 @@
 {
  "id": "coding-1451",
- "title": "Network Security Design",
- "title_source": "header",
+ "title": "تصميم أمان الشبكات",
+ "title_source": "arabic-book",
  "subject": "coding",
  "unit": "الوحدة 2 — الوحدة 2",
  "term": 1,
@@ -222,7 +222,7 @@
  "authored": false,
  "textMode": "text",
  "board": {
-  "title": "Network Security Design",
+  "title": "تصميم أمان الشبكات",
   "steps": []
  },
  "quiz": [],
