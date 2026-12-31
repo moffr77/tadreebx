@@ -64,7 +64,8 @@ function screenLesson(lid, tabParam) {
       icon(t.ico) + '<span>' + t.label + '</span></button>';
   }).join('');
 
-  var chips = '<span class="chip">' + icon('clock') + 'الدرس ~' + arNum(lessonMinutes(l)) + ' دقيقة</span>' +
+  var chips = '<span class="chip">' + icon('clock') + 'الشرح ~' + arNum(lessonMinutes(l)) + ' دقيقة</span>' +
+    ((l.quiz || []).length ? '<span class="chip">' + icon('question') + 'الكويز ' + arNum(Math.min(QUIZ_MAX, (l.quiz || []).length)) + ' سؤال</span>' : '') +
     ((l.source && (l.source.book || (l.source.pages && l.source.pages.length))) ? '<span class="chip">' + icon('book') + 'من الكتاب</span>' : '') +
     (hasPages ? '<button type="button" class="bookbtn' + (tab === 'page' ? ' on' : '') + '" id="btnBook" data-go="#/lesson/' + lid + '/page">' + icon('book') + 'صفحة الكتاب</button>' : '') +
     (a ? '<span class="chip green">' + icon('check') + 'خلصته · ' + ratioTxt(a.score, a.total) + '</span>' : '');
@@ -305,7 +306,7 @@ function lessonQuizHtml(l, s) {
     return '<div class="card" style="text-align:center;padding:22px">' +
       '<div style="width:54px;height:54px;border-radius:17px;background:' + s.color + '22;color:' + s.color + ';display:grid;place-items:center;margin:0 auto 12px">' + icon('question') + '</div>' +
       '<h3 style="font-size:16px">كويز الدرس</h3>' +
-      '<p style="color:var(--muted);font-size:13.5px;line-height:1.85;margin:6px 0 16px">' + arNum((l.quiz || []).length) + ' أسئلة على الدرس ده، والمؤقت ' + minutesWord(Math.ceil((l.quiz || []).length)) + '. في الآخر بتشوف الغلط مع تفسيره.</p>' +
+      '<p style="color:var(--muted);font-size:13.5px;line-height:1.85;margin:6px 0 16px">' + arNum(Math.min(QUIZ_MAX, (l.quiz || []).length)) + ' أسئلة في الجلسة' + ((l.quiz || []).length > QUIZ_MAX ? ' (من أصل ' + arNum((l.quiz || []).length) + '، وكل جلسة بتجيب أسئلة جديدة)' : '') + '، والمؤقت ' + minutesWord(Math.min(QUIZ_MAX, (l.quiz || []).length)) + '. في الآخر بتشوف الغلط مع تفسيره.</p>' +
       '<button type="button" class="btn primary block" id="qStart" data-q="start">' + icon('play') + 'ابدأ الكويز</button>' +
       '</div>';
   }
@@ -325,16 +326,39 @@ function bindLessonQuiz(l) {
 /* ---------------- محرّك الجلسة (كويز وامتحان) ---------------- */
 var SEC_PER_Q = { quiz: 60, exam: 75 };
 
+var QUIZ_MAX = 20;   /* أقصى عدد أسئلة في جلسة الكويز الواحدة — الباقي بيفضل في البنك */
+function shuffleIn(a) {
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function quizSession(l) {
+  /* كل الجلسات بتسحب الأسئلة اللي الطالب ما شافهاش الأول؛ لما تخلص، بتبدأ من الأول */
+  var all = (l.quiz || []).map(function (q, i) {
+    return { q: q.q, options: q.options.slice(), a: q.a, why: q.why, lid: l.id, lt: l.title, qid: q.qid || (l.id + '#' + i) };
+  });
+  var seen = (state.qseen && state.qseen[l.id]) || [];
+  var fresh = all.filter(function (q) { return seen.indexOf(q.qid) < 0; });
+  var old = all.filter(function (q) { return seen.indexOf(q.qid) >= 0; });
+  if (!fresh.length) { fresh = all; old = []; seen = []; }
+  var pick = shuffleIn(fresh).concat(shuffleIn(old)).slice(0, QUIZ_MAX);
+  state.qseen = state.qseen || {};
+  state.qseen[l.id] = seen.concat(pick.map(function (q) { return q.qid; }));
+  if (state.qseen[l.id].length >= all.length) state.qseen[l.id] = [];
+  save();
+  return pick;
+}
+
 function buildQuestions(kind, sid, lid, scope) {
   var out = [];
   var ls = kind === 'quiz'
     ? [lessonById(lid)].filter(Boolean)
     : lessonsOf(sid).filter(function (l) { return !scope || scope === 'all' || l.unit === scope; });
   ls.forEach(function (l) {
-    (l.quiz || []).forEach(function (q) {
-      out.push({ q: q.q, options: q.options.slice(), a: q.a, why: q.why, lid: l.id, lt: l.title });
+    (l.quiz || []).forEach(function (q, qi) {
+      out.push({ q: q.q, options: q.options.slice(), a: q.a, why: q.why, lid: l.id, lt: l.title, qid: q.qid || (l.id + '#' + qi) });
     });
   });
+  if (kind === 'quiz' && ls[0]) return quizSession(ls[0]);
   if (kind === 'exam') {
     for (var i = out.length - 1; i > 0; i--) {
       var j = Math.floor(Math.random() * (i + 1));

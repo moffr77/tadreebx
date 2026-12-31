@@ -294,17 +294,18 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
   window.TX_catPending = catPending;
   window.TX_allIds = allIds;
   function lessonMinutes(l) {
+    /* مدة الشرح من النص نفسه: عدد الكلمات ÷ سرعة قراءة معقولة (١٣٠ كلمة/دقيقة).
+       مش من عدد أسئلة الكويز — ١٧٥ سؤال مش معناها ١٧٥ دقيقة مذاكرة. */
     if (!l) return 1;
-    var boardMs = (window.TX_LESSON_BOARD_MS ? window.TX_LESSON_BOARD_MS(l.id) : 0);
-    var sec = 40 + (boardMs ? boardMs / 1000 : ((l.board && l.board.steps) || []).reduce(function (a, st) {
-        return a + 2 + String(st.say || '').split(/\s+/).filter(Boolean).length * 0.4 + (st.draw || []).length * 0.7;
-      }, 0));
+    var words = 0;
     (l.sections || []).forEach(function (s2) {
-      sec += 4;
-      (s2.p || []).forEach(function (p) { sec += String(p).split(/\s+/).length * 0.35; });
+      (s2.p || []).forEach(function (p) { words += String(p).split(/\s+/).filter(Boolean).length; });
     });
-    sec += (l.quiz || []).length * 60;   /* مؤقت الكويز = عدد الأسئلة دقايق — نفس الرقم اللي الشاشة بتقوله */
-    return Math.max(1, Math.round(sec / 60));
+    if (!words) {
+      var pg = (l.source && l.source.pages && l.source.pages.length) || (Array.isArray(l.pages) ? l.pages.length : 0);
+      return pg ? Math.max(3, Math.min(30, Math.round(pg * 2))) : 1;
+    }
+    return Math.max(3, Math.min(45, Math.round(words / 130)));
   }
   function dayKey(ts) {
     var d = new Date(ts || Date.now());
