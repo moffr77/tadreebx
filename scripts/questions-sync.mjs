@@ -130,6 +130,30 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
       if (noTerm.get(k2).indexOf(l.id) < 0) noTerm.get(k2).push(l.id);
     }
   }
+  /* ربط بالمحتوى: درس البنك (معرّفه من البوت) → درس التطبيق اللي بيغطي نفس الموضوع
+     من الكتاب. اتحدد من عنوان الدرس + أول سطر في درس التطبيق (نفس الصفحات/الموضوع). */
+  const ALIAS = {
+    '1764': 'math-1202', /* القيمتان العظمى والصغرى للدوال المثلثية */
+    '1765': 'math-1000', /* المعادلات المثلثية ← حلّ المعادلات والمتباينات المثلثية */
+    '1766': 'math-1203', /* قوانين الأسس الصحيحة */
+    '1767': 'math-1151', /* الزاوية في الوضع القياسي */
+    '1768': 'math-999-1', /* خواص الدوال المثلثية */
+    '1769': 'math-1201', /* المتطابقات المثلثية الأساسية */
+    '1780': 'math-1204', /* الدوال الأسية */
+    '1781': 'math-1006-1', /* الأسس واللوغاريتمات */
+    '1782': 'math-1007', /* المعادلات اللوغاريتمية ← تطبيقات اللوغاريتمات */
+    '1783': 'math-1152', /* متوسط التغير */
+    '1784': 'math-1153', /* الاشتقاق باستخدام القوانين */
+    '1785': 'math-1154', /* منحنى الدوال التكعيبية وقيمها العظمى */
+    '1786': 'math-1001', /* التكامل غير المحدد */
+    '1787': 'math-1003', /* التكامل المحدّد ومساحات المناطق */
+    '1788': 'math-1005', /* المتغيرات العشوائية والتوزيعات الاحتمالية */
+    '1789': 'math-1006-2', /* توقع عدة متغيرات عشوائية */
+    '1857': 'math-977-2', /* البراهين الجبرية */
+    '1858': 'math-980', /* المتتابعات */
+    '1859': 'math-986' /* الأعداد المركبة والمعادلات */
+  };
+  let aliasLessons = 0, aliasQuestions = 0;
   let mergedLessons = 0, mergedQuestions = 0, unmatched = [], viaApp = 0, viaTitle = 0;
   let expLessons = 0, expBlocks = 0;
   for (const { id, qs, exps } of fetched) {
@@ -162,15 +186,28 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
     }
     const keep = qs.filter((q) => q.q && q.options.length === 4 && typeof q.a === 'number' && q.a >= 0 && q.a <= 3);
     if (!keep.length) continue;
-    const seen = new Set((l.quiz || []).map((q) => norm(q.q)));
-    const add = keep.filter((q) => !seen.has(norm(q.q)));
-    l.quiz = (l.quiz || []).concat(add);
-    fs.writeFileSync(p, JSON.stringify(l));
-    mergedLessons++; mergedQuestions += add.length;
+    const merge = (file, lesson) => {
+      const seen = new Set((lesson.quiz || []).map((q) => norm(q.q)));
+      const add = keep.filter((q) => !seen.has(norm(q.q)));
+      lesson.quiz = (lesson.quiz || []).concat(add);
+      fs.writeFileSync(file, JSON.stringify(lesson));
+      return add.length;
+    };
+    const added = merge(p, l);
+    mergedLessons++; mergedQuestions += added;
+    /* نسخة تانية للدرس اللي بيغطي نفس الموضوع بالمحتوى */
+    const aliasId = ALIAS[String(id)];
+    if (aliasId && aliasId !== target && byId.has(aliasId)) {
+      const ap = byId.get(aliasId);
+      const al = JSON.parse(fs.readFileSync(ap, 'utf8'));
+      const a2 = merge(ap, al);
+      if (a2) { aliasLessons++; aliasQuestions += a2; }
+    }
   }
   if (unmatched.length) log('أسئلة البوت: ' + unmatched.length + ' درس في البوت مفيش له مقابل في التطبيق (مثال: ' + unmatched.slice(0, 3).join(' · ') + ')');
 
   log('أسئلة البوت: ' + mergedLessons + ' درس · ' + mergedQuestions + ' سؤال اتدموا (appLessonId ' + viaApp + ' · مطابقة عنوان ' + viaTitle + ')');
   if (expLessons) log('شرح متحقق: ' + expLessons + ' درس · ' + expBlocks + ' شرح');
+  if (aliasLessons) log('ربط بالمحتوى: ' + aliasLessons + ' درس رياضيات · ' + aliasQuestions + ' سؤال (من دروس البنك لنفس الموضوع)');
   return { lessons: mergedLessons, questions: mergedQuestions, indexCount: index.length, unmatched: unmatched.length, viaApp, viaTitle, expLessons, expBlocks };
 }
