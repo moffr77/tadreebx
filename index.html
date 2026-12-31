@@ -2867,12 +2867,12 @@ function screenLesson(lid, tabParam) {
     return;
   }
   if (allIds().indexOf(l.subject) < 0) return replaceTo('#/library');
-  var tab = tabParam || (((l.board && (l.board.steps || []).length)) ? 'board' : ((l.mode === 'image' || l.mode === 'pages') ? 'page' : 'read'));
+  var tab = tabParam || (hasExp(l) ? 'read' : (((l.board && (l.board.steps || []).length)) ? 'board' : ((l.mode === 'image' || l.mode === 'pages') ? 'page' : 'read')));
   var mode = '';
   if (tab === 'board-full') { tab = 'board'; mode = 'full'; }
   if (['read', 'board', 'quiz', 'ask', 'page'].indexOf(tab) < 0) tab = (isImage ? 'page' : 'read');
   if (tab === 'quiz' && !(l.quiz || []).length) tab = pagesOnly ? 'page' : 'read';
-  if (l.mode === 'image' && !tabParam) tab = 'page';
+  if (l.mode === 'image' && !tabParam && !hasExp(l)) tab = 'page';
   if (state.last !== lid) { state.last = lid; save(); }
 
   var s = subj(l.subject);
@@ -2880,7 +2880,7 @@ function screenLesson(lid, tabParam) {
   var isImage = l.mode === 'image';
   var hasPages = !!((l.source && l.source.pages && l.source.pages.length) || (Array.isArray(l.pages) && l.pages.length));
   /* قسم كتاب = صفحات بس: مفيش شرح ولا سبورة ولا كويز — التابات بتتشال بدل ما تبان فاضية */
-  var pagesOnly = (l.mode === 'pages') || (l.mode === 'image' && hasPages && !(l.sections || []).length && !(l.board && (l.board.steps || []).length));
+  var pagesOnly = !hasExp(l) && ((l.mode === 'pages') || (l.mode === 'image' && hasPages && !(l.sections || []).length && !(l.board && (l.board.steps || []).length)));
   var hasQuiz = (l.quiz || []).length > 0;
   var hasBoard = !!(l.board && (l.board.steps || []).length);
   var tabDefs = pagesOnly
@@ -3099,18 +3099,18 @@ function explanationsHtml(l) {
 }
 
 function lessonReadHtml(l, s) {
-  if (l.textMode === 'image' || !(l.sections || []).length) return lessonReviewHtml(l);
+  if ((l.textMode === 'image' || !(l.sections || []).length) && !hasExp(l)) return lessonReviewHtml(l);
   /* المصدر من بيانات الدرس، ولو مش مسجّل بنكتب اسم المادة — مفيش ليبول «توضيحي» خلاص */
   var srcParts = [l.book || s.name, l.unit, l.ref].filter(Boolean);
   var src = h(srcParts.join(' · '));
   var secs = l.sections || [];
   var seenLab = {};
-  return '<div class="toc">' + secs.map(function (sec, i) {
+  return (secs.length ? '<div class="toc">' + secs.map(function (sec, i) {
       var lab = String(sec.h || '').trim();
       lab = lab ? (window.TX_AR_DIGITS ? window.TX_AR_DIGITS(lab) : lab) : ('الجزء ' + arNum(i + 1));
       if (seenLab[lab]) { seenLab[lab]++; lab = lab + ' · جزء ' + arNum(seenLab[lab]); } else { seenLab[lab] = 1; }
       return '<button type="button" data-jump="sec' + i + '">' + h(lab) + '</button>';
-    }).join('') + '</div>' +
+    }).join('') + '</div>' : '') +
     '<div class="read-progress"><span class="bar"><i id="readBar" style="width:3%"></i></span><span id="readLab">قرأت ' + arNum(0) + ' من ' + arNum(100) + '</span></div>' +
     (l.textQuality === 'bad' ? txTextWarn(l) : '') +
     '<div class="gap-3"></div>' +
