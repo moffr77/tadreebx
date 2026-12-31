@@ -91,3 +91,7 @@
 .rawtext>summary{font-family:var(--kufi);font-size:12px;color:var(--muted);cursor:pointer;padding:9px 12px;border:1px dashed var(--line);border-radius:12px;list-style:none}
 .rawtext>summary::-webkit-details-marker{display:none}
 .rawtext[open]>summary{margin-bottom:10px}
+
+/* تقليل التقطيع: سطور الشرح المتتابعة تقرب من بعضها */
+.read p{line-height:1.8;margin-bottom:6px}
+.read p+p{margin-top:0}

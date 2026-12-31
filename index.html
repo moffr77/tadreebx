@@ -1123,6 +1123,10 @@ p{margin:0}
 .rawtext>summary::-webkit-details-marker{display:none}
 .rawtext[open]>summary{margin-bottom:10px}
 
+/* تقليل التقطيع: سطور الشرح المتتابعة تقرب من بعضها */
+.read p{line-height:1.8;margin-bottom:6px}
+.read p+p{margin-top:0}
+
 /* ============================================================
    شاشات قصيرة (≤٧٠٠px ارتفاع): كروم الدرس بيتقلّص والمساحة تكسب للسبورة.
    ملف إضافي — مش بيلمس أي ملف تاني، وبيشتغل تحت ميديا كويري بس.
