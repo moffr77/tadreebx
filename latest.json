@@ -1,15 +1,15 @@
 {
  "app": "TadreebX",
  "package": "com.tadreebx.app",
- "version": "1.4.0",
- "versionCode": 7,
- "size": 6682282,
- "sha256": "4d76e567297d27dc8c2c482e317b77b0c3201439e903ea33f3d8e2fb0857f44c",
+ "version": "1.4.1",
+ "versionCode": 8,
+ "size": 6682638,
+ "sha256": "2cd7129877e9b09720dccf980b167e60844964724c9fff90d065996b27e1bdf5",
  "url": "https://github.com/moffr77/tadreebx/releases/latest/download/TadreebX.apk",
- "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.4.0",
- "builtAt": "2026-12-31T14:02:40+02:00",
- "notes": "338 درس من الكتاب: رياضيات الترم الثاني 16 مفهوم بمدى صفحات صح، برمجة 34 درس بأسماء كتاب الطالب، أعمال 5 دروس بأسمائها، وشيل أغلفة ومقدمات كتب التقييمات.",
+ "release": "https://github.com/moffr77/tadreebx/releases/tag/v1.4.1",
+ "builtAt": "2026-12-31T14:18:20+02:00",
+ "notes": "338 درس. إصلاح عرض النص الإنجليزي جوه الصفحة العربية: اتجاه السطر LTR، أرقام لاتينية، وجداول بترتيبها الصح — دروس البرمجة والأعمال كلها إنجليزي.",
  "bundled": { "lessons": 338, "bankQuestions": 1683, "quizQuestions": 10938, "pages": 0, "mp3": 0 },
  "remote": { "base": "https://moffr77.github.io/tadreebx/", "pages": 3437, "mp3": 340 },
- "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.4.0/TadreebX-1.4.0.apk"
+ "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.4.1/TadreebX-1.4.1.apk"
 }
