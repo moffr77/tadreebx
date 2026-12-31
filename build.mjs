@@ -589,6 +589,26 @@ function guardOrDie() {
 }
 guardOrDie();
 
+/* نسخة خفيفة للـAPK: index.html + sw.js + manifest + فهارس المواد بس.
+   الدروس والصور والصوت بيتحمّلوا من CONTENT_BASE وقت التشغيل وبيتخزّنوا في IndexedDB. */
+function writeSlim() {
+  const slim = path.join(ROOT, 'dist.slim');
+  fs.rmSync(slim, { recursive: true, force: true });
+  fs.mkdirSync(path.join(slim, 'data'), { recursive: true });
+  for (const f of ['index.html', 'sw.js']) {
+    const src = path.join(OUT, f);
+    if (!fs.existsSync(src)) throw new Error('ناقص في البناء: ' + f);
+    fs.copyFileSync(src, path.join(slim, f));
+  }
+  const dataDir = path.join(OUT, 'data');
+  const keep = fs.readdirSync(dataDir).filter((f) => f === 'manifest.json' || /^subject-.*[.]json$/.test(f));
+  if (keep.indexOf('manifest.json') < 0) throw new Error('manifest.json مش موجود في البناء');
+  for (const f of keep) fs.copyFileSync(path.join(dataDir, f), path.join(slim, 'data', f));
+  const man = JSON.parse(fs.readFileSync(path.join(dataDir, 'manifest.json'), 'utf8'));
+  console.log('✓ dist.slim: ' + keep.length + ' ملف · ' + man.counts.totalLessons + ' درس في الفهرس');
+}
+writeSlim();
+
 /* التبديل: dist.new → dist (آخر خطوة، بعد ما كل حاجة عدّت) */
 if (process.env.TX_NOSWAP) { console.log('OUT=' + OUT); console.log('✓ البناء خلص من غير swap (TX_NOSWAP)'); process.exit(0); }
 const FINAL = path.join(ROOT, 'dist');
