@@ -1,1 +1,11 @@
-{"code":"finance","lessonExams":[],"unitExams":[],"termExams":[],"finalExam":{"id":"exam-final-finance","terms":[],"questions":[]}}
+{
+ "code": "finance",
+ "lessonExams": [],
+ "unitExams": [],
+ "termExams": [],
+ "finalExam": {
+  "id": "exam-final-finance",
+  "terms": [],
+  "questions": []
+ }
+}

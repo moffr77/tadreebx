@@ -1,1 +1,2209 @@
-{"code":"math","lessonExams":[{"id":"exam-math-deriv","lesson":"math-deriv","term":2,"questions":[{"qid":"math-deriv-q0","q":"ما مشتقة س³؟","options":["3س²","س²","3س","س⁴÷4"],"a":0,"why":"قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q1","q":"مشتقة أي ثابت…","options":["صفر","واحد","الثابت نفسه","غير معروفة"],"a":0,"why":"الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q2","q":"ميل المماس للمنحنى عند نقطة يساوي…","options":["المشتقة عند النقطة","قيمة الدالة عند النقطة","التغير في ص بس","المساحة تحت المنحنى"],"a":0,"why":"المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q3","q":"ما مشتقة 5س²؟","options":["10س","5س","10س²","5"],"a":0,"why":"الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q4","q":"ما مشتقة س² − 6س + 5؟","options":["2س − 6","2س − 6 + 5","2س","س − 6"],"a":0,"why":"مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q5","q":"عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟","options":["3","6","−3","5"],"a":0,"why":"نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q6","q":"إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…","options":["قيمة صغرى","قيمة عظمى","نقطة انعطاف","ليست نقطة حرجة"],"a":0,"why":"المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q7","q":"إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…","options":["التسارع","السرعة","الإزاحة","الزمن"],"a":0,"why":"المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q8","q":"ما مشتقة س³ + س؟","options":["3س² + 1","3س²","3س + 1","س² + 1"],"a":0,"why":"مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false},{"qid":"math-deriv-q9","q":"إذا كان f'(2) = 0، فهذا يعني أن…","options":["المماس أفقي عند س = 2","الدالة صفر عند س = 2","الدالة تزيد عند س = 2","المشتقة التانية صفر"],"a":0,"why":"المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2,"toppedUp":false}]},{"id":"exam-math-vec","lesson":"math-vec","term":2,"questions":[{"qid":"math-vec-q0","q":"ما مقدار المتجه (3, 4)؟","options":["5","7","12","25"],"a":0,"why":"المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q1","q":"الطرح A − B يساوي…","options":["A + (−B)","B − A","A × B","A + B"],"a":0,"why":"الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q2","q":"المحصلة بطريقة الذيل بالرأس تبدأ من…","options":["بداية المتجه الأول لنهاية الثاني","نهاية الأول لبداية الثاني","مركز المتجهين","نهاية المتجه الأكبر"],"a":0,"why":"بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q3","q":"كيف يتم الجمع بالمركبات؟","options":["نجمع المركبات الأفقية مع بعض والرأسية مع بعض","نجمع المقادير وبعدين نقسم على 2","نضرب المركبات في بعض","نجمع الزوايا"],"a":0,"why":"المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q4","q":"إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …","options":["(4, 2)","(2, 6)","(4, −2)","(3, 2)"],"a":0,"why":"نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q5","q":"ما مقدار المحصلة (4, 2) تقريبًا؟","options":["4.47","6","2.83","8"],"a":0,"why":"المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q6","q":"أي الكميات التالية قياسية؟","options":["الكتلة","الإزاحة","القوة","السرعة المتجهة"],"a":0,"why":"الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q7","q":"ما متجه الوحدة للمتجه (3, 4)؟","options":["(0.6, 0.8)","(3, 4)","(1, 1)","(0.8, 0.6)"],"a":0,"why":"بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q8","q":"متجهان متعاكسان بنفس المقدار، محصلتهما…","options":["صفر","ضعف المقدار","نصف المقدار","مقدار أحدهما"],"a":0,"why":"في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false},{"qid":"math-vec-q9","q":"المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…","options":["A cos θ","A sin θ","A tan θ","A ÷ θ"],"a":0,"why":"المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2,"toppedUp":false}]},{"id":"exam-math1-1-1","lesson":"math1-1-1","term":1,"questions":[]},{"id":"exam-math1-1-2","lesson":"math1-1-2","term":1,"questions":[]},{"id":"exam-math1-1-3","lesson":"math1-1-3","term":1,"questions":[]},{"id":"exam-math1-1-4","lesson":"math1-1-4","term":1,"questions":[]},{"id":"exam-math1-1-5","lesson":"math1-1-5","term":1,"questions":[]},{"id":"exam-math1-2-6","lesson":"math1-2-6","term":1,"questions":[]},{"id":"exam-math1-2-7","lesson":"math1-2-7","term":1,"questions":[]},{"id":"exam-math1-2-8","lesson":"math1-2-8","term":1,"questions":[]},{"id":"exam-math1-2-9","lesson":"math1-2-9","term":1,"questions":[]},{"id":"exam-math1-2-10","lesson":"math1-2-10","term":1,"questions":[]},{"id":"exam-math1-3-11","lesson":"math1-3-11","term":1,"questions":[]},{"id":"exam-math1-3-12","lesson":"math1-3-12","term":1,"questions":[]},{"id":"exam-math1-3-13","lesson":"math1-3-13","term":1,"questions":[]},{"id":"exam-math1-4-14","lesson":"math1-4-14","term":1,"questions":[]},{"id":"exam-math1-4-15","lesson":"math1-4-15","term":1,"questions":[]},{"id":"exam-math1-4-16","lesson":"math1-4-16","term":1,"questions":[]},{"id":"exam-math2-1-1","lesson":"math2-1-1","term":1,"questions":[]},{"id":"exam-math2-1-2","lesson":"math2-1-2","term":1,"questions":[]},{"id":"exam-math2-1-3","lesson":"math2-1-3","term":1,"questions":[]},{"id":"exam-math2-1-4","lesson":"math2-1-4","term":1,"questions":[]},{"id":"exam-math2-1-5","lesson":"math2-1-5","term":1,"questions":[]},{"id":"exam-math2-1-6","lesson":"math2-1-6","term":1,"questions":[]},{"id":"exam-math2-1-7","lesson":"math2-1-7","term":1,"questions":[]},{"id":"exam-math2-1-8","lesson":"math2-1-8","term":1,"questions":[]},{"id":"exam-math2-1-9","lesson":"math2-1-9","term":1,"questions":[]},{"id":"exam-math2-1-10","lesson":"math2-1-10","term":1,"questions":[]},{"id":"exam-math2-1-11","lesson":"math2-1-11","term":1,"questions":[]},{"id":"exam-math2-1-12","lesson":"math2-1-12","term":1,"questions":[]},{"id":"exam-math2-1-13","lesson":"math2-1-13","term":1,"questions":[]},{"id":"exam-math2-1-14","lesson":"math2-1-14","term":1,"questions":[]},{"id":"exam-math2-1-15","lesson":"math2-1-15","term":1,"questions":[]},{"id":"exam-math2-1-16","lesson":"math2-1-16","term":1,"questions":[]}],"unitExams":[{"id":"exam-unit-math-574fe7b92f1c","unit":"التفاضل","term":2,"lessons":["math-deriv"],"questions":[{"qid":"math-deriv-q0","q":"ما مشتقة س³؟","options":["3س²","س²","3س","س⁴÷4"],"a":0,"why":"قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q1","q":"مشتقة أي ثابت…","options":["صفر","واحد","الثابت نفسه","غير معروفة"],"a":0,"why":"الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q2","q":"ميل المماس للمنحنى عند نقطة يساوي…","options":["المشتقة عند النقطة","قيمة الدالة عند النقطة","التغير في ص بس","المساحة تحت المنحنى"],"a":0,"why":"المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q3","q":"ما مشتقة 5س²؟","options":["10س","5س","10س²","5"],"a":0,"why":"الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q4","q":"ما مشتقة س² − 6س + 5؟","options":["2س − 6","2س − 6 + 5","2س","س − 6"],"a":0,"why":"مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q5","q":"عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟","options":["3","6","−3","5"],"a":0,"why":"نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q6","q":"إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…","options":["قيمة صغرى","قيمة عظمى","نقطة انعطاف","ليست نقطة حرجة"],"a":0,"why":"المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q7","q":"إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…","options":["التسارع","السرعة","الإزاحة","الزمن"],"a":0,"why":"المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q8","q":"ما مشتقة س³ + س؟","options":["3س² + 1","3س²","3س + 1","س² + 1"],"a":0,"why":"مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-deriv-q9","q":"إذا كان f'(2) = 0، فهذا يعني أن…","options":["المماس أفقي عند س = 2","الدالة صفر عند س = 2","الدالة تزيد عند س = 2","المشتقة التانية صفر"],"a":0,"why":"المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2}]},{"id":"exam-unit-math-912c683d0661","unit":"الجبر والهندسة","term":2,"lessons":["math-vec"],"questions":[{"qid":"math-vec-q0","q":"ما مقدار المتجه (3, 4)؟","options":["5","7","12","25"],"a":0,"why":"المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q1","q":"الطرح A − B يساوي…","options":["A + (−B)","B − A","A × B","A + B"],"a":0,"why":"الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q2","q":"المحصلة بطريقة الذيل بالرأس تبدأ من…","options":["بداية المتجه الأول لنهاية الثاني","نهاية الأول لبداية الثاني","مركز المتجهين","نهاية المتجه الأكبر"],"a":0,"why":"بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q3","q":"كيف يتم الجمع بالمركبات؟","options":["نجمع المركبات الأفقية مع بعض والرأسية مع بعض","نجمع المقادير وبعدين نقسم على 2","نضرب المركبات في بعض","نجمع الزوايا"],"a":0,"why":"المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q4","q":"إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …","options":["(4, 2)","(2, 6)","(4, −2)","(3, 2)"],"a":0,"why":"نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q5","q":"ما مقدار المحصلة (4, 2) تقريبًا؟","options":["4.47","6","2.83","8"],"a":0,"why":"المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q6","q":"أي الكميات التالية قياسية؟","options":["الكتلة","الإزاحة","القوة","السرعة المتجهة"],"a":0,"why":"الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q7","q":"ما متجه الوحدة للمتجه (3, 4)؟","options":["(0.6, 0.8)","(3, 4)","(1, 1)","(0.8, 0.6)"],"a":0,"why":"بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q8","q":"متجهان متعاكسان بنفس المقدار، محصلتهما…","options":["صفر","ضعف المقدار","نصف المقدار","مقدار أحدهما"],"a":0,"why":"في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-vec-q9","q":"المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…","options":["A cos θ","A sin θ","A tan θ","A ÷ θ"],"a":0,"why":"المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2}]},{"id":"exam-unit-math-13c6c9d128fd","unit":"الوحدة الفصل ٥ — الدوال المثلثية","term":1,"lessons":["math2-1-1","math2-1-2","math2-1-3","math2-1-4","math2-1-5"],"questions":[]},{"id":"exam-unit-math-7a654ac326e7","unit":"الوحدة الفصل ٦ — الأسس واللوغاريتمات","term":1,"lessons":["math2-1-6","math2-1-7","math2-1-8","math2-1-9"],"questions":[]},{"id":"exam-unit-math-0b9127b90866","unit":"الوحدة الفصل ٧ — التفاضل والتكامل","term":1,"lessons":["math2-1-10","math2-1-11","math2-1-12","math2-1-13","math2-1-14"],"questions":[]},{"id":"exam-unit-math-d88c4f31c06a","unit":"الوحدة الفصل ٨ — المتغيّرات العشوائية","term":1,"lessons":["math2-1-15","math2-1-16"],"questions":[]},{"id":"exam-unit-math-ecca67d727fc","unit":"الوحدة ١","term":1,"lessons":["math1-1-1","math1-1-2","math1-1-3","math1-1-4","math1-1-5"],"questions":[]},{"id":"exam-unit-math-41c7ae015063","unit":"الوحدة ٢","term":1,"lessons":["math1-2-6","math1-2-7","math1-2-8","math1-2-9","math1-2-10"],"questions":[]},{"id":"exam-unit-math-ee17a2d618d4","unit":"الوحدة ٣","term":1,"lessons":["math1-3-11","math1-3-12","math1-3-13"],"questions":[]},{"id":"exam-unit-math-8020dfeb8f31","unit":"الوحدة ٤","term":1,"lessons":["math1-4-14","math1-4-15","math1-4-16"],"questions":[]}],"termExams":[{"id":"exam-term-math-1","term":1,"lessons":["math1-1-1","math1-1-2","math1-1-3","math1-1-4","math1-1-5","math1-2-6","math1-2-7","math1-2-8","math1-2-9","math1-2-10","math1-3-11","math1-3-12","math1-3-13","math1-4-14","math1-4-15","math1-4-16","math2-1-1","math2-1-2","math2-1-3","math2-1-4","math2-1-5","math2-1-6","math2-1-7","math2-1-8","math2-1-9","math2-1-10","math2-1-11","math2-1-12","math2-1-13","math2-1-14","math2-1-15","math2-1-16"],"questions":[]},{"id":"exam-term-math-2","term":2,"lessons":["math-deriv","math-vec"],"questions":[{"qid":"math-deriv-q0","q":"ما مشتقة س³؟","options":["3س²","س²","3س","س⁴÷4"],"a":0,"why":"قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q0","q":"ما مقدار المتجه (3, 4)؟","options":["5","7","12","25"],"a":0,"why":"المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q1","q":"مشتقة أي ثابت…","options":["صفر","واحد","الثابت نفسه","غير معروفة"],"a":0,"why":"الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q1","q":"الطرح A − B يساوي…","options":["A + (−B)","B − A","A × B","A + B"],"a":0,"why":"الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q2","q":"ميل المماس للمنحنى عند نقطة يساوي…","options":["المشتقة عند النقطة","قيمة الدالة عند النقطة","التغير في ص بس","المساحة تحت المنحنى"],"a":0,"why":"المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q2","q":"المحصلة بطريقة الذيل بالرأس تبدأ من…","options":["بداية المتجه الأول لنهاية الثاني","نهاية الأول لبداية الثاني","مركز المتجهين","نهاية المتجه الأكبر"],"a":0,"why":"بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q3","q":"ما مشتقة 5س²؟","options":["10س","5س","10س²","5"],"a":0,"why":"الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q3","q":"كيف يتم الجمع بالمركبات؟","options":["نجمع المركبات الأفقية مع بعض والرأسية مع بعض","نجمع المقادير وبعدين نقسم على 2","نضرب المركبات في بعض","نجمع الزوايا"],"a":0,"why":"المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q4","q":"ما مشتقة س² − 6س + 5؟","options":["2س − 6","2س − 6 + 5","2س","س − 6"],"a":0,"why":"مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q4","q":"إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …","options":["(4, 2)","(2, 6)","(4, −2)","(3, 2)"],"a":0,"why":"نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q5","q":"عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟","options":["3","6","−3","5"],"a":0,"why":"نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q5","q":"ما مقدار المحصلة (4, 2) تقريبًا؟","options":["4.47","6","2.83","8"],"a":0,"why":"المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q6","q":"إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…","options":["قيمة صغرى","قيمة عظمى","نقطة انعطاف","ليست نقطة حرجة"],"a":0,"why":"المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q6","q":"أي الكميات التالية قياسية؟","options":["الكتلة","الإزاحة","القوة","السرعة المتجهة"],"a":0,"why":"الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q7","q":"إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…","options":["التسارع","السرعة","الإزاحة","الزمن"],"a":0,"why":"المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q7","q":"ما متجه الوحدة للمتجه (3, 4)؟","options":["(0.6, 0.8)","(3, 4)","(1, 1)","(0.8, 0.6)"],"a":0,"why":"بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q8","q":"ما مشتقة س³ + س؟","options":["3س² + 1","3س²","3س + 1","س² + 1"],"a":0,"why":"مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q8","q":"متجهان متعاكسان بنفس المقدار، محصلتهما…","options":["صفر","ضعف المقدار","نصف المقدار","مقدار أحدهما"],"a":0,"why":"في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q9","q":"إذا كان f'(2) = 0، فهذا يعني أن…","options":["المماس أفقي عند س = 2","الدالة صفر عند س = 2","الدالة تزيد عند س = 2","المشتقة التانية صفر"],"a":0,"why":"المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q9","q":"المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…","options":["A cos θ","A sin θ","A tan θ","A ÷ θ"],"a":0,"why":"المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2}]}],"finalExam":{"id":"exam-final-math","terms":[1,2],"questions":[{"qid":"math-deriv-q0","q":"ما مشتقة س³؟","options":["3س²","س²","3س","س⁴÷4"],"a":0,"why":"قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q0","q":"ما مقدار المتجه (3, 4)؟","options":["5","7","12","25"],"a":0,"why":"المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q1","q":"مشتقة أي ثابت…","options":["صفر","واحد","الثابت نفسه","غير معروفة"],"a":0,"why":"الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q1","q":"الطرح A − B يساوي…","options":["A + (−B)","B − A","A × B","A + B"],"a":0,"why":"الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q2","q":"ميل المماس للمنحنى عند نقطة يساوي…","options":["المشتقة عند النقطة","قيمة الدالة عند النقطة","التغير في ص بس","المساحة تحت المنحنى"],"a":0,"why":"المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q2","q":"المحصلة بطريقة الذيل بالرأس تبدأ من…","options":["بداية المتجه الأول لنهاية الثاني","نهاية الأول لبداية الثاني","مركز المتجهين","نهاية المتجه الأكبر"],"a":0,"why":"بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q3","q":"ما مشتقة 5س²؟","options":["10س","5س","10س²","5"],"a":0,"why":"الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q3","q":"كيف يتم الجمع بالمركبات؟","options":["نجمع المركبات الأفقية مع بعض والرأسية مع بعض","نجمع المقادير وبعدين نقسم على 2","نضرب المركبات في بعض","نجمع الزوايا"],"a":0,"why":"المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q4","q":"ما مشتقة س² − 6س + 5؟","options":["2س − 6","2س − 6 + 5","2س","س − 6"],"a":0,"why":"مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q4","q":"إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …","options":["(4, 2)","(2, 6)","(4, −2)","(3, 2)"],"a":0,"why":"نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q5","q":"عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟","options":["3","6","−3","5"],"a":0,"why":"نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q5","q":"ما مقدار المحصلة (4, 2) تقريبًا؟","options":["4.47","6","2.83","8"],"a":0,"why":"المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q6","q":"إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…","options":["قيمة صغرى","قيمة عظمى","نقطة انعطاف","ليست نقطة حرجة"],"a":0,"why":"المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q6","q":"أي الكميات التالية قياسية؟","options":["الكتلة","الإزاحة","القوة","السرعة المتجهة"],"a":0,"why":"الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q7","q":"إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…","options":["التسارع","السرعة","الإزاحة","الزمن"],"a":0,"why":"المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q7","q":"ما متجه الوحدة للمتجه (3, 4)؟","options":["(0.6, 0.8)","(3, 4)","(1, 1)","(0.8, 0.6)"],"a":0,"why":"بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q8","q":"ما مشتقة س³ + س؟","options":["3س² + 1","3س²","3س + 1","س² + 1"],"a":0,"why":"مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q8","q":"متجهان متعاكسان بنفس المقدار، محصلتهما…","options":["صفر","ضعف المقدار","نصف المقدار","مقدار أحدهما"],"a":0,"why":"في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2},{"qid":"math-deriv-q9","q":"إذا كان f'(2) = 0، فهذا يعني أن…","options":["المماس أفقي عند س = 2","الدالة صفر عند س = 2","الدالة تزيد عند س = 2","المشتقة التانية صفر"],"a":0,"why":"المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.","chunk":{"chunk":"ch-math-deriv","page":null},"lesson":"math-deriv","term":2},{"qid":"math-vec-q9","q":"المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…","options":["A cos θ","A sin θ","A tan θ","A ÷ θ"],"a":0,"why":"المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.","chunk":{"chunk":"ch-math-vec","page":null},"lesson":"math-vec","term":2}]}}
+{
+ "code": "math",
+ "lessonExams": [
+  {
+   "id": "exam-math-deriv",
+   "lesson": "math-deriv",
+   "term": 2,
+   "questions": [
+    {
+     "qid": "math-deriv-q0",
+     "q": "ما مشتقة س³؟",
+     "options": [
+      "3س²",
+      "س²",
+      "3س",
+      "س⁴÷4"
+     ],
+     "a": 0,
+     "why": "قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q1",
+     "q": "مشتقة أي ثابت…",
+     "options": [
+      "صفر",
+      "واحد",
+      "الثابت نفسه",
+      "غير معروفة"
+     ],
+     "a": 0,
+     "why": "الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q2",
+     "q": "ميل المماس للمنحنى عند نقطة يساوي…",
+     "options": [
+      "المشتقة عند النقطة",
+      "قيمة الدالة عند النقطة",
+      "التغير في ص بس",
+      "المساحة تحت المنحنى"
+     ],
+     "a": 0,
+     "why": "المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q3",
+     "q": "ما مشتقة 5س²؟",
+     "options": [
+      "10س",
+      "5س",
+      "10س²",
+      "5"
+     ],
+     "a": 0,
+     "why": "الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q4",
+     "q": "ما مشتقة س² − 6س + 5؟",
+     "options": [
+      "2س − 6",
+      "2س − 6 + 5",
+      "2س",
+      "س − 6"
+     ],
+     "a": 0,
+     "why": "مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q5",
+     "q": "عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟",
+     "options": [
+      "3",
+      "6",
+      "−3",
+      "5"
+     ],
+     "a": 0,
+     "why": "نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q6",
+     "q": "إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…",
+     "options": [
+      "قيمة صغرى",
+      "قيمة عظمى",
+      "نقطة انعطاف",
+      "ليست نقطة حرجة"
+     ],
+     "a": 0,
+     "why": "المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q7",
+     "q": "إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…",
+     "options": [
+      "التسارع",
+      "السرعة",
+      "الإزاحة",
+      "الزمن"
+     ],
+     "a": 0,
+     "why": "المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q8",
+     "q": "ما مشتقة س³ + س؟",
+     "options": [
+      "3س² + 1",
+      "3س²",
+      "3س + 1",
+      "س² + 1"
+     ],
+     "a": 0,
+     "why": "مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-deriv-q9",
+     "q": "إذا كان f'(2) = 0، فهذا يعني أن…",
+     "options": [
+      "المماس أفقي عند س = 2",
+      "الدالة صفر عند س = 2",
+      "الدالة تزيد عند س = 2",
+      "المشتقة التانية صفر"
+     ],
+     "a": 0,
+     "why": "المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2,
+     "toppedUp": false
+    }
+   ]
+  },
+  {
+   "id": "exam-math-vec",
+   "lesson": "math-vec",
+   "term": 2,
+   "questions": [
+    {
+     "qid": "math-vec-q0",
+     "q": "ما مقدار المتجه (3, 4)؟",
+     "options": [
+      "5",
+      "7",
+      "12",
+      "25"
+     ],
+     "a": 0,
+     "why": "المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q1",
+     "q": "الطرح A − B يساوي…",
+     "options": [
+      "A + (−B)",
+      "B − A",
+      "A × B",
+      "A + B"
+     ],
+     "a": 0,
+     "why": "الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q2",
+     "q": "المحصلة بطريقة الذيل بالرأس تبدأ من…",
+     "options": [
+      "بداية المتجه الأول لنهاية الثاني",
+      "نهاية الأول لبداية الثاني",
+      "مركز المتجهين",
+      "نهاية المتجه الأكبر"
+     ],
+     "a": 0,
+     "why": "بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q3",
+     "q": "كيف يتم الجمع بالمركبات؟",
+     "options": [
+      "نجمع المركبات الأفقية مع بعض والرأسية مع بعض",
+      "نجمع المقادير وبعدين نقسم على 2",
+      "نضرب المركبات في بعض",
+      "نجمع الزوايا"
+     ],
+     "a": 0,
+     "why": "المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q4",
+     "q": "إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …",
+     "options": [
+      "(4, 2)",
+      "(2, 6)",
+      "(4, −2)",
+      "(3, 2)"
+     ],
+     "a": 0,
+     "why": "نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q5",
+     "q": "ما مقدار المحصلة (4, 2) تقريبًا؟",
+     "options": [
+      "4.47",
+      "6",
+      "2.83",
+      "8"
+     ],
+     "a": 0,
+     "why": "المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q6",
+     "q": "أي الكميات التالية قياسية؟",
+     "options": [
+      "الكتلة",
+      "الإزاحة",
+      "القوة",
+      "السرعة المتجهة"
+     ],
+     "a": 0,
+     "why": "الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q7",
+     "q": "ما متجه الوحدة للمتجه (3, 4)؟",
+     "options": [
+      "(0.6, 0.8)",
+      "(3, 4)",
+      "(1, 1)",
+      "(0.8, 0.6)"
+     ],
+     "a": 0,
+     "why": "بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q8",
+     "q": "متجهان متعاكسان بنفس المقدار، محصلتهما…",
+     "options": [
+      "صفر",
+      "ضعف المقدار",
+      "نصف المقدار",
+      "مقدار أحدهما"
+     ],
+     "a": 0,
+     "why": "في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    },
+    {
+     "qid": "math-vec-q9",
+     "q": "المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…",
+     "options": [
+      "A cos θ",
+      "A sin θ",
+      "A tan θ",
+      "A ÷ θ"
+     ],
+     "a": 0,
+     "why": "المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2,
+     "toppedUp": false
+    }
+   ]
+  },
+  {
+   "id": "exam-math1-1-1",
+   "lesson": "math1-1-1",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-1-2",
+   "lesson": "math1-1-2",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-1-3",
+   "lesson": "math1-1-3",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-1-4",
+   "lesson": "math1-1-4",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-1-5",
+   "lesson": "math1-1-5",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-2-6",
+   "lesson": "math1-2-6",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-2-7",
+   "lesson": "math1-2-7",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-2-8",
+   "lesson": "math1-2-8",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-2-9",
+   "lesson": "math1-2-9",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-2-10",
+   "lesson": "math1-2-10",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-3-11",
+   "lesson": "math1-3-11",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-3-12",
+   "lesson": "math1-3-12",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-3-13",
+   "lesson": "math1-3-13",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-4-14",
+   "lesson": "math1-4-14",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-4-15",
+   "lesson": "math1-4-15",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math1-4-16",
+   "lesson": "math1-4-16",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-1",
+   "lesson": "math2-1-1",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-2",
+   "lesson": "math2-1-2",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-3",
+   "lesson": "math2-1-3",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-4",
+   "lesson": "math2-1-4",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-5",
+   "lesson": "math2-1-5",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-6",
+   "lesson": "math2-1-6",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-7",
+   "lesson": "math2-1-7",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-8",
+   "lesson": "math2-1-8",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-9",
+   "lesson": "math2-1-9",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-10",
+   "lesson": "math2-1-10",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-11",
+   "lesson": "math2-1-11",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-12",
+   "lesson": "math2-1-12",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-13",
+   "lesson": "math2-1-13",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-14",
+   "lesson": "math2-1-14",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-15",
+   "lesson": "math2-1-15",
+   "term": 1,
+   "questions": []
+  },
+  {
+   "id": "exam-math2-1-16",
+   "lesson": "math2-1-16",
+   "term": 1,
+   "questions": []
+  }
+ ],
+ "unitExams": [
+  {
+   "id": "exam-unit-math-574fe7b92f1c",
+   "unit": "التفاضل",
+   "term": 2,
+   "lessons": [
+    "math-deriv"
+   ],
+   "questions": [
+    {
+     "qid": "math-deriv-q0",
+     "q": "ما مشتقة س³؟",
+     "options": [
+      "3س²",
+      "س²",
+      "3س",
+      "س⁴÷4"
+     ],
+     "a": 0,
+     "why": "قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q1",
+     "q": "مشتقة أي ثابت…",
+     "options": [
+      "صفر",
+      "واحد",
+      "الثابت نفسه",
+      "غير معروفة"
+     ],
+     "a": 0,
+     "why": "الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q2",
+     "q": "ميل المماس للمنحنى عند نقطة يساوي…",
+     "options": [
+      "المشتقة عند النقطة",
+      "قيمة الدالة عند النقطة",
+      "التغير في ص بس",
+      "المساحة تحت المنحنى"
+     ],
+     "a": 0,
+     "why": "المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q3",
+     "q": "ما مشتقة 5س²؟",
+     "options": [
+      "10س",
+      "5س",
+      "10س²",
+      "5"
+     ],
+     "a": 0,
+     "why": "الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q4",
+     "q": "ما مشتقة س² − 6س + 5؟",
+     "options": [
+      "2س − 6",
+      "2س − 6 + 5",
+      "2س",
+      "س − 6"
+     ],
+     "a": 0,
+     "why": "مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q5",
+     "q": "عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟",
+     "options": [
+      "3",
+      "6",
+      "−3",
+      "5"
+     ],
+     "a": 0,
+     "why": "نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q6",
+     "q": "إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…",
+     "options": [
+      "قيمة صغرى",
+      "قيمة عظمى",
+      "نقطة انعطاف",
+      "ليست نقطة حرجة"
+     ],
+     "a": 0,
+     "why": "المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q7",
+     "q": "إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…",
+     "options": [
+      "التسارع",
+      "السرعة",
+      "الإزاحة",
+      "الزمن"
+     ],
+     "a": 0,
+     "why": "المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q8",
+     "q": "ما مشتقة س³ + س؟",
+     "options": [
+      "3س² + 1",
+      "3س²",
+      "3س + 1",
+      "س² + 1"
+     ],
+     "a": 0,
+     "why": "مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q9",
+     "q": "إذا كان f'(2) = 0، فهذا يعني أن…",
+     "options": [
+      "المماس أفقي عند س = 2",
+      "الدالة صفر عند س = 2",
+      "الدالة تزيد عند س = 2",
+      "المشتقة التانية صفر"
+     ],
+     "a": 0,
+     "why": "المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    }
+   ]
+  },
+  {
+   "id": "exam-unit-math-912c683d0661",
+   "unit": "الجبر والهندسة",
+   "term": 2,
+   "lessons": [
+    "math-vec"
+   ],
+   "questions": [
+    {
+     "qid": "math-vec-q0",
+     "q": "ما مقدار المتجه (3, 4)؟",
+     "options": [
+      "5",
+      "7",
+      "12",
+      "25"
+     ],
+     "a": 0,
+     "why": "المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q1",
+     "q": "الطرح A − B يساوي…",
+     "options": [
+      "A + (−B)",
+      "B − A",
+      "A × B",
+      "A + B"
+     ],
+     "a": 0,
+     "why": "الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q2",
+     "q": "المحصلة بطريقة الذيل بالرأس تبدأ من…",
+     "options": [
+      "بداية المتجه الأول لنهاية الثاني",
+      "نهاية الأول لبداية الثاني",
+      "مركز المتجهين",
+      "نهاية المتجه الأكبر"
+     ],
+     "a": 0,
+     "why": "بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q3",
+     "q": "كيف يتم الجمع بالمركبات؟",
+     "options": [
+      "نجمع المركبات الأفقية مع بعض والرأسية مع بعض",
+      "نجمع المقادير وبعدين نقسم على 2",
+      "نضرب المركبات في بعض",
+      "نجمع الزوايا"
+     ],
+     "a": 0,
+     "why": "المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q4",
+     "q": "إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …",
+     "options": [
+      "(4, 2)",
+      "(2, 6)",
+      "(4, −2)",
+      "(3, 2)"
+     ],
+     "a": 0,
+     "why": "نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q5",
+     "q": "ما مقدار المحصلة (4, 2) تقريبًا؟",
+     "options": [
+      "4.47",
+      "6",
+      "2.83",
+      "8"
+     ],
+     "a": 0,
+     "why": "المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q6",
+     "q": "أي الكميات التالية قياسية؟",
+     "options": [
+      "الكتلة",
+      "الإزاحة",
+      "القوة",
+      "السرعة المتجهة"
+     ],
+     "a": 0,
+     "why": "الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q7",
+     "q": "ما متجه الوحدة للمتجه (3, 4)؟",
+     "options": [
+      "(0.6, 0.8)",
+      "(3, 4)",
+      "(1, 1)",
+      "(0.8, 0.6)"
+     ],
+     "a": 0,
+     "why": "بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q8",
+     "q": "متجهان متعاكسان بنفس المقدار، محصلتهما…",
+     "options": [
+      "صفر",
+      "ضعف المقدار",
+      "نصف المقدار",
+      "مقدار أحدهما"
+     ],
+     "a": 0,
+     "why": "في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q9",
+     "q": "المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…",
+     "options": [
+      "A cos θ",
+      "A sin θ",
+      "A tan θ",
+      "A ÷ θ"
+     ],
+     "a": 0,
+     "why": "المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    }
+   ]
+  },
+  {
+   "id": "exam-unit-math-13c6c9d128fd",
+   "unit": "الوحدة الفصل ٥ — الدوال المثلثية",
+   "term": 1,
+   "lessons": [
+    "math2-1-1",
+    "math2-1-2",
+    "math2-1-3",
+    "math2-1-4",
+    "math2-1-5"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-7a654ac326e7",
+   "unit": "الوحدة الفصل ٦ — الأسس واللوغاريتمات",
+   "term": 1,
+   "lessons": [
+    "math2-1-6",
+    "math2-1-7",
+    "math2-1-8",
+    "math2-1-9"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-0b9127b90866",
+   "unit": "الوحدة الفصل ٧ — التفاضل والتكامل",
+   "term": 1,
+   "lessons": [
+    "math2-1-10",
+    "math2-1-11",
+    "math2-1-12",
+    "math2-1-13",
+    "math2-1-14"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-d88c4f31c06a",
+   "unit": "الوحدة الفصل ٨ — المتغيّرات العشوائية",
+   "term": 1,
+   "lessons": [
+    "math2-1-15",
+    "math2-1-16"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-ecca67d727fc",
+   "unit": "الوحدة ١",
+   "term": 1,
+   "lessons": [
+    "math1-1-1",
+    "math1-1-2",
+    "math1-1-3",
+    "math1-1-4",
+    "math1-1-5"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-41c7ae015063",
+   "unit": "الوحدة ٢",
+   "term": 1,
+   "lessons": [
+    "math1-2-6",
+    "math1-2-7",
+    "math1-2-8",
+    "math1-2-9",
+    "math1-2-10"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-ee17a2d618d4",
+   "unit": "الوحدة ٣",
+   "term": 1,
+   "lessons": [
+    "math1-3-11",
+    "math1-3-12",
+    "math1-3-13"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-unit-math-8020dfeb8f31",
+   "unit": "الوحدة ٤",
+   "term": 1,
+   "lessons": [
+    "math1-4-14",
+    "math1-4-15",
+    "math1-4-16"
+   ],
+   "questions": []
+  }
+ ],
+ "termExams": [
+  {
+   "id": "exam-term-math-1",
+   "term": 1,
+   "lessons": [
+    "math1-1-1",
+    "math1-1-2",
+    "math1-1-3",
+    "math1-1-4",
+    "math1-1-5",
+    "math1-2-6",
+    "math1-2-7",
+    "math1-2-8",
+    "math1-2-9",
+    "math1-2-10",
+    "math1-3-11",
+    "math1-3-12",
+    "math1-3-13",
+    "math1-4-14",
+    "math1-4-15",
+    "math1-4-16",
+    "math2-1-1",
+    "math2-1-2",
+    "math2-1-3",
+    "math2-1-4",
+    "math2-1-5",
+    "math2-1-6",
+    "math2-1-7",
+    "math2-1-8",
+    "math2-1-9",
+    "math2-1-10",
+    "math2-1-11",
+    "math2-1-12",
+    "math2-1-13",
+    "math2-1-14",
+    "math2-1-15",
+    "math2-1-16"
+   ],
+   "questions": []
+  },
+  {
+   "id": "exam-term-math-2",
+   "term": 2,
+   "lessons": [
+    "math-deriv",
+    "math-vec"
+   ],
+   "questions": [
+    {
+     "qid": "math-deriv-q0",
+     "q": "ما مشتقة س³؟",
+     "options": [
+      "3س²",
+      "س²",
+      "3س",
+      "س⁴÷4"
+     ],
+     "a": 0,
+     "why": "قاعدة القوة: ننزل الأس 3 يضرب، ونقلل الأس واحد، فالناتج 3س². س² ناتج نسيان تنزيل الأس.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q0",
+     "q": "ما مقدار المتجه (3, 4)؟",
+     "options": [
+      "5",
+      "7",
+      "12",
+      "25"
+     ],
+     "a": 0,
+     "why": "المقدار = √(3²+4²) = √25 = 5. الرقم 7 ناتج من جمع المركبتين، وده غلط لأن المركبتين متعامدتان.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q1",
+     "q": "مشتقة أي ثابت…",
+     "options": [
+      "صفر",
+      "واحد",
+      "الثابت نفسه",
+      "غير معروفة"
+     ],
+     "a": 0,
+     "why": "الثابت ما بيتغيرش مع المتغير، فمعدل تغيره صفر. اللي بيساوي واحد هو مشتقة س مش مشتقة الثابت.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q1",
+     "q": "الطرح A − B يساوي…",
+     "options": [
+      "A + (−B)",
+      "B − A",
+      "A × B",
+      "A + B"
+     ],
+     "a": 0,
+     "why": "الطرح هو جمع مع النظير الجمعي: نقلب اتجاه B ونجمعه مع A. وB − A مش زي A − B، الاتجاه معاكس.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q2",
+     "q": "ميل المماس للمنحنى عند نقطة يساوي…",
+     "options": [
+      "المشتقة عند النقطة",
+      "قيمة الدالة عند النقطة",
+      "التغير في ص بس",
+      "المساحة تحت المنحنى"
+     ],
+     "a": 0,
+     "why": "المشتقة هي ميل المماس بالتعريف. قيمة الدالة بتديك ارتفاع النقطة مش ميلها.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q2",
+     "q": "المحصلة بطريقة الذيل بالرأس تبدأ من…",
+     "options": [
+      "بداية المتجه الأول لنهاية الثاني",
+      "نهاية الأول لبداية الثاني",
+      "مركز المتجهين",
+      "نهاية المتجه الأكبر"
+     ],
+     "a": 0,
+     "why": "بنحط بداية التاني على نهاية الأول، فالمحصلة بتوصل بداية الأول بنهاية التاني، وده اللي بيخليها تعبر عن الإزاحة الكلية.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q3",
+     "q": "ما مشتقة 5س²؟",
+     "options": [
+      "10س",
+      "5س",
+      "10س²",
+      "5"
+     ],
+     "a": 0,
+     "why": "الثابت 5 بيفضل، والأس 2 ينزل يضرب: 5 × 2 = 10، والنتيجة 10س.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q3",
+     "q": "كيف يتم الجمع بالمركبات؟",
+     "options": [
+      "نجمع المركبات الأفقية مع بعض والرأسية مع بعض",
+      "نجمع المقادير وبعدين نقسم على 2",
+      "نضرب المركبات في بعض",
+      "نجمع الزوايا"
+     ],
+     "a": 0,
+     "why": "المركبات على نفس المحور بتتجمع جمعًا عاديًا، وبعدين نركّب المحصلة من المركبتين الجديدتين.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q4",
+     "q": "ما مشتقة س² − 6س + 5؟",
+     "options": [
+      "2س − 6",
+      "2س − 6 + 5",
+      "2س",
+      "س − 6"
+     ],
+     "a": 0,
+     "why": "مشتقة س² هي 2س، ومشتقة −6س هي −6، ومشتقة 5 صفر، فالناتج 2س − 6.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q4",
+     "q": "إذا كان A = (3, 4) و B = (1, −2)، فإن A + B = …",
+     "options": [
+      "(4, 2)",
+      "(2, 6)",
+      "(4, −2)",
+      "(3, 2)"
+     ],
+     "a": 0,
+     "why": "نجمع الأفقي: 3+1 = 4، والرأسي: 4 + (−2) = 2، فالناتج (4, 2).",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q5",
+     "q": "عند أي قيمة لـ س تصل الدالة س² − 6س + 5 إلى أقل قيمة؟",
+     "options": [
+      "3",
+      "6",
+      "−3",
+      "5"
+     ],
+     "a": 0,
+     "why": "نساوي المشتقة بصفر: 2س − 6 = 0، يبقى س = 3، وقيمة الدالة عندها −4.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q5",
+     "q": "ما مقدار المحصلة (4, 2) تقريبًا؟",
+     "options": [
+      "4.47",
+      "6",
+      "2.83",
+      "8"
+     ],
+     "a": 0,
+     "why": "المقدار = √(16+4) = √20 ≈ 4.47. الرقم 2.83 هو مقدار (2, 2) مش (4, 2).",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q6",
+     "q": "إذا كان f'(3) = 0 و f''(3) > 0، فهذه النقطة…",
+     "options": [
+      "قيمة صغرى",
+      "قيمة عظمى",
+      "نقطة انعطاف",
+      "ليست نقطة حرجة"
+     ],
+     "a": 0,
+     "why": "المشتقة الثانية الموجبة معناها المنحنى بيفتح لفوق، فالنقطة قاع أي قيمة صغرى محلية.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q6",
+     "q": "أي الكميات التالية قياسية؟",
+     "options": [
+      "الكتلة",
+      "الإزاحة",
+      "القوة",
+      "السرعة المتجهة"
+     ],
+     "a": 0,
+     "why": "الكتلة ليها مقدار بس. الإزاحة والقوة والسرعة المتجهة كلها محتاجة اتجاه، فهي متجهات.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q7",
+     "q": "إذا وصفت الدالة موضع جسم، فالمشتقة الثانية تمثل…",
+     "options": [
+      "التسارع",
+      "السرعة",
+      "الإزاحة",
+      "الزمن"
+     ],
+     "a": 0,
+     "why": "المشتقة الأولى للموضع هي السرعة، والمشتقة التانية هي معدل تغير السرعة، يعني التسارع.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q7",
+     "q": "ما متجه الوحدة للمتجه (3, 4)؟",
+     "options": [
+      "(0.6, 0.8)",
+      "(3, 4)",
+      "(1, 1)",
+      "(0.8, 0.6)"
+     ],
+     "a": 0,
+     "why": "بنقسم كل مركبة على المقدار 5: (3÷5, 4÷5) = (0.6, 0.8)، ومقداره √(0.36+0.64) = 1.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q8",
+     "q": "ما مشتقة س³ + س؟",
+     "options": [
+      "3س² + 1",
+      "3س²",
+      "3س + 1",
+      "س² + 1"
+     ],
+     "a": 0,
+     "why": "مشتقة المجموع = مجموع المشتقات: 3س² لمشتقة س³، و1 لمشتقة س.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q8",
+     "q": "متجهان متعاكسان بنفس المقدار، محصلتهما…",
+     "options": [
+      "صفر",
+      "ضعف المقدار",
+      "نصف المقدار",
+      "مقدار أحدهما"
+     ],
+     "a": 0,
+     "why": "في اتجاهين متعاكسين المحصلة = الفرق بين المقدارين، وهنا الفرق صفر، فالمحصلة متجه صفري.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    },
+    {
+     "qid": "math-deriv-q9",
+     "q": "إذا كان f'(2) = 0، فهذا يعني أن…",
+     "options": [
+      "المماس أفقي عند س = 2",
+      "الدالة صفر عند س = 2",
+      "الدالة تزيد عند س = 2",
+      "المشتقة التانية صفر"
+     ],
+     "a": 0,
+     "why": "المشتقة صفر معناها الميل صفر، والميل صفر معناه مماس أفقي. ده مش بيقول حاجة عن قيمة الدالة نفسها.",
+     "chunk": {
+      "chunk": "ch-math-deriv",
+      "page": null
+     },
+     "lesson": "math-deriv",
+     "term": 2
+    },
+    {
+     "qid": "math-vec-q9",
+     "q": "المركبة الأفقية لمتجه طوله A بزاوية θ مع الأفق تساوي…",
+     "options": [
+      "A cos θ",
+      "A sin θ",
+      "A tan θ",
+      "A ÷ θ"
+     ],
+     "a": 0,
+     "why": "المركبة المجاورة للزاوية بتيجي مع جيب التمام، فالمركبة الأفقية A cos θ، والرأسية A sin θ.",
+     "chunk": {
+      "chunk": "ch-math-vec",
+      "page": null
+     },
+     "lesson": "math-vec",
+     "term": 2
+    }
+   ]
+  }
+ ],
+ "finalExam": {
+  "id": "exam-final-math",
+  "terms": [
+   1,
+   2
+  ],
+  "questions": [
+   {
+    "qid": "bank-20865",
+    "q": "ما الخطوة الثانية بعد حل المعادلة الناتجة في خطوات حل المتباينة المثلثية؟",
+    "options": [
+     "حذف الحلول السالبة",
+     "إيجاد مدى m",
+     "ضرب الطرفين في 2",
+     "تعويض قيمة n"
+    ],
+    "a": 1,
+    "why": "تحدد الخطوة الثانية إيجاد مدى m من دائرة الوحدة التي تم رسمها عند حل المعادلة.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 39
+    },
+    "lesson": "math-1000",
+    "term": 2
+   },
+   {
+    "qid": "bank-20894",
+    "q": "بماذا تُعرَّف القوة ن السالبة في قوانين الأسس الصحيحة؟",
+    "options": [
+     "سالب الأساس",
+     "جذر الأساس",
+     "القوة ن للمقلوب",
+     "حاصل الضرب"
+    ],
+    "a": 2,
+    "why": "تساوي القوة ن السالبة القوة ن للمقلوب كما ورد في الصفحة 68.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 68
+    },
+    "lesson": "math-1203",
+    "term": 2
+   },
+   {
+    "qid": "bank-21015",
+    "q": "ما القاعدة العامة لتأثير الضرب في مقلوب ب عند وجود معامل ب مع m؟",
+    "options": [
+     "تضرب قيم ص والمدى في ب",
+     "تضرب قيم m والدورة في ١/ب",
+     "تجمع ١/ب إلى قيم m والدورة",
+     "تطرح ب من قيم m والدورة"
+    ],
+    "a": 1,
+    "why": "ينص النص في الصفحة ٢٩ على الضرب في مقلوب ب، أي ضرب قيم محور m والدورة في ١/ب.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 29
+    },
+    "lesson": "math-999-1",
+    "term": 2
+   },
+   {
+    "qid": "bank-21158",
+    "q": "ما الفكرة المشتركة بين مسائل «استعد» في الصفحتين ١٨ و١٩؟",
+    "options": [
+     "إيجاد مساحة دائرة الوحدة فقط",
+     "ربط مجموع/فرق جا وجتا بالضرب",
+     "تحويل الزوايا إلى راديان فقط",
+     "حل معادلات من الدرجة الرابعة"
+    ],
+    "a": 1,
+    "why": "تعتمد المسائل على العلاقة بين (جا m ± جتا m) وحاصل الضرب جا m جتا m ومتطابقة فيثاغورث.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 19
+    },
+    "lesson": "math-1151",
+    "term": 2
+   },
+   {
+    "qid": "bank-33749",
+    "q": "إذا كانت الدالة الأسية ص = أ^س متزايدة تماماً، فإن الشرط الذي يحققه الأساس أ هو:",
+    "options": [
+     "أ > ١",
+     "٠ < أ < ١",
+     "أ = ١",
+     "أ < ٠"
+    ],
+    "a": 0,
+    "why": "من خصائص الدالة الأسية ص = أ^س، تكون الدالة متزايدة تماماً إذا كان الأساس أ أكبر من الواحد.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1204",
+    "term": 2
+   },
+   {
+    "qid": "bank-31442",
+    "q": "عند إلقاء حجري نرد معًا، إذا كان المتغير العشوائي س يعبر عن القيمة المطلقة للفرق بين العددين الظاهرين، فما هي قيمة ل (س = ٠)؟",
+    "options": [
+     "١/٦",
+     "١/٣٦",
+     "٥/٣٦",
+     "١/١٢"
+    ],
+    "a": 0,
+    "why": "عدد الأزواج التي فرقها صفر هو ٦ أزواج من أصل ٣٦ زوجًا، إذن الاحتمال = ٦/٣٦ = ١/٦.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1005",
+    "term": 2
+   },
+   {
+    "qid": "bank-47792",
+    "q": "إذا كان الحد الأول لمتتابعة هندسية يساوي ٧ والأساس يساوي ٢، فما تصنيف هذه المتتابعة؟",
+    "options": [
+     "متتابعة هندسية",
+     "متتابعة حسابية",
+     "متتابعة تزايدية",
+     "متتابعة تناقصية"
+    ],
+    "a": 0,
+    "why": "النص يصنف المتتابعة المعطاة بحد أول ٧ وأساس ٢ بأنها متتابعة هندسية.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1039",
+    "term": 1
+   },
+   {
+    "qid": "bank-47961",
+    "q": "إذا ظهرت ت^٢ أثناء إجراء العمليات الحسابية على الأعداد المركبة، فما القيمة التي يجب التعويض بها عنها؟",
+    "options": [
+     "-ت",
+     "١",
+     "ت",
+     "-١"
+    ],
+    "a": 3,
+    "why": "ينص الدرس على أنه إذا ظهرت ت^٢، فيجب التعويض بـ ت^٢ = -١.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1043",
+    "term": 1
+   },
+   {
+    "qid": "bank-20869",
+    "q": "إذا بقي ضغط الهواء الداخلي مرتفعًا فوق عتبة حرجة زمنًا طويلًا، ما النتيجة المذكورة؟",
+    "options": [
+     "ثبات الضغط",
+     "تحسن التنفس",
+     "ضرر نسيج الرئة",
+     "نقص الدورية"
+    ],
+    "a": 2,
+    "why": "تذكر الصفحة ٣٦ أن بقاء الضغط مرتفعًا فوق عتبة حرجة زمنًا طويلًا يصيب نسيج الرئة الرقيق بضرر بالغ.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 36
+    },
+    "lesson": "math-1000",
+    "term": 2
+   },
+   {
+    "qid": "bank-20901",
+    "q": "ما قيمة ٥⁰ الواردة في فقرة حاول؟",
+    "options": [
+     "١/٥",
+     "٥",
+     "٠",
+     "١"
+    ],
+    "a": 3,
+    "why": "القوة التي أسها صفر تساوي ١ كما ورد في قواعد الدرس.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 69
+    },
+    "lesson": "math-1203",
+    "term": 2
+   },
+   {
+    "qid": "bank-21034",
+    "q": "أي مما يلي يُعد خطوة أولى مشتركة في طريقة الحل بالصفحتين ٢٦ و٢٧؟",
+    "options": [
+     "تحديد مدى الدالة",
+     "إيجاد قيمة هـ",
+     "رسم محوري m و ص",
+     "حساب قيمة جـ"
+    ],
+    "a": 2,
+    "why": "تبدأ خطوات الحل في الصفحتين ٢٦ و٢٧ برسم محوري m و ص أولًا ثم تدريج محور m.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 26
+    },
+    "lesson": "math-999-1",
+    "term": 2
+   },
+   {
+    "qid": "bank-21240",
+    "q": "أي مما يلي لا ينتمي إلى المتغيرات التي تُكتب بها الزاوية في مسائل النص (١٥ إلى ٢١)؟",
+    "options": [
+     "الزاوية m",
+     "الزاوية س",
+     "الزاوية ص",
+     "الزاوية u"
+    ],
+    "a": 2,
+    "why": "ترد في الصفحات ١٥ إلى ٢١ الرموز m وu وس، بينما لا يظهر الرمز ص كزاوية في النص.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 21
+    },
+    "lesson": "math-1151",
+    "term": 2
+   },
+   {
+    "qid": "bank-33750",
+    "q": "إذا كانت الدالة الأسية ص = أ^س متناقصة تماماً، فإن الشرط الذي يحققه الأساس أ هو:",
+    "options": [
+     "٠ < أ < ١",
+     "أ > ١",
+     "أ = ١",
+     "أ < ٠"
+    ],
+    "a": 0,
+    "why": "تكون الدالة الأسية متناقصة تماماً إذا كان الأساس أ محصوراً بين الصفر والواحد.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1204",
+    "term": 2
+   },
+   {
+    "qid": "bank-31443",
+    "q": "عند إلقاء حجري نرد معًا، إذا كان س يعبر عن القيمة المطلقة للفرق بين العددين، فما هي قيمة ل (س = ٥)؟",
+    "options": [
+     "١/٣٦",
+     "١/١٨",
+     "١/٩",
+     "٥/٣٦"
+    ],
+    "a": 1,
+    "why": "الأزواج التي فرقها ٥ هي (١، ٦) و(٦، ١)، وهما زوجان فقط من أصل ٣٦، إذن الاحتمال = ٢/٣٦ = ١/١٨.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1005",
+    "term": 2
+   },
+   {
+    "qid": "bank-47793",
+    "q": "ما أساس المتتابعة الهندسية التي حدها الأول ٢ وأساسها ١/٣؟",
+    "options": [
+     "١/٢",
+     "٢",
+     "٣",
+     "١/٣"
+    ],
+    "a": 3,
+    "why": "ذكر النص صراحة أن الحد الأول هو ٢ والأساس هو ١/٣.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1039",
+    "term": 1
+   },
+   {
+    "qid": "bank-47962",
+    "q": "ما الناتج الأبسط للعملية (٣ - ٢ت) - (٢ + ٥ت)؟",
+    "options": [
+     "١ - ٧ت",
+     "٥ + ٣ت",
+     "١ + ٣ت",
+     "٥ - ٧ت"
+    ],
+    "a": 0,
+    "why": "طرح الحقيقي من الحقيقي والتخيلي من التخيلي يعطي ١ - ٧ت.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1043",
+    "term": 1
+   },
+   {
+    "qid": "bank-20879",
+    "q": "عندما يكون جا م أكبر من عدد أ، أين يقع القوس المقابل على دائرة الوحدة؟",
+    "options": [
+     "فوق المستقيم",
+     "تحت المستقيم",
+     "يسار المحور",
+     "يمين المحور"
+    ],
+    "a": 0,
+    "why": "تبيّن الصفحة ٣٩ أنه إذا كان جا م أكبر من أ فالقوس يكون فوق المستقيم ص = أ.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 39
+    },
+    "lesson": "math-1000",
+    "term": 2
+   },
+   {
+    "qid": "bank-20904",
+    "q": "كيف يزول الجذر النوني عند التعامل مع معادلة أو علاقة جذرية؟",
+    "options": [
+     "جمع الأس ن",
+     "قسمة الطرفين",
+     "رفع الطرفين لن",
+     "طرح العدد أ"
+    ],
+    "a": 2,
+    "why": "ينص الدرس على أنه برفع الطرفين للقوة ن يزول الجذر.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 71
+    },
+    "lesson": "math-1203",
+    "term": 2
+   },
+   {
+    "qid": "bank-21070",
+    "q": "ما مدى الدالة ص = ٢ جا m الوارد في المثال الأول؟",
+    "options": [
+     "المدى ٤",
+     "المدى ١",
+     "المدى ٣",
+     "المدى ٢"
+    ],
+    "a": 3,
+    "why": "ينص المثال الأول في الصفحة ٢٩ على أن منحنى ص = ٢ جا m له دورة π٢ ومدى ٢.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 29
+    },
+    "lesson": "math-999-1",
+    "term": 2
+   },
+   {
+    "qid": "bank-21542",
+    "q": "أي مما يلي لا ينتمي إلى العناوين الجانبية المكررة في الصفحات ١٧ و١٩ و٢١؟",
+    "options": [
+     "حاول",
+     "تعاون مع زميل",
+     "مراجعة عامة",
+     "تدريب"
+    ],
+    "a": 2,
+    "why": "ترد في صفحات التدريبات عناوين حاول وتعاون مع زميل وتدريب، ولا يرد عنوان مراجعة عامة.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 21
+    },
+    "lesson": "math-1151",
+    "term": 2
+   },
+   {
+    "qid": "bank-33751",
+    "q": "ما هو مجال الدالة الأسية ص = أ^س (حيث أ > ٠، أ ≠ ١)؟",
+    "options": [
+     "مجموعة الأعداد الحقيقية (ح)",
+     "مجموعة الأعداد الموجبة فقط",
+     "مجموعة الأعداد الحقيقية ما عدا الصفر",
+     "مجموعة الأعداد السالبة فقط"
+    ],
+    "a": 0,
+    "why": "مجال الدالة الأسية هو مجموعة الأعداد الحقيقية بالكامل (ح).",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1204",
+    "term": 2
+   },
+   {
+    "qid": "bank-31444",
+    "q": "صندوق به ٥ كرات بيضاء و٣ كرات حمراء، سحبت ٤ كرات معًا. إذا كان س هو عدد الكرات البيضاء المسحوبة، فما هو عدد عناصر فضاء العينة (عدد طرق السحب الكلية)؟",
+    "options": [
+     "٥٦",
+     "٧٠",
+     "٣٥",
+     "٢٨"
+    ],
+    "a": 1,
+    "why": "عدد الكرات الكلي = ٥ + ٣ = ٨ كرات، ونسحب ٤ كرات، إذن عدد الطرق = ٨ق٤ = ٧٠ طريحة.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1005",
+    "term": 2
+   },
+   {
+    "qid": "bank-47794",
+    "q": "في مرشحات الماء المتتالية التي تصممها شركة التقنيات البيئية، ما نسبة ما يحتجزه كل مرحلة مما تبقى من اللدائن الدقيقة مقارنةً بالمرحلة السابقة؟",
+    "options": [
+     "ثلث ما تبقى",
+     "نصف ما تبقى",
+     "ربع ما تبقى",
+     "خمس ما تبقى"
+    ],
+    "a": 0,
+    "why": "ينص التحدي على أن كل مرحلة تحتجز ثلث ما تبقى من اللدائن الدقيقة.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1039",
+    "term": 1
+   },
+   {
+    "qid": "bank-47963",
+    "q": "كيف يتم حساب قوى ت الكبيرة مثل ت^٨؟",
+    "options": [
+     "بتحويلها إلى أعداد عشرية",
+     "بالتعبير عنها بدلالة ت^٢",
+     "بقسمة الأس على ٣",
+     "بجمع الأس على ١-"
+    ],
+    "a": 1,
+    "why": "ينبغي حساب قوى ت بالتعبير عنها بدلالة ت^٢.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1043",
+    "term": 1
+   },
+   {
+    "qid": "bank-20889",
+    "q": "إذا اجتمعت جا م وجتا م في مقدار واحد مثل ٢جتا²م - ٣جا م، كيف يُعالج؟",
+    "options": [
+     "تحويله لدالة واحدة",
+     "حذف جتا م",
+     "تربيع المقدار",
+     "جمع الزوايا"
+    ],
+    "a": 0,
+    "why": "تنص الصفحة ٤٢ على تحويل المقدار إلى بدلالة دالة مثلثية واحدة باستخدام المتطابقة جا²م + جتا²م = ١.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 42
+    },
+    "lesson": "math-1000",
+    "term": 2
+   },
+   {
+    "qid": "bank-20905",
+    "q": "ما ناتج 6^(1/2) × 6^(1/2) في «استعد»؟",
+    "options": [
+     "6^(1/4)",
+     "36",
+     "6",
+     "6^2"
+    ],
+    "a": 2,
+    "why": "نجمع الأسين: 1/2 + 1/2 = 1، فالناتج 6.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 77
+    },
+    "lesson": "math-1203",
+    "term": 2
+   },
+   {
+    "qid": "bank-21100",
+    "q": "كيف يوصف منحنى ص = أ جا m مقارنة بمنحنى ص = جا m؟",
+    "options": [
+     "مزاحا أفقيا",
+     "منضغطا رأسيا",
+     "ممتدا رأسيا",
+     "منعكسا رأسيا"
+    ],
+    "a": 2,
+    "why": "ينص المثال في الصفحة ٢٩ على أن منحنى ص = أ جا m هو منحنى ص = جا m ممتدا رأسيا بمعامل أ.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 29
+    },
+    "lesson": "math-999-1",
+    "term": 2
+   },
+   {
+    "qid": "bank-21565",
+    "q": "ما الذي يميز مسائل «التحدي» و«التحدي » في الصفحات ١٧ و١٩ و٢١؟",
+    "options": [
+     "الاكتفاء بسطر واحد للحل",
+     "الاعتماد على التعريف المباشر فقط",
+     "تجنب الإشارات والكسور نهائياً",
+     "دمج متطابقات وتحليلات أعمق"
+    ],
+    "a": 3,
+    "why": "تجمع مسائل التحدي بين المتطابقات الأساسية والتحليل الجبري ومناقشة الشروط أو التعبيرات المركبة.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 21
+    },
+    "lesson": "math-1151",
+    "term": 2
+   },
+   {
+    "qid": "bank-33752",
+    "q": "ما هو مدى الدالة الأسية ص = أ^س (حيث أ > ٠، أ ≠ ١)؟",
+    "options": [
+     "مجموعة الأعداد الحقيقية (ح)",
+     "مجموعة الأعداد الموجبة فقط (ح+)",
+     "مجموعة الأعداد الحقيقية ما عدا الصفر",
+     "الفترة [٠، ١]"
+    ],
+    "a": 1,
+    "why": "مدى الدالة الأسية ص = أ^س هو مجموعة الأعداد الحقيقية الموجبة فقط (أكبر من الصفر دائماً).",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1204",
+    "term": 2
+   },
+   {
+    "qid": "bank-31445",
+    "q": "صندوق به ٥ كرات بيضاء و٣ كرات حمراء، سحبت ٤ كرات معًا. إذا كان س يمثل عدد الكرات البيضاء، فما هو احتمال سحب ٤ كرات بيضاء معًا، أي ل (س = ٤)؟",
+    "options": [
+     "١/٧٠",
+     "٥/٧٠",
+     "٣/٧٠",
+     "١٥/٧٠"
+    ],
+    "a": 1,
+    "why": "ل (س = ٤) = (٥ق٤ × ٣ق٠) / ٨ق٤ = (٥ × ١) / ٧٠ = ٥/٧٠.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1005",
+    "term": 2
+   },
+   {
+    "qid": "bank-47795",
+    "q": "كم عدد مراحل الترشيح في النظام الذي تستخدمه شركة التقنيات البيئية في مسألة التحدي؟",
+    "options": [
+     "ثلاث مراحل",
+     "أربع مراحل",
+     "خمس مراحل",
+     "ست مراحل"
+    ],
+    "a": 1,
+    "why": "يذكر النص أن النظام يستعمل ٤ مراحل ترشيح في المجموع.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1039",
+    "term": 1
+   },
+   {
+    "qid": "bank-47964",
+    "q": "ما ناتج فك المربع الكامل (ت - ٢)^٢ في أبسط صورة؟",
+    "options": [
+     "٣ - ٤ت",
+     "-٣ - ٤ت",
+     "٥ - ٤ت",
+     "-١ - ٤ت"
+    ],
+    "a": 0,
+    "why": "فك المربع يعطي ت^٢ - ٤ت + ٤ ومع تعويض ت^٢ بسالب واحد يصبح الناتج ٣ - ٤ت.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1043",
+    "term": 1
+   },
+   {
+    "qid": "bank-20893",
+    "q": "ما الدورة المذكورة لـ ظا m في النص لإيجاد الحل العام؟",
+    "options": [
+     "u ٣",
+     "u ٢",
+     "ن u",
+     "u"
+    ],
+    "a": 3,
+    "why": "يوضح النص أن دورة ظا m هي u، ولذلك يُضاف ن u إلى أحد الحلول الموجودة.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 36
+    },
+    "lesson": "math-1000",
+    "term": 2
+   },
+   {
+    "qid": "bank-20909",
+    "q": "ما قيمة 125^(2/3) في تمرين «تدريب»؟",
+    "options": [
+     "5",
+     "15",
+     "25",
+     "50"
+    ],
+    "a": 2,
+    "why": "الجذر الثالث لـ 125 هو 5، و5^2 = 25.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 76
+    },
+    "lesson": "math-1203",
+    "term": 2
+   },
+   {
+    "qid": "bank-21177",
+    "q": "أين يُرسم الضلع النهائي للزاوية عند كتابة الدوال المثلثية بدلالة زاوية حادة وفق فقرة «لاحظ!»؟",
+    "options": [
+     "على دائرة الوحدة",
+     "على محور التماثل",
+     "خارج الدائرة الكبرى",
+     "على خط التقارب"
+    ],
+    "a": 0,
+    "why": "تنص فقرة «لاحظ!» في صفحة ٢٢ على رسم الضلع النهائي للزاوية على دائرة الوحدة ليتكون مثلث قائم الزاوية.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 22
+    },
+    "lesson": "math-999-1",
+    "term": 2
+   },
+   {
+    "qid": "bank-33863",
+    "q": "إذا كان جتا هـ = -١ / (٣ جذر ٧) حيث هـ فى الربع الثالث، فما قيمة جا هـ؟",
+    "options": [
+     "-١٠ / ٢١",
+     "-١١ / ٢١",
+     "-٨ / ٢١",
+     "-٥ / ٢١"
+    ],
+    "a": 1,
+    "why": "باستخدام جا^٢ هـ + جتا^٢ هـ = ١، وبما أن هـ في الربع الثالث فإن جا هـ سالبة وتساوي - جذر(١ - ١/٦٣) = -١١/٢١.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1151",
+    "term": 2
+   },
+   {
+    "qid": "bank-33753",
+    "q": "ما هي معادلة خط التقارب الأفقي لمنحنى الدالة الأسية ص = أ^س؟",
+    "options": [
+     "محور س (ص = ٠)",
+     "محور ص (س = ٠)",
+     "المستقيم ص = ١",
+     "المستقيم ص = -١"
+    ],
+    "a": 0,
+    "why": "منحنى الدالة الأسية يقترب من محور السينات (ص = ٠) كخط تقارب أفقي.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1204",
+    "term": 2
+   },
+   {
+    "qid": "bank-31446",
+    "q": "عند إلقاء ٤ قطع نقود معدنية معًا، إذا كان س يعبر عن عدد مرات ظهور الصورة، فما هو احتمال ظهور ٣ صور، أي ل (س = ٣)؟",
+    "options": [
+     "١/٤",
+     "١/٨",
+     "١/١٦",
+     "٣/١٦"
+    ],
+    "a": 3,
+    "why": "فضاء العينة = ٢^٤ = ١٦، وعدد طرق ظهور ٣ صور = ٤ق٣ = ٤، إذن الاحتمال = ٤/١٦ = ١/٤ (تأكد من الحساب: ٤ق٣ = ٤، إذن ٤/١٦ = ١/٤ وليس ٣/١٦، التصحيح: الاختيار الصحيح هو ١/٤).",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1005",
+    "term": 2
+   },
+   {
+    "qid": "bank-47796",
+    "q": "إذا كان المجموع من الحد الأول حتى الحد الثالث للمتتابعة الهندسية يساوي ٣٥، والمجموع من الحد الثالث حتى الخامس يساوي ١٤٠، فما قيمتا الأساس ر المحتملتان؟",
+    "options": [
+     "موجب أو سالب ٢",
+     "موجب أو سالب ٣",
+     "موجب أو سالب ١",
+     "موجب أو سالب ٤"
+    ],
+    "a": 0,
+    "why": "بعد حل المعادلتين في طريقة الحل، تبيّن أن الأساس ر يساوي ٢ أو -٢.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1039",
+    "term": 1
+   },
+   {
+    "qid": "bank-47965",
+    "q": "ما هو الخطأ الشائع المتمثل في خلط الجزأين الحقيقي والتخيلي؟",
+    "options": [
+     "تجاهل علامة السالب في التخيلي فقط",
+     "ضرب الجزء الحقيقي في نفسه مباشرة",
+     "تحويل العدد المركب إلى كسر عشري",
+     "جمع الحدود غير المتشابهة أو طرحها معاً"
+    ],
+    "a": 3,
+    "why": "الخلط هو جمع الحدود غير المتشابهة أو طرحها معا بدل إبقاء الجزأين منفصلين.",
+    "chunk": {
+     "chunk": "bank",
+     "page": 0
+    },
+    "lesson": "math-1043",
+    "term": 1
+   }
+  ]
+ }
+}
