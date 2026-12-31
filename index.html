@@ -2021,6 +2021,8 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
     (l.sections || []).forEach(function (s2) {
       (s2.p || []).forEach(function (p) { words += String(p).split(/\s+/).filter(Boolean).length; });
     });
+    /* الشرح المتحقق بيدخل في الحساب كمان — درس بنك مالهوش نص خام بس عنده شرح كامل */
+    (l.explanations || []).forEach(function (e) { if (e && e.text) words += String(e.text).split(/\s+/).filter(Boolean).length; });
     if (!words) {
       var pg = (l.source && l.source.pages && l.source.pages.length) || (Array.isArray(l.pages) ? l.pages.length : 0);
       return pg ? Math.max(3, Math.min(30, Math.round(pg * 2))) : 1;
