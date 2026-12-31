@@ -3027,7 +3027,13 @@ function lessonReviewHtml(l) {
         var rows = [];
         while (i < arr.length && /^\s*\|/.test(arr[i])) { rows.push(String(arr[i]).trim()); i++; }
         out.push(mdTable(rows));
-      } else { out.push('<p>' + mdInline(arr[i]) + '</p>'); i++; }
+      } else {
+        var t = String(arr[i]);
+        var lat = (t.match(/[A-Za-z]/g) || []).length, ar = (t.match(/[\u0600-\u06FF]/g) || []).length;
+        var ltr = lat > 12 && ar === 0;
+        out.push('<p' + (ltr ? ' dir="ltr" style="text-align:left"' : '') + '>' + mdInline(t) + '</p>');
+        i++;
+      }
     }
     return out.join('');
   }
