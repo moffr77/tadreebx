@@ -1,1 +1,83 @@
-{"id":"ar1-2-3","title":"أثر الكلمة وحفظ اللسان (نص شعري)","title_source":"book-heading","subject":"arabic","unit":"الوحدة ٢ — سلطان الكلمة الرقمية","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":90,"pageEnd":104,"ref":"قسم من الكتاب","chunk":"sec-ar1-2-3","pages":[{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"},{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"},{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"},{"n":104,"file":"104.jpg"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "ar1-2-3",
+ "title": "أثر الكلمة وحفظ اللسان (نص شعري)",
+ "title_source": "book-heading",
+ "subject": "arabic",
+ "unit": "الوحدة ٢ — سلطان الكلمة الرقمية",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+  "page": 90,
+  "pageEnd": 104,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-ar1-2-3",
+  "pages": [
+   {
+    "n": 90,
+    "file": "90.jpg"
+   },
+   {
+    "n": 91,
+    "file": "91.jpg"
+   },
+   {
+    "n": 92,
+    "file": "92.jpg"
+   },
+   {
+    "n": 93,
+    "file": "93.jpg"
+   },
+   {
+    "n": 94,
+    "file": "94.jpg"
+   },
+   {
+    "n": 95,
+    "file": "95.jpg"
+   },
+   {
+    "n": 96,
+    "file": "96.jpg"
+   },
+   {
+    "n": 97,
+    "file": "97.jpg"
+   },
+   {
+    "n": 98,
+    "file": "98.jpg"
+   },
+   {
+    "n": 99,
+    "file": "99.jpg"
+   },
+   {
+    "n": 100,
+    "file": "100.jpg"
+   },
+   {
+    "n": 101,
+    "file": "101.jpg"
+   },
+   {
+    "n": 102,
+    "file": "102.jpg"
+   },
+   {
+    "n": 103,
+    "file": "103.jpg"
+   },
+   {
+    "n": 104,
+    "file": "104.jpg"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

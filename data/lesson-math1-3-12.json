@@ -1,1 +1,139 @@
-{"id":"math1-3-12","title":"المعادلات التربيعية","title_source":"book-heading","subject":"math","unit":"الوحدة ٣","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج١","page":116,"pageEnd":144,"ref":"قسم من الكتاب","chunk":"sec-math1-3-12","pages":[{"n":117,"file":"117.webp"},{"n":118,"file":"118.webp"},{"n":119,"file":"119.webp"},{"n":120,"file":"120.webp"},{"n":121,"file":"121.webp"},{"n":122,"file":"122.webp"},{"n":123,"file":"123.webp"},{"n":124,"file":"124.webp"},{"n":125,"file":"125.webp"},{"n":126,"file":"126.webp"},{"n":127,"file":"127.webp"},{"n":128,"file":"128.webp"},{"n":129,"file":"129.webp"},{"n":130,"file":"130.webp"},{"n":131,"file":"131.webp"},{"n":132,"file":"132.webp"},{"n":133,"file":"133.webp"},{"n":134,"file":"134.webp"},{"n":135,"file":"135.webp"},{"n":136,"file":"136.webp"},{"n":137,"file":"137.webp"},{"n":138,"file":"138.webp"},{"n":139,"file":"139.webp"},{"n":140,"file":"140.webp"},{"n":141,"file":"141.webp"},{"n":142,"file":"142.webp"},{"n":143,"file":"143.webp"},{"n":144,"file":"144.webp"},{"n":145,"file":"145.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math1-3-12",
+ "title": "المعادلات التربيعية",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الوحدة ٣",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج١",
+  "page": 116,
+  "pageEnd": 144,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math1-3-12",
+  "pages": [
+   {
+    "n": 117,
+    "file": "117.webp"
+   },
+   {
+    "n": 118,
+    "file": "118.webp"
+   },
+   {
+    "n": 119,
+    "file": "119.webp"
+   },
+   {
+    "n": 120,
+    "file": "120.webp"
+   },
+   {
+    "n": 121,
+    "file": "121.webp"
+   },
+   {
+    "n": 122,
+    "file": "122.webp"
+   },
+   {
+    "n": 123,
+    "file": "123.webp"
+   },
+   {
+    "n": 124,
+    "file": "124.webp"
+   },
+   {
+    "n": 125,
+    "file": "125.webp"
+   },
+   {
+    "n": 126,
+    "file": "126.webp"
+   },
+   {
+    "n": 127,
+    "file": "127.webp"
+   },
+   {
+    "n": 128,
+    "file": "128.webp"
+   },
+   {
+    "n": 129,
+    "file": "129.webp"
+   },
+   {
+    "n": 130,
+    "file": "130.webp"
+   },
+   {
+    "n": 131,
+    "file": "131.webp"
+   },
+   {
+    "n": 132,
+    "file": "132.webp"
+   },
+   {
+    "n": 133,
+    "file": "133.webp"
+   },
+   {
+    "n": 134,
+    "file": "134.webp"
+   },
+   {
+    "n": 135,
+    "file": "135.webp"
+   },
+   {
+    "n": 136,
+    "file": "136.webp"
+   },
+   {
+    "n": 137,
+    "file": "137.webp"
+   },
+   {
+    "n": 138,
+    "file": "138.webp"
+   },
+   {
+    "n": 139,
+    "file": "139.webp"
+   },
+   {
+    "n": 140,
+    "file": "140.webp"
+   },
+   {
+    "n": 141,
+    "file": "141.webp"
+   },
+   {
+    "n": 142,
+    "file": "142.webp"
+   },
+   {
+    "n": 143,
+    "file": "143.webp"
+   },
+   {
+    "n": 144,
+    "file": "144.webp"
+   },
+   {
+    "n": 145,
+    "file": "145.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

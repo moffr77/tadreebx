@@ -1,1 +1,75 @@
-{"id":"story-1-1","title":"حكايات الغريب — جمال الغيطاني","title_source":"book-heading","subject":"arabic","unit":"الأعمال الأدبية","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":6,"pageEnd":18,"ref":"قسم من الكتاب","chunk":"sec-story-1-1","pages":[{"n":6,"file":"6.jpg"},{"n":7,"file":"7.jpg"},{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "story-1-1",
+ "title": "حكايات الغريب — جمال الغيطاني",
+ "title_source": "book-heading",
+ "subject": "arabic",
+ "unit": "الأعمال الأدبية",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "من روائع الأدب العربي — البكالوريا المصرية",
+  "page": 6,
+  "pageEnd": 18,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-story-1-1",
+  "pages": [
+   {
+    "n": 6,
+    "file": "6.jpg"
+   },
+   {
+    "n": 7,
+    "file": "7.jpg"
+   },
+   {
+    "n": 8,
+    "file": "8.jpg"
+   },
+   {
+    "n": 9,
+    "file": "9.jpg"
+   },
+   {
+    "n": 10,
+    "file": "10.jpg"
+   },
+   {
+    "n": 11,
+    "file": "11.jpg"
+   },
+   {
+    "n": 12,
+    "file": "12.jpg"
+   },
+   {
+    "n": 13,
+    "file": "13.jpg"
+   },
+   {
+    "n": 14,
+    "file": "14.jpg"
+   },
+   {
+    "n": 15,
+    "file": "15.jpg"
+   },
+   {
+    "n": 16,
+    "file": "16.jpg"
+   },
+   {
+    "n": 17,
+    "file": "17.jpg"
+   },
+   {
+    "n": 18,
+    "file": "18.jpg"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

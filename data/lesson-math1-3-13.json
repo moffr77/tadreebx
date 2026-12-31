@@ -1,1 +1,55 @@
-{"id":"math1-3-13","title":"المعادلات ذات الدرجة العليا","title_source":"book-heading","subject":"math","unit":"الوحدة ٣","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج١","page":145,"pageEnd":152,"ref":"قسم من الكتاب","chunk":"sec-math1-3-13","pages":[{"n":146,"file":"146.webp"},{"n":147,"file":"147.webp"},{"n":148,"file":"148.webp"},{"n":149,"file":"149.webp"},{"n":150,"file":"150.webp"},{"n":151,"file":"151.webp"},{"n":152,"file":"152.webp"},{"n":153,"file":"153.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math1-3-13",
+ "title": "المعادلات ذات الدرجة العليا",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الوحدة ٣",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج١",
+  "page": 145,
+  "pageEnd": 152,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math1-3-13",
+  "pages": [
+   {
+    "n": 146,
+    "file": "146.webp"
+   },
+   {
+    "n": 147,
+    "file": "147.webp"
+   },
+   {
+    "n": 148,
+    "file": "148.webp"
+   },
+   {
+    "n": 149,
+    "file": "149.webp"
+   },
+   {
+    "n": 150,
+    "file": "150.webp"
+   },
+   {
+    "n": 151,
+    "file": "151.webp"
+   },
+   {
+    "n": 152,
+    "file": "152.webp"
+   },
+   {
+    "n": 153,
+    "file": "153.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

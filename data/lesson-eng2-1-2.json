@@ -1,1 +1,127 @@
-{"id":"eng2-1-2","title":"Concept 7 — Passion & Purpose","title_source":"book-heading","subject":"english","unit":"المفاهيم","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"اللغة الإنجليزية — بكالوريا ج٢","page":40,"pageEnd":65,"ref":"قسم من الكتاب","chunk":"sec-eng2-1-2","pages":[{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"},{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"},{"n":48,"file":"48.webp"},{"n":49,"file":"49.webp"},{"n":50,"file":"50.webp"},{"n":51,"file":"51.webp"},{"n":52,"file":"52.webp"},{"n":53,"file":"53.webp"},{"n":54,"file":"54.webp"},{"n":55,"file":"55.webp"},{"n":56,"file":"56.webp"},{"n":57,"file":"57.webp"},{"n":58,"file":"58.webp"},{"n":59,"file":"59.webp"},{"n":60,"file":"60.webp"},{"n":61,"file":"61.webp"},{"n":62,"file":"62.webp"},{"n":63,"file":"63.webp"},{"n":64,"file":"64.webp"},{"n":65,"file":"65.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "eng2-1-2",
+ "title": "Concept 7 — Passion & Purpose",
+ "title_source": "book-heading",
+ "subject": "english",
+ "unit": "المفاهيم",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "اللغة الإنجليزية — بكالوريا ج٢",
+  "page": 40,
+  "pageEnd": 65,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-eng2-1-2",
+  "pages": [
+   {
+    "n": 40,
+    "file": "40.webp"
+   },
+   {
+    "n": 41,
+    "file": "41.webp"
+   },
+   {
+    "n": 42,
+    "file": "42.webp"
+   },
+   {
+    "n": 43,
+    "file": "43.webp"
+   },
+   {
+    "n": 44,
+    "file": "44.webp"
+   },
+   {
+    "n": 45,
+    "file": "45.webp"
+   },
+   {
+    "n": 46,
+    "file": "46.webp"
+   },
+   {
+    "n": 47,
+    "file": "47.webp"
+   },
+   {
+    "n": 48,
+    "file": "48.webp"
+   },
+   {
+    "n": 49,
+    "file": "49.webp"
+   },
+   {
+    "n": 50,
+    "file": "50.webp"
+   },
+   {
+    "n": 51,
+    "file": "51.webp"
+   },
+   {
+    "n": 52,
+    "file": "52.webp"
+   },
+   {
+    "n": 53,
+    "file": "53.webp"
+   },
+   {
+    "n": 54,
+    "file": "54.webp"
+   },
+   {
+    "n": 55,
+    "file": "55.webp"
+   },
+   {
+    "n": 56,
+    "file": "56.webp"
+   },
+   {
+    "n": 57,
+    "file": "57.webp"
+   },
+   {
+    "n": 58,
+    "file": "58.webp"
+   },
+   {
+    "n": 59,
+    "file": "59.webp"
+   },
+   {
+    "n": 60,
+    "file": "60.webp"
+   },
+   {
+    "n": 61,
+    "file": "61.webp"
+   },
+   {
+    "n": 62,
+    "file": "62.webp"
+   },
+   {
+    "n": 63,
+    "file": "63.webp"
+   },
+   {
+    "n": 64,
+    "file": "64.webp"
+   },
+   {
+    "n": 65,
+    "file": "65.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

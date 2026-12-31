@@ -1,1 +1,91 @@
-{"id":"math1-2-6","title":"المتتابعات الحسابية","title_source":"book-heading","subject":"math","unit":"الوحدة ٢","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج١","page":40,"pageEnd":56,"ref":"قسم من الكتاب","chunk":"sec-math1-2-6","pages":[{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"},{"n":48,"file":"48.webp"},{"n":49,"file":"49.webp"},{"n":50,"file":"50.webp"},{"n":51,"file":"51.webp"},{"n":52,"file":"52.webp"},{"n":53,"file":"53.webp"},{"n":54,"file":"54.webp"},{"n":55,"file":"55.webp"},{"n":56,"file":"56.webp"},{"n":57,"file":"57.webp"},{"n":58,"file":"58.webp"},{"n":59,"file":"59.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math1-2-6",
+ "title": "المتتابعات الحسابية",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الوحدة ٢",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج١",
+  "page": 40,
+  "pageEnd": 56,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math1-2-6",
+  "pages": [
+   {
+    "n": 43,
+    "file": "43.webp"
+   },
+   {
+    "n": 44,
+    "file": "44.webp"
+   },
+   {
+    "n": 45,
+    "file": "45.webp"
+   },
+   {
+    "n": 46,
+    "file": "46.webp"
+   },
+   {
+    "n": 47,
+    "file": "47.webp"
+   },
+   {
+    "n": 48,
+    "file": "48.webp"
+   },
+   {
+    "n": 49,
+    "file": "49.webp"
+   },
+   {
+    "n": 50,
+    "file": "50.webp"
+   },
+   {
+    "n": 51,
+    "file": "51.webp"
+   },
+   {
+    "n": 52,
+    "file": "52.webp"
+   },
+   {
+    "n": 53,
+    "file": "53.webp"
+   },
+   {
+    "n": 54,
+    "file": "54.webp"
+   },
+   {
+    "n": 55,
+    "file": "55.webp"
+   },
+   {
+    "n": 56,
+    "file": "56.webp"
+   },
+   {
+    "n": 57,
+    "file": "57.webp"
+   },
+   {
+    "n": 58,
+    "file": "58.webp"
+   },
+   {
+    "n": 59,
+    "file": "59.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

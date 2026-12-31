@@ -1,1 +1,87 @@
-{"id":"story-3-1","title":"كفاح طيبة — نجيب محفوظ","title_source":"book-heading","subject":"arabic","unit":"الأعمال الأدبية","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":30,"pageEnd":45,"ref":"قسم من الكتاب","chunk":"sec-story-3-1","pages":[{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"},{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "story-3-1",
+ "title": "كفاح طيبة — نجيب محفوظ",
+ "title_source": "book-heading",
+ "subject": "arabic",
+ "unit": "الأعمال الأدبية",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "من روائع الأدب العربي — البكالوريا المصرية",
+  "page": 30,
+  "pageEnd": 45,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-story-3-1",
+  "pages": [
+   {
+    "n": 30,
+    "file": "30.jpg"
+   },
+   {
+    "n": 31,
+    "file": "31.jpg"
+   },
+   {
+    "n": 32,
+    "file": "32.jpg"
+   },
+   {
+    "n": 33,
+    "file": "33.jpg"
+   },
+   {
+    "n": 34,
+    "file": "34.jpg"
+   },
+   {
+    "n": 35,
+    "file": "35.jpg"
+   },
+   {
+    "n": 36,
+    "file": "36.jpg"
+   },
+   {
+    "n": 37,
+    "file": "37.jpg"
+   },
+   {
+    "n": 38,
+    "file": "38.jpg"
+   },
+   {
+    "n": 39,
+    "file": "39.jpg"
+   },
+   {
+    "n": 40,
+    "file": "40.jpg"
+   },
+   {
+    "n": 41,
+    "file": "41.jpg"
+   },
+   {
+    "n": 42,
+    "file": "42.jpg"
+   },
+   {
+    "n": 43,
+    "file": "43.jpg"
+   },
+   {
+    "n": 44,
+    "file": "44.jpg"
+   },
+   {
+    "n": 45,
+    "file": "45.jpg"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}
