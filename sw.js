@@ -1,6 +1,6 @@
 /* sw.js — تخزين التطبيق والمحتوى للأوفلاين
    الشبكة أولاً للتحديث، والكاش بديل لما النت يقطع. */
-const CACHE = 'tx-v1-1798720419349';
+const CACHE = 'tx-v1-1798720705230';
 const SHELL = ['./', './index.html'];
 
 self.addEventListener('install', (e) => {
