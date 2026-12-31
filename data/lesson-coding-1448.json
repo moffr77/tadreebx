@@ -1,0 +1,64 @@
+{
+ "id": "coding-1448",
+ "title": "AI in Daily Life and Industry",
+ "title_source": "page-header",
+ "subject": "coding",
+ "unit": "الوحدة 1 — الوحدة 1",
+ "term": 1,
+ "mode": "text",
+ "source": {
+  "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+  "page": 13,
+  "pageEnd": 18,
+  "ref": "",
+  "chunk": "",
+  "vision": true
+ },
+ "text": [
+  {
+   "h": "صفحة 22",
+   "p": [
+    "1-3 - AI in Daily Life and Industry\n2. Use of AI in Industry\n(1) AI technologies are also being introduced in various industries.\n| Industry | Examples of AI use |\n| --- | --- |\n| Healthcare | Image-diagnosis AI (detecting diseases from X-ray and CT images), drug-discovery support |\n| Agriculture | Predicting harvest timing, detecting pests and diseases |\n| Manufacturing | Automation of product quality inspection, predictive maintenance |\n| Logistics | Optimization of delivery routes |\nIndustries using AI\nHealthcare (reads scans)\nAgriculture (monitors feeds)\nManufacturing (inspects products)\nLogistics (optimizes routes)\nFour industries where AI is used\nIn industry, AI flags what humans might miss.\n3. Characteristics of AI and Cautions for Use\n(1) What AI is good at\nFinding and classifying patterns in complex data such as images and text\nRecognition and generation of images, audio, and text\nProbabilistic reasoning and prediction based on data\n(2) What requires caution when using AI\nEthical judgments (may lead to discrimination or prejudice)\nJudgments involving personal information or privacy\nFinal decision-making (who is responsible for the result)\nAccuracy of judgments when training data is biased\nGenerating content that differs from the facts (hallucination)\nIssues of rights when using copyrighted works as training data\nLoss of clarity about how a judgment was made (the black-box problem)\nTHINK IT THROUGH\nA hospital is considering using image-diagnosis AI to detect diseases from X-ray images. Explain why the final diagnosis should be confirmed by a human doctor rather than left to AI alone.\nPAUSE & THINK\nAI services often use your personal data — what you watch, buy, or say. Why does this raise privacy concerns, and who should decide how your data is used?\nKEY TERMS\nblack-box problem — when it is unclear how an AI reached its judgment.\nWorked Example\n(1) For each of a-d, match the AI technology used in the service with the most appropriate term from the choices below (A-D).\na YouTube recommends videos that match the user's preferences\nb Speaking to a smartphone to check the weather\nc Translating a foreign-language website into one's native language\nd A smartphone camera automatically detects a person's face\n[Choices] A Recommendation system B Voice assistant C Machine translation D Face recognition\n1-3 - AI in Daily Life and Industry\n21"
+   ]
+  },
+  {
+   "h": "صفحة 23",
+   "p": [
+    "1-3 - AI in Daily Life and Industry\n(2) Mark each statement (A-D) with O if true or x if false.\nA AI is good at probabilistic reasoning and prediction based on data.\nB AI is good at recognizing images and audio.\nC It is fine to leave ethical judgments entirely to AI.\nD AI judgments can become inaccurate when training data is biased.\nAI can be confidently wrong — verify its output.\n✓ Solution\n(1)\na: Recommendations matched to preferences come from a recommendation system. A\nb: Operating by speaking is a voice assistant. B\nc: Translating a foreign language into one's native language is machine translation. C\nd: Detecting a person's face is face recognition. D\n(2)\nA AI is good at probabilistic reasoning and prediction based on data. Therefore, O.\nB AI is good at recognizing images, audio, and text. Therefore, O.\nC AI judgments can lead to discrimination or prejudice, so ethical judgments should not be left entirely to AI. Therefore, x.\nD Bias in training data affects the accuracy of AI judgments. Therefore, O.\nTry\n1 Answer the following questions.\n1. What is the term for the system that predicts preferences from past behavior data and displays recommendations?\n2. What is the term for the AI technology that recognizes a voice, understands commands, and executes them?\n3. In which industry are image-diagnosis Als used?\n4. In manufacturing, what is the term for the system that predicts product failures in advance?\nEXAM-STYLE QUESTION\nAnalyze why AI is well suited to some tasks but requires caution in others. [6] In your answer: refer to what AI is good at (finding patterns, recognition, prediction) and to what needs caution (ethical judgments, privacy, final decision-making).\n1-3 - AI in Daily Life and Industry\n22"
+   ]
+  },
+  {
+   "h": "صفحة 24",
+   "p": [
+    "1-3 - AI in Daily Life and Industry\n2 Answer the following questions.\n(1) From the following options (A-D), choose the one that does NOT belong to \"what requires caution with using AI.\"\nA Ethical judgments\nB Finding and classifying patterns\nC Judgments involving personal information or privacy\nD Final decision-making\n(2) For each AI usage example (a–d), indicate which industry is most closely related: A Healthcare, B Agriculture, C Manufacturing, D Logistics.\na Optimizing delivery routes\nb Detecting diseases from X-ray images\nc Detecting pests and diseases\nd Automating product quality inspection\nTHINK IT THROUGH\nIn agriculture, give one realistic advantage of introducing AI and one concern that should be considered before introduction, and briefly explain the reason for each.\nThink as an Engineer — Investigate & Decide\nYou have just discussed agriculture in the Think It Through note. Now investigate a different industry and decide.\n1 • Investigate. Choose one industry from the lesson other than agriculture — healthcare, manufacturing, or logistics. Find one real, documented example of AI being used in it, and record the source you used.\n2 • Weigh it up. Note one benefit and one caution of using AI in that industry, using the ideas of what AI is good at and what needs caution.\n3 • Decide. Should this industry use AI for this task on its own, or with a human checking the result? Recommend one approach and give two reasons.\nStuck? AI is good at finding patterns quickly; but a human is needed where a wrong result could harm someone or involve responsibility.\nIn a New Context\nA school library wants to use AI to recommend books to students based on what they have borrowed before. Using what you learned about recommendation systems and what AI is good at, explain how the AI would work, and identify one caution the school should consider.\n1-3 - AI in Daily Life and Industry\n23"
+   ]
+  },
+  {
+   "h": "صفحة 25",
+   "p": [
+    "1-3 - AI in Daily Life and Industry\n? Lesson Question — Answered\nAI is used widely in daily life — in recommendation systems, voice assistants, machine translation, and face recognition — and in industry, across fields such as healthcare, agriculture, manufacturing, and logistics. AI is good at finding and classifying patterns in data, recognizing and generating images, audio, and text, and making probabilistic predictions from data. However, it needs caution where ethical judgments, personal information and privacy, and final decision-making are involved, and where training data is biased. So AI is a powerful tool for pattern-based tasks, but human judgment is still needed for responsibility, ethics, and fairness.\nREFLECT & CHALLENGE\nReflect: Which use of AI in this lesson surprised you most? Where in your own life do you think AI is making decisions about you? Challenge: Choose one task where AI needs caution (ethics, privacy, or final decisions). Suggest one rule that would make using AI for that task safer.\nExercise\n1 Cover the Point! section with a red plastic sheet and quiz yourself in your notebook in numerical order.\n2 Answer the following questions.\n(1) Select all options that AI excels at.\nA Ethical judgments\nB Finding features in images and text and classifying them\nC Judgments involving personal information\nD Probabilistic reasoning and prediction based on data\nE Decision-making that bears responsibility for results\nF Recognition and generation of images, audio, and text\n(2) From the following options (A–D), choose the one that is NOT an appropriate description of services that use AI.\nA A recommendation system predicts preferences from past behavior data and displays recommendations.\nB A voice assistant recognizes a voice, understands commands, and executes them.\nC Machine translation is a system in which humans manually translate foreign languages.\nD Face recognition automatically detects and identifies human faces in photographs.\n3 Read the following passage and answer each question.\nAI is widely used in our daily lives. For example, recommendations of videos that match one's preferences on a video site come from a ( a ) system. Also, AI\n1-3 - AI in Daily Life and Industry\n24"
+   ]
+  },
+  {
+   "h": "صفحة 26",
+   "p": [
+    "1-3 - AI in Daily Life and Industry\ntechnology is used in ( b ), with which one can speak to a smartphone to operate it, and in ( c ), which converts foreign-language text into one's native language.\n1. Fill in the blanks (a)-(c).\n(2) From the following (a-d), choose all that require caution when using AI.\na High-speed processing of large amounts of data\nb Ethical judgments\nc Judgments involving personal information or privacy\nd Recognition of images and audio\nKey takeaway\nRemember:\nAI is good at finding and classifying patterns in data\n- recommendations, voice, translation, face recognition, and many industry tasks - but human judgment is still needed where ethics, privacy, and responsibility are involved.\n1-3 - AI in Daily Life and Industry\n25"
+   ]
+  },
+  {
+   "h": "صفحة 27",
+   "p": [
+    "1-4 - Ethical Issues with AI\nLesson 1-4\nEthical Issues\nwith AI\nLearning Objectives\nExplain what algorithmic bias is and describe its main causes.\nConnect the basic principles of AI ethics (fairness, transparency, privacy protection, and accountability) to specific situations.\n1-4 - Ethical Issues with AI\n26"
+   ]
+  }
+ ],
+ "textRatio": 0,
+ "authored": false,
+ "textMode": "text",
+ "board": {
+  "title": "AI in Daily Life and Industry",
+  "steps": []
+ },
+ "quiz": [],
+ "audioSteps": 0
+}

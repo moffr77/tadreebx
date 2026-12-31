@@ -1,0 +1,88 @@
+{
+ "id": "coding-1484",
+ "title": "Objective Questions (Multiple Choice):",
+ "title_source": "page-header",
+ "subject": "coding",
+ "unit": "الوحدة 1 — الكتاب",
+ "term": 1,
+ "mode": "text",
+ "source": {
+  "book": "كتاب التقييمات - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+  "page": 31,
+  "pageEnd": 40,
+  "ref": "",
+  "chunk": "",
+  "vision": true
+ },
+ "text": [
+  {
+   "h": "صفحة 31",
+   "p": [
+    "Objective Questions (Multiple Choice):\n1. Which of the following options represents two factors from two completely different categories (knowledge and possession) used in two-factor authentication for banking services?\nA. Password + a second text password\nB. Password + One-Time Password (OTP)\nC. Fingerprint + facial recognition\nD. Paper ID card + username only\n2. What is meant by the term Multi-Factor Authentication (MFA)?\nA. Using one very strong and highly complex password.\nB. Using two or more factors from different categories, such as knowledge, possession, and biometrics.\nC. Relying exclusively on a fingerprint for login.\nD. Using an email address together with a traditional password.\n| Second Period | Week: ...... | Date:........../........ |\nFirst: Performance Tasks:\nEssay Questions:\n1. What is the primary role of a digital certificate and public-key mechanisms when establishing a secure TLS connection?\n2. Briefly compare the function of a digital signature with the function of a digital certificate in security systems.\nObjective Questions (Multiple Choice):\n1. Which technology helps the browser verify the identity of the server and the certificate's association with the domain name it is connecting to?\nA. Symmetric cryptography\nB. Digital signature\nC. Digital certificate\nD. Two-factor authentication\n2. Which of the following technologies detects tampering and impersonation and provides evidence supporting non-repudiation?\nA. Symmetric cryptography\nB. Digital signature\nC. TLS handshake\nD. Two-factor authentication\nSECOND YEAR\n31"
+   ]
+  },
+  {
+   "h": "صفحة 32",
+   "p": [
+    "Second: Homework\nEssay Questions:\n1. Briefly explain how different security technologies (cryptography, certificates, and two-factor authentication) are combined when completing a purchase through an online store.\n2. Why is relying on only one security technology not enough to protect online services and communications, and what is the practical benefit of using multiple layers of security?\nObjective Questions (Multiple Choice):\n1. Which of the following technologies prevents third parties from reading the content of communication while data is being transmitted over the network?\nA. Encryption (using symmetric-key and public-key encryption)\nB. Digital signature\nC. Two-factor authentication (2FA)\nD. Digital certificate\n2. Which of the following is an incorrect example of two-factor authentication because it relies on the same category of factor (knowledge)?\nA. Password + a one-time password (OTP) sent to the phone\nB. Password + fingerprint\nC. Password + a second secret password\nD. Password + code from an authentication app\n| Third Period | Weekly Assessment | Week: .......... | Date: .......... |\nModel (A)\nEssay Questions\n1. A detailed explanation of how HTTPS connections utilize various techniques to secure the connection, from the initial handshake to the data exchange.\n2. Clearly distinguish between the roles of symmetric encryption and public-key encryption, explaining the reason each is used during the stages of an HTTPS connection.\n3. Illustrate with a practical example how to use two-factor authentication when logging into social media accounts or banking services.\n32 Part One"
+   ]
+  },
+  {
+   "h": "صفحة 33",
+   "p": [
+    "4. Discuss the following statement: \"Secure online communication and services rely on a combination of encryption and authentication, rather than a single technology,\" explaining the role of each technology within this combination.\nObjective Questions (Multiple Choice):\n1. The HTTP protocol transmitted over a secure TLS connection, providing data confidentiality and integrity during transit, is known as:\nA. HTTPS\nB. FTP\nC. SMTP\nD. DNS\n2. Using two independent factors from different categories to verify identity is known as:\nA. Symmetric cryptography\nB. Two-factor authentication\nC. Digital signature\nD. Digital certificate\n3. A technology that detects tampering and impersonation, and provides evidence supporting non-repudiation, is:\nA. Digital signature\nB. public-key cryptography\nC. TLS handshake\nD. cloud computing\n4. Which of the following options accurately represents the categories of multi-factor authentication (MFA) factors?\nA. Knowledge, possession, and biometric traits.\nB. Speed, efficiency, and cost.\nC. Public key, private key, and password.\nD. Wireless connectivity, local area network, and the cloud.\nModel (B)\nEssay Questions\n1. Explain the main steps that occur during the \"TLS handshake\" and how the browser verifies the server's certificate.\n2. Illustrate why using public-key encryption for all exchanged data is slow, and how the TLS protocol addresses this issue using session keys.\n3. Compare the different categories of authentication factors (knowledge, possession, and Biometric traits), providing an example for each category.\n4. Explain how using a second, independent factor (such as an authentication app or an SMS code) prevents account compromise, even if the primary password is leaked.\nSECOND YEAR\n33"
+   ]
+  },
+  {
+   "h": "صفحة 34",
+   "p": [
+    "Objective Questions (Multiple Choice):\n1. A pair of linked keys consisting of a public key and a private key used in encryption to secure communication is:\nA. A. Public-key encryption\nB. Symmetric cryptography\nC. Quantum Qubit\nD. Classical Bit\n2. A service or system that helps the browser verify the server's identity and the match between the domain name and the digital certificate:\nA. Digital signature\nB. Digital certificate\nC. Symmetric cryptography\nD. Two-factor authentication\n3. Which of the following options is a valid example of the \"possession\" factor in two-factor authentication?\nA. knowing secret question\nB. one-time password (OTP) sent to the phone or smart card\nC. user fingerprint\nD. facial recognition\n4. Security technology configurations in online stores ensure the protection of registration and payment processes through:\nA. Relying on a single technology for rapid implementation.\nB. combining encryption, certificates, signatures, and two-factor authentication to mitigate multiple risks.\nC. completely eliminating the use of passkeys\nD. relying solely on symmetric encryption without any authentication.\nModel (C)\nEssay Questions\n1. Explain in detail how digital certificates and the chain of trust enable the browser to verify the validity and suitability of the server's hostname.\n2. Briefly discuss the digital signature, outlining its characteristics and explaining how it helps detect tampering and impersonation, as well as providing proof of non-repudiation.\n3. What are the security benefits of combining multiple security technologies such as encryption, digital signatures, certificates, and two-factor authentication in the context of banking services and online shopping?\n4. Feel free to discuss why advanced security measures such as TLS and two-factor authentication do not guarantee absolute protection or ensure that a website's content is entirely trustworthy.\n34 Part One"
+   ]
+  },
+  {
+   "h": "صفحة 35",
+   "p": [
+    "Objective Questions (Multiple Choice):\n1. The steps for establishing a secure connection and agreeing on shared secrets from which session keys are derived are called:\nA. TLS handshake\nB. Symmetric cryptography\nC. Digital signature\nD. Digital certificate\n2. Using two or more factors from different categories to verify identity (such as knowledge, possession, and biometric traits) is called:\nA. multi-factor authentication (MFA)\nB. A. Public-key encryption\nC. TLS handshake\nD. Symmetric cryptography\n3. Which of the following is an example of the \"Biometric traits\" factor in the authentication?\nA. text password\nB. fingerprint or facial recognition\nC. ATM card\nD. SMS verification code\n4. Secure online communication and services depend primarily on:\nA. A single, unique, and definitive technology.\nB. combining cryptography, authentication, certificates, and digital signatures.\nC. sing only simple passwords.\nD. eliminating the use of public and private keys.\nSECOND YEAR\n35"
+   ]
+  },
+  {
+   "h": "صفحة 36",
+   "p": [
+    "Unit Two: Cybersecurity\n| Lesson 2-2 | Network Security Design |\n|---|---|\n| First Period | Week: ...... Date: .../.../........ |\nFirst: Performance Tasks:\nEssay Questions:\n1. Explain what is meant by the concept of \"defense in depth\" in network security, and why providing multiple layers of protection is more secure than relying on a single security measure.\n2. Explain the primary role of a (firewall) in network security, and give an example of how it controls network traffic.\nObjective Questions (Multiple Choice)\n1. Which of the following is the most accurate definition of \"defense in depth\" in network security?\nA. Relying entirely on a strong firewall at the network boundary.\nB. Using multiple layers of security controls so that other layers reduce the risk if one layer fails.\nC. Automatically trusting all devices within the organization's geographical area.\nD. Encrypting all traffic exclusively when using public Wi-Fi networks.\n2. What is the term used for a system or program that monitors network traffic and allows or blocks it according to specific security rules?\nA. Virtual Private Network (VPN)\nB. Demilitarized Zone (DMZ)\nC. Firewall\nD. Zero Trust Approach\n36 Part One"
+   ]
+  },
+  {
+   "h": "صفحة 37",
+   "p": [
+    "Second: Homework\nEssay Questions:\n1. What is meant by the term \"Virtual Private Network (VPN)\"? Mention two of its main uses.\n2. Why is placing a public web server in a \"Demilitarized Zone (DMZ)\" more secure than placing it directly inside an organization's internal network?\nObjective Questions (Multiple Choice)\n1. What is the term that refers to a private connection or logical private network created over a public network such as the Internet and using encryption to protect data?\nA. Firewall\nB. Virtual Private Network (VPN)\nC. Demilitarized Zone (DMZ)\nD. Zero Trust Approach\n2. Which of the following represents the most appropriate and common use of a Virtual Private Network (VPN) in modern work environments?\nA. Securely connecting to the organization's network from home or while traveling and working remotely.\nB. Protecting endpoint devices from viruses and automatically removing them without additional software.\nC. Monitoring local network traffic and blocking spam email.\nD. Providing platforms that allow users to publish and share content at very high speeds.\n| Second Period | Week: ...... | Date: .../.../........ |\n|---|---|---|\nFirst: Performance Tasks:\nEssay Questions:\nExplain what is meant by a \"Demilitarized Zone (DMZ)\" in network designs, and how it protects internal infrastructure components.\nBriefly compare traditional security and the \"Zero Trust Approach\" in terms of how they treat users within the internal network.\nSECOND YEAR\n37"
+   ]
+  },
+  {
+   "h": "صفحة 38",
+   "p": [
+    "Objective Questions (Multiple Choice):\n1. What is meant by the term \"Demilitarized Zone (DMZ)\" in a network security architecture?\nA. A fully open public network that allows attackers to access sensitive databases.\nB. A zone where servers exposed to the external network are placed separately from the organization's internal network.\nC. Malicious software that monitors network traffic and automatically modifies firewall rules.\nD. An encrypted virtual private link that connects different branches over the public Internet.\n2. What is the fundamental assumption of the \"Zero Trust Approach\" when securing an organization's resources?\nA. Automatically considering every device or user inside the organization's network to be completely trusted.\nB. Not automatically trusting a user or device simply because it is inside the network or owned by the organization, and verifying identity and context.\nC. Relying entirely on the external security perimeter without inspecting internal applications.\nD. Encrypting email messages only without considering data access permissions.\nSecond: Homework\nEssay Questions:\n1. Explain how security assumptions about the traditional \"security perimeter\" have changed with the widespread adoption of cloud computing and remote work.\n2. Give examples of the four security measures associated with the layers of defense in depth (network entry point, communication path, server placement, and endpoints).\nObjective Questions (Multiple Choice)\n1. What concept describes the traditional boundary that assumes everything inside an organization's network is completely secure and everything outside it is unsafe, a boundary that has been blurred by cloud services and remote work?\nA. Demilitarized Zone (DMZ)\nB. Security Perimeter\nC. Edge Computing\nD. Quantum Superposition\n2. Which of the following \"defense in depth\" layers is directly associated with installing antivirus software and updating the operating system?\nA. Network Entry Point\nB. Communication Path\nC. Server Placement\nD. Peripheral devices\n38 Part One"
+   ]
+  },
+  {
+   "h": "صفحة 39",
+   "p": [
+    "Third Period\nWeekly assessments Week: ......\nDate: .../…/........\nModel (A)\nEssay Questions\n1. Explain in detail how \"defense in depth\" provides better protection for an organization than relying on a single security measure, referring to what happens when one of the defenses is breached.\n2. Explain the technical role of a \"firewall\" in monitoring network traffic, and give an example of how it protects databases.\n3. Explain the concept of a \"Virtual Private Network (VPN)\" in detail and how it protects data transmitted over public Wi-Fi networks from eavesdropping.\n4. Compare traditional security and the \"Zero Trust Approach\" in detail, explaining why traditional designs alone are currently ineffective.\nObjective Questions (Multiple Choice)\n1. Which of the following devices or systems monitors network traffic and allows or blocks it according to specific security rules?\nA. Firewall\nB. Demilitarized Zone (DMZ)\nC. Virtual Private Network (VPN)\nD. Edge Computing\n2. What is the zone in which public-facing servers are isolated from the internal network to reduce the impact of attacks called?\nA. Security Perimeter\nB. Demilitarized Zone (DMZ)\nC. Communication Path\nD. Peripheral devices\n3. What is the term for a security approach that does not automatically trust a user or device simply because it is inside the network?\nA. Defense in Depth\nB. Firewall\nC. Zero Trust Approach\nD. Virtual Private Network (VPN)\nSECOND YEAR\n39"
+   ]
+  },
+  {
+   "h": "صفحة 40",
+   "p": [
+    "4. Which of the following represents the main use of a Virtual Private Network (VPN) for connecting offices or employees?\nA. Encrypting communication and protecting data over untrusted networks or when working remotely.\nB. Automatically removing viruses from the hard drive.\nC. Speeding up public Internet connections without the need for passwords.\nD. Providing a graphical interface for managing large databases.\nModel (B)\nEssay Questions\n1. Explain how a \"Demilitarized Zone (DMZ)\" protects an organization's internal network when one of its public web servers is compromised by an external attack.\n2. Discuss the four layers of \"defense in depth,\" identifying the security measure associated with each layer, from the network entry point to the endpoints.\n3. Explain how applying the \"Zero Trust Approach\" contributes to verifying every access request based on identity, permissions, and context.\n4. Discuss why the effectiveness of the traditional \"security perimeter\" has declined in modern work environments that rely on cloud computing and remote work.\nObjective Questions (Multiple Choice)\n1. The technology that creates a private, encrypted virtual tunnel over the Internet for secure communication from a remote location is:\nA. Firewall\nB. Virtual Private Network (VPN)\nC. Demilitarized Zone (DMZ)\nD. Zero Trust Approach\n2. The \"defense in depth\" layer that focuses on installing antivirus software and keeping the operating system up to date is:\nA. Network Entry Point\nB. Communication Path\nC. Server Placement\nD. Peripheral devices\n3. The traditional boundary that assumes that everything inside an organization's network is completely secure and everything outside it is a threat is known as:\nA. Security Perimeter\nB. Demilitarized Zone (DMZ)\nC. Quantum Superposition\nD. Edge Computing\n40\nPart One"
+   ]
+  }
+ ],
+ "textRatio": 0,
+ "authored": false,
+ "textMode": "text",
+ "board": {
+  "title": "Objective Questions (Multiple Choice):",
+  "steps": []
+ },
+ "quiz": [],
+ "audioSteps": 0
+}
