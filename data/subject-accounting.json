@@ -1,1 +1,299 @@
-{"code":"accounting","idPrefix":"acc","name":"المحاسبة","lessons":[{"id":"acc-balance","title":"الميزانية العمومية","titleSource":"lesson","unit":"أساسيات المحاسبة","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-acc-balance","quality":"book-ref"},"bytes":34720,"mode":"text","textMode":"text","textRatio":0,"pages":0},{"id":"acc-double","title":"القيد المزدوج","titleSource":"lesson","unit":"أساسيات المحاسبة","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-acc-double","quality":"book-ref"},"bytes":34314,"mode":"text","textMode":"text","textRatio":0,"pages":0}]}
+{
+ "code": "accounting",
+ "idPrefix": "acc",
+ "name": "المحاسبة",
+ "lessons": [
+  {
+   "id": "acc-balance",
+   "title": "الميزانية العمومية",
+   "titleSource": "lesson",
+   "unit": "أساسيات المحاسبة",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-acc-balance",
+    "quality": "book-ref"
+   },
+   "bytes": 34720,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "acc-double",
+   "title": "القيد المزدوج",
+   "titleSource": "lesson",
+   "unit": "أساسيات المحاسبة",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-acc-double",
+    "quality": "book-ref"
+   },
+   "bytes": 34314,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "accounting-1498",
+   "title": "الوحدة الثانية — قاعدة القيد المزدوج دفتر اليومية العامة",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثانية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10683,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 300
+  },
+  {
+   "id": "accounting-1499",
+   "title": "الوحدة الثالثة — مقدمة إلى دفاتر اليومية المساعدة",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثالثة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13111,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 312
+  },
+  {
+   "id": "accounting-1500",
+   "title": "الوحدة الثالثة — دفاتر اليومية المساعدة الخصومات التجارية",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثالثة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 14299,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 350
+  },
+  {
+   "id": "accounting-1503",
+   "title": "الوحدة الرابعة — ميزان المراجعة وتصحيح الأخطاء المحاسبية",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الرابعة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 12609,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 273
+  },
+  {
+   "id": "accounting-1507",
+   "title": "الوحدة السابعة — السجلات غير المكتملة ونظم الرقابة المحاسبية",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة السابعة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10590,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 313
+  },
+  {
+   "id": "accounting-1537",
+   "title": "الوحدة الأولى — الأداء المنزلي ميزان المراجعة",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الأولى",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 20251,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 271
+  },
+  {
+   "id": "accounting-1538",
+   "title": "الوحدة الثانية — الأداء المنزلي وتقييم الأسبوع الأول",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثانية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 21959,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 269
+  },
+  {
+   "id": "accounting-1539",
+   "title": "الوحدة الثانية — نشاط محكمة التدقيق المالي لشركة النور التجارية",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثانية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 22357,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 363
+  },
+  {
+   "id": "accounting-1540",
+   "title": "الوحدة الثالثة — تحليل وتصنيف المعاملات المحاسبية وتدريبات المبيعات",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثالثة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 18696,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 266
+  },
+  {
+   "id": "accounting-1541",
+   "title": "الوحدة الثالثة — تدريبات أسئلة واختيارات محاسبية منوعات",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الثالثة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 20192,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 248
+  },
+  {
+   "id": "accounting-1542",
+   "title": "الوحدة الرابعة — تصحيح الأخطاء باستخدام قيود اليومية والتطبيق المتكامل",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الرابعة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 28051,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 409
+  },
+  {
+   "id": "accounting-1544",
+   "title": "الوحدة الرابعة — تدريبات الدرس",
+   "titleSource": "delivery-names",
+   "unit": "الوحدة الرابعة",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الأعمال",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 22210,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 2,
+   "paras": 329
+  }
+ ]
+}

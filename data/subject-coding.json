@@ -1,1 +1,572 @@
-{"code":"coding","idPrefix":"code","name":"البرمجة","lessons":[{"id":"code-loops","title":"الشروط والحلقات","titleSource":"lesson","unit":"أساسيات البرمجة","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-code-loops","quality":"book-ref"},"bytes":33569,"mode":"text","textMode":"text","textRatio":0,"pages":0},{"id":"code-vars","title":"المتغيرات وأنواع البيانات","titleSource":"lesson","unit":"أساسيات البرمجة","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-code-vars","quality":"book-ref"},"bytes":31638,"mode":"text","textMode":"text","textRatio":0,"pages":0}]}
+{
+ "code": "coding",
+ "idPrefix": "code",
+ "name": "البرمجة",
+ "lessons": [
+  {
+   "id": "code-loops",
+   "title": "الشروط والحلقات",
+   "titleSource": "lesson",
+   "unit": "أساسيات البرمجة",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-code-loops",
+    "quality": "book-ref"
+   },
+   "bytes": 33569,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "code-vars",
+   "title": "المتغيرات وأنواع البيانات",
+   "titleSource": "lesson",
+   "unit": "أساسيات البرمجة",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-code-vars",
+    "quality": "book-ref"
+   },
+   "bytes": 31638,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "coding-1447",
+   "title": "How AI Works",
+   "titleSource": "header",
+   "unit": "الوحدة 1 — الوحدة 1",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 11887,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 115
+  },
+  {
+   "id": "coding-1448",
+   "title": "AI in Daily Life and Industry",
+   "titleSource": "header",
+   "unit": "الوحدة 1 — الوحدة 1",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 9581,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 99
+  },
+  {
+   "id": "coding-1449",
+   "title": "Ethical Issues with AI",
+   "titleSource": "header",
+   "unit": "الوحدة 1 — الوحدة 1",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 12433,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 109
+  },
+  {
+   "id": "coding-1450",
+   "title": "Cryptographic Technologies and Authentication",
+   "titleSource": "header",
+   "unit": "الوحدة 1 — الوحدة 1",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13660,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 130
+  },
+  {
+   "id": "coding-1451",
+   "title": "Network Security Design",
+   "titleSource": "header",
+   "unit": "الوحدة 2 — الوحدة 2",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10546,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 101
+  },
+  {
+   "id": "coding-1452",
+   "title": "Incident Response and Risk Management",
+   "titleSource": "header",
+   "unit": "الوحدة 2 — الوحدة 2",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10131,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 118
+  },
+  {
+   "id": "coding-1453",
+   "title": "The Overall Structure of Web Applications",
+   "titleSource": "header",
+   "unit": "الوحدة 2 — الوحدة 2",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 4739,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 58
+  },
+  {
+   "id": "coding-1454",
+   "title": "Web Application Communication Methods",
+   "titleSource": "header",
+   "unit": "الوحدة 3 — الوحدة 3",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 9510,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 110
+  },
+  {
+   "id": "coding-1455",
+   "title": "Web Application Communication Methods",
+   "titleSource": "header",
+   "unit": "الوحدة 3 — الوحدة 3",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 11157,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 112
+  },
+  {
+   "id": "coding-1456",
+   "title": "Fundamentals of Frontend Technology",
+   "titleSource": "header",
+   "unit": "الوحدة 3 — الوحدة 3",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10337,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 102
+  },
+  {
+   "id": "coding-1457",
+   "title": "Types and Characteristics of Media",
+   "titleSource": "header",
+   "unit": "الوحدة 4 — الوحدة 4",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 11174,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 128
+  },
+  {
+   "id": "coding-1458",
+   "title": "Information Design and User Experience for Websites",
+   "titleSource": "header",
+   "unit": "الوحدة 4 — الوحدة 4",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13413,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 110
+  },
+  {
+   "id": "coding-1459",
+   "title": "Methods for Evaluating Websites",
+   "titleSource": "header",
+   "unit": "الوحدة 4 — الوحدة 4",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 8811,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 72
+  },
+  {
+   "id": "coding-1460",
+   "title": "The Iterative Improvement Process for Websites",
+   "titleSource": "header",
+   "unit": "الوحدة 4 — الوحدة 4",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13132,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 170
+  },
+  {
+   "id": "coding-1461",
+   "title": "Data Cleaning and Transformation",
+   "titleSource": "header",
+   "unit": "الوحدة 5 — الوحدة 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 12976,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 100
+  },
+  {
+   "id": "coding-1462",
+   "title": "Open Data and APIs",
+   "titleSource": "header",
+   "unit": "الوحدة 5 — الوحدة 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 14725,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 130
+  },
+  {
+   "id": "coding-1463",
+   "title": "Statistical Inference",
+   "titleSource": "header",
+   "unit": "الوحدة 5 — الوحدة 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 17431,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 129
+  },
+  {
+   "id": "coding-1464",
+   "title": "Use and Evaluation of Regression Analysis",
+   "titleSource": "header",
+   "unit": "الوحدة 6 — الوحدة 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 18837,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 143
+  },
+  {
+   "id": "coding-1465",
+   "title": "Data Visualization and Communication",
+   "titleSource": "header",
+   "unit": "الوحدة 6 — الوحدة 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 15115,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 133
+  },
+  {
+   "id": "coding-1466",
+   "title": "Data Visualization and Communication",
+   "titleSource": "header",
+   "unit": "الوحدة 6 — الوحدة 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 18595,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 177
+  },
+  {
+   "id": "coding-1467",
+   "title": "The Basics of Machine Learning",
+   "titleSource": "header",
+   "unit": "الوحدة 7 — الوحدة 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 16609,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 139
+  },
+  {
+   "id": "coding-1468",
+   "title": "Neural Networks and Deep Learning",
+   "titleSource": "header",
+   "unit": "الوحدة 7 — الوحدة 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 16348,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 150
+  },
+  {
+   "id": "coding-1469",
+   "title": "Large Language Models (LLM) and Generative AI",
+   "titleSource": "header",
+   "unit": "الوحدة 7 — الوحدة 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب - الجزء الثاني — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 19358,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 164
+  },
+  {
+   "id": "coding-1484",
+   "title": "Objective Questions (Multiple Choice):",
+   "titleSource": "page-header",
+   "unit": "الوحدة 1 — الكتاب",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 16759,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 10,
+   "paras": 10
+  },
+  {
+   "id": "coding-1488",
+   "title": "Objective Questions (Multiple Choice):",
+   "titleSource": "page-header",
+   "unit": "الوحدة 1 — الكتاب",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13840,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 10,
+   "paras": 10
+  }
+ ]
+}

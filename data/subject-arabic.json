@@ -1,1 +1,635 @@
-{"code":"arabic","idPrefix":"story","name":"اللغة العربية","lessons":[{"id":"ar-grammar","title":"المبتدأ والخبر","titleSource":"lesson","unit":"النحو","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-ar-grammar","quality":"book-ref"},"bytes":32084,"mode":"text","textMode":"text","textRatio":0,"pages":0},{"id":"ar-rhetoric","title":"البلاغة: التشبيه والاستعارة","titleSource":"lesson","unit":"البلاغة","term":1,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-ar-rhetoric","quality":"book-ref"},"bytes":32781,"mode":"text","textMode":"text","textRatio":0,"pages":0},{"id":"ar1-1-1","title":"العلم بين القانون والضمير","titleSource":"book-heading","unit":"الوحدة ١ — العلم والضمير","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":8,"pageEnd":25,"ref":"قسم من الكتاب","chunk":"sec-ar1-1-1","pages":[{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"},{"n":19,"file":"19.jpg"},{"n":20,"file":"20.jpg"},{"n":21,"file":"21.jpg"},{"n":22,"file":"22.jpg"},{"n":23,"file":"23.jpg"},{"n":24,"file":"24.jpg"},{"n":25,"file":"25.jpg"}]},"bytes":905,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":18,"pageList":[{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"},{"n":19,"file":"19.jpg"},{"n":20,"file":"20.jpg"},{"n":21,"file":"21.jpg"},{"n":22,"file":"22.jpg"},{"n":23,"file":"23.jpg"},{"n":24,"file":"24.jpg"},{"n":25,"file":"25.jpg"}]},{"id":"ar1-1-2","title":"الخلق جوهر الفضيلة","titleSource":"book-heading","unit":"الوحدة ١ — العلم والضمير","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":26,"pageEnd":40,"ref":"قسم من الكتاب","chunk":"sec-ar1-1-2","pages":[{"n":26,"file":"26.jpg"},{"n":27,"file":"27.jpg"},{"n":28,"file":"28.jpg"},{"n":29,"file":"29.jpg"},{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"}]},"bytes":822,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":15,"pageList":[{"n":26,"file":"26.jpg"},{"n":27,"file":"27.jpg"},{"n":28,"file":"28.jpg"},{"n":29,"file":"29.jpg"},{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"}]},{"id":"ar1-1-3","title":"العلم نور (نص شعري)","titleSource":"book-heading","unit":"الوحدة ١ — العلم والضمير","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":41,"pageEnd":54,"ref":"قسم من الكتاب","chunk":"sec-ar1-1-3","pages":[{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"},{"n":46,"file":"46.jpg"},{"n":47,"file":"47.jpg"},{"n":48,"file":"48.jpg"},{"n":49,"file":"49.jpg"},{"n":50,"file":"50.jpg"},{"n":51,"file":"51.jpg"},{"n":52,"file":"52.jpg"},{"n":53,"file":"53.jpg"},{"n":54,"file":"54.jpg"}]},"bytes":796,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":14,"pageList":[{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"},{"n":46,"file":"46.jpg"},{"n":47,"file":"47.jpg"},{"n":48,"file":"48.jpg"},{"n":49,"file":"49.jpg"},{"n":50,"file":"50.jpg"},{"n":51,"file":"51.jpg"},{"n":52,"file":"52.jpg"},{"n":53,"file":"53.jpg"},{"n":54,"file":"54.jpg"}]},{"id":"ar1-2-1","title":"التقنية وصناعة الرأي العام","titleSource":"book-heading","unit":"الوحدة ٢ — سلطان الكلمة الرقمية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":56,"pageEnd":72,"ref":"قسم من الكتاب","chunk":"sec-ar1-2-1","pages":[{"n":56,"file":"56.jpg"},{"n":57,"file":"57.jpg"},{"n":58,"file":"58.jpg"},{"n":59,"file":"59.jpg"},{"n":60,"file":"60.jpg"},{"n":61,"file":"61.jpg"},{"n":62,"file":"62.jpg"},{"n":63,"file":"63.jpg"},{"n":64,"file":"64.jpg"},{"n":65,"file":"65.jpg"},{"n":66,"file":"66.jpg"},{"n":67,"file":"67.jpg"},{"n":68,"file":"68.jpg"},{"n":69,"file":"69.jpg"},{"n":70,"file":"70.jpg"},{"n":71,"file":"71.jpg"},{"n":72,"file":"72.jpg"}]},"bytes":900,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":17,"pageList":[{"n":56,"file":"56.jpg"},{"n":57,"file":"57.jpg"},{"n":58,"file":"58.jpg"},{"n":59,"file":"59.jpg"},{"n":60,"file":"60.jpg"},{"n":61,"file":"61.jpg"},{"n":62,"file":"62.jpg"},{"n":63,"file":"63.jpg"},{"n":64,"file":"64.jpg"},{"n":65,"file":"65.jpg"},{"n":66,"file":"66.jpg"},{"n":67,"file":"67.jpg"},{"n":68,"file":"68.jpg"},{"n":69,"file":"69.jpg"},{"n":70,"file":"70.jpg"},{"n":71,"file":"71.jpg"},{"n":72,"file":"72.jpg"}]},{"id":"ar1-2-2","title":"بين الذَّوق والعقل","titleSource":"book-heading","unit":"الوحدة ٢ — سلطان الكلمة الرقمية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":73,"pageEnd":89,"ref":"قسم من الكتاب","chunk":"sec-ar1-2-2","pages":[{"n":73,"file":"73.jpg"},{"n":74,"file":"74.jpg"},{"n":75,"file":"75.jpg"},{"n":76,"file":"76.jpg"},{"n":77,"file":"77.jpg"},{"n":78,"file":"78.jpg"},{"n":79,"file":"79.jpg"},{"n":80,"file":"80.jpg"},{"n":81,"file":"81.jpg"},{"n":82,"file":"82.jpg"},{"n":83,"file":"83.jpg"},{"n":84,"file":"84.jpg"},{"n":85,"file":"85.jpg"},{"n":86,"file":"86.jpg"},{"n":87,"file":"87.jpg"},{"n":88,"file":"88.jpg"},{"n":89,"file":"89.jpg"}]},"bytes":885,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":17,"pageList":[{"n":73,"file":"73.jpg"},{"n":74,"file":"74.jpg"},{"n":75,"file":"75.jpg"},{"n":76,"file":"76.jpg"},{"n":77,"file":"77.jpg"},{"n":78,"file":"78.jpg"},{"n":79,"file":"79.jpg"},{"n":80,"file":"80.jpg"},{"n":81,"file":"81.jpg"},{"n":82,"file":"82.jpg"},{"n":83,"file":"83.jpg"},{"n":84,"file":"84.jpg"},{"n":85,"file":"85.jpg"},{"n":86,"file":"86.jpg"},{"n":87,"file":"87.jpg"},{"n":88,"file":"88.jpg"},{"n":89,"file":"89.jpg"}]},{"id":"ar1-2-3","title":"أثر الكلمة وحفظ اللسان (نص شعري)","titleSource":"book-heading","unit":"الوحدة ٢ — سلطان الكلمة الرقمية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":90,"pageEnd":104,"ref":"قسم من الكتاب","chunk":"sec-ar1-2-3","pages":[{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"},{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"},{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"},{"n":104,"file":"104.jpg"}]},"bytes":869,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":15,"pageList":[{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"},{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"},{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"},{"n":104,"file":"104.jpg"}]},{"id":"ar1-3-1","title":"حقوق الإنسان بين العالمية والخصوصية","titleSource":"book-heading","unit":"الوحدة ٣ — الإنسان وكرامته","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":106,"pageEnd":123,"ref":"قسم من الكتاب","chunk":"sec-ar1-3-1","pages":[{"n":106,"file":"106.jpg"},{"n":107,"file":"107.jpg"},{"n":108,"file":"108.jpg"},{"n":109,"file":"109.jpg"},{"n":110,"file":"110.jpg"},{"n":111,"file":"111.jpg"},{"n":112,"file":"112.jpg"},{"n":113,"file":"113.jpg"},{"n":114,"file":"114.jpg"},{"n":115,"file":"115.jpg"},{"n":116,"file":"116.jpg"},{"n":117,"file":"117.jpg"},{"n":118,"file":"118.jpg"},{"n":119,"file":"119.jpg"},{"n":120,"file":"120.jpg"},{"n":121,"file":"121.jpg"},{"n":122,"file":"122.jpg"},{"n":123,"file":"123.jpg"}]},"bytes":971,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":18,"pageList":[{"n":106,"file":"106.jpg"},{"n":107,"file":"107.jpg"},{"n":108,"file":"108.jpg"},{"n":109,"file":"109.jpg"},{"n":110,"file":"110.jpg"},{"n":111,"file":"111.jpg"},{"n":112,"file":"112.jpg"},{"n":113,"file":"113.jpg"},{"n":114,"file":"114.jpg"},{"n":115,"file":"115.jpg"},{"n":116,"file":"116.jpg"},{"n":117,"file":"117.jpg"},{"n":118,"file":"118.jpg"},{"n":119,"file":"119.jpg"},{"n":120,"file":"120.jpg"},{"n":121,"file":"121.jpg"},{"n":122,"file":"122.jpg"},{"n":123,"file":"123.jpg"}]},{"id":"ar1-3-2","title":"الحرية الفكرية","titleSource":"book-heading","unit":"الوحدة ٣ — الإنسان وكرامته","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":124,"pageEnd":142,"ref":"قسم من الكتاب","chunk":"sec-ar1-3-2","pages":[{"n":124,"file":"124.jpg"},{"n":125,"file":"125.jpg"},{"n":126,"file":"126.jpg"},{"n":127,"file":"127.jpg"},{"n":128,"file":"128.jpg"},{"n":129,"file":"129.jpg"},{"n":130,"file":"130.jpg"},{"n":131,"file":"131.jpg"},{"n":132,"file":"132.jpg"},{"n":133,"file":"133.jpg"},{"n":134,"file":"134.jpg"},{"n":135,"file":"135.jpg"},{"n":136,"file":"136.jpg"},{"n":137,"file":"137.jpg"},{"n":138,"file":"138.jpg"},{"n":139,"file":"139.jpg"},{"n":140,"file":"140.jpg"},{"n":141,"file":"141.jpg"},{"n":142,"file":"142.jpg"}]},"bytes":959,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":19,"pageList":[{"n":124,"file":"124.jpg"},{"n":125,"file":"125.jpg"},{"n":126,"file":"126.jpg"},{"n":127,"file":"127.jpg"},{"n":128,"file":"128.jpg"},{"n":129,"file":"129.jpg"},{"n":130,"file":"130.jpg"},{"n":131,"file":"131.jpg"},{"n":132,"file":"132.jpg"},{"n":133,"file":"133.jpg"},{"n":134,"file":"134.jpg"},{"n":135,"file":"135.jpg"},{"n":136,"file":"136.jpg"},{"n":137,"file":"137.jpg"},{"n":138,"file":"138.jpg"},{"n":139,"file":"139.jpg"},{"n":140,"file":"140.jpg"},{"n":141,"file":"141.jpg"},{"n":142,"file":"142.jpg"}]},{"id":"ar1-3-3","title":"يا أخي الإنسان (نص شعري)","titleSource":"book-heading","unit":"الوحدة ٣ — الإنسان وكرامته","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الأول","page":143,"pageEnd":162,"ref":"قسم من الكتاب","chunk":"sec-ar1-3-3","pages":[{"n":143,"file":"143.jpg"},{"n":144,"file":"144.jpg"},{"n":145,"file":"145.jpg"},{"n":146,"file":"146.jpg"},{"n":147,"file":"147.jpg"},{"n":148,"file":"148.jpg"},{"n":149,"file":"149.jpg"},{"n":150,"file":"150.jpg"},{"n":151,"file":"151.jpg"},{"n":152,"file":"152.jpg"},{"n":153,"file":"153.jpg"},{"n":154,"file":"154.jpg"},{"n":155,"file":"155.jpg"},{"n":156,"file":"156.jpg"},{"n":157,"file":"157.jpg"},{"n":158,"file":"158.jpg"},{"n":159,"file":"159.jpg"},{"n":160,"file":"160.jpg"},{"n":161,"file":"161.jpg"},{"n":162,"file":"162.jpg"}]},"bytes":1001,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":20,"pageList":[{"n":143,"file":"143.jpg"},{"n":144,"file":"144.jpg"},{"n":145,"file":"145.jpg"},{"n":146,"file":"146.jpg"},{"n":147,"file":"147.jpg"},{"n":148,"file":"148.jpg"},{"n":149,"file":"149.jpg"},{"n":150,"file":"150.jpg"},{"n":151,"file":"151.jpg"},{"n":152,"file":"152.jpg"},{"n":153,"file":"153.jpg"},{"n":154,"file":"154.jpg"},{"n":155,"file":"155.jpg"},{"n":156,"file":"156.jpg"},{"n":157,"file":"157.jpg"},{"n":158,"file":"158.jpg"},{"n":159,"file":"159.jpg"},{"n":160,"file":"160.jpg"},{"n":161,"file":"161.jpg"},{"n":162,"file":"162.jpg"}]},{"id":"ar2-4-1","title":"المرأة وبناء الدولة الحديثة","titleSource":"book-heading","unit":"الوحدة ٤ — بناء الوعي","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":8,"pageEnd":29,"ref":"قسم من الكتاب","chunk":"sec-ar2-4-1","pages":[{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"},{"n":19,"file":"19.jpg"},{"n":20,"file":"20.jpg"},{"n":21,"file":"21.jpg"},{"n":22,"file":"22.jpg"},{"n":23,"file":"23.jpg"},{"n":24,"file":"24.jpg"},{"n":25,"file":"25.jpg"},{"n":26,"file":"26.jpg"},{"n":27,"file":"27.jpg"},{"n":28,"file":"28.jpg"},{"n":29,"file":"29.jpg"}]},"bytes":1005,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":22,"pageList":[{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"},{"n":19,"file":"19.jpg"},{"n":20,"file":"20.jpg"},{"n":21,"file":"21.jpg"},{"n":22,"file":"22.jpg"},{"n":23,"file":"23.jpg"},{"n":24,"file":"24.jpg"},{"n":25,"file":"25.jpg"},{"n":26,"file":"26.jpg"},{"n":27,"file":"27.jpg"},{"n":28,"file":"28.jpg"},{"n":29,"file":"29.jpg"}]},{"id":"ar2-4-2","title":"مِصر الحقيقة والمرأة المصرية","titleSource":"book-heading","unit":"الوحدة ٤ — بناء الوعي","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":30,"pageEnd":45,"ref":"قسم من الكتاب","chunk":"sec-ar2-4-2","pages":[{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"},{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"}]},"bytes":862,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":16,"pageList":[{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"},{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"}]},{"id":"ar2-4-3","title":"أهواك يا وطني (نص شعري)","titleSource":"book-heading","unit":"الوحدة ٤ — بناء الوعي","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":46,"pageEnd":62,"ref":"قسم من الكتاب","chunk":"sec-ar2-4-3","pages":[{"n":46,"file":"46.jpg"},{"n":47,"file":"47.jpg"},{"n":48,"file":"48.jpg"},{"n":49,"file":"49.jpg"},{"n":50,"file":"50.jpg"},{"n":51,"file":"51.jpg"},{"n":52,"file":"52.jpg"},{"n":53,"file":"53.jpg"},{"n":54,"file":"54.jpg"},{"n":55,"file":"55.jpg"},{"n":56,"file":"56.jpg"},{"n":57,"file":"57.jpg"},{"n":58,"file":"58.jpg"},{"n":59,"file":"59.jpg"},{"n":60,"file":"60.jpg"},{"n":61,"file":"61.jpg"},{"n":62,"file":"62.jpg"}]},"bytes":874,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":17,"pageList":[{"n":46,"file":"46.jpg"},{"n":47,"file":"47.jpg"},{"n":48,"file":"48.jpg"},{"n":49,"file":"49.jpg"},{"n":50,"file":"50.jpg"},{"n":51,"file":"51.jpg"},{"n":52,"file":"52.jpg"},{"n":53,"file":"53.jpg"},{"n":54,"file":"54.jpg"},{"n":55,"file":"55.jpg"},{"n":56,"file":"56.jpg"},{"n":57,"file":"57.jpg"},{"n":58,"file":"58.jpg"},{"n":59,"file":"59.jpg"},{"n":60,"file":"60.jpg"},{"n":61,"file":"61.jpg"},{"n":62,"file":"62.jpg"}]},{"id":"ar2-5-1","title":"التفاوض… إستراتيجية القيادة الواعية","titleSource":"book-heading","unit":"الوحدة ٥ — فن التفاوض والقيادة","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":64,"pageEnd":83,"ref":"قسم من الكتاب","chunk":"sec-ar2-5-1","pages":[{"n":64,"file":"64.jpg"},{"n":65,"file":"65.jpg"},{"n":66,"file":"66.jpg"},{"n":67,"file":"67.jpg"},{"n":68,"file":"68.jpg"},{"n":69,"file":"69.jpg"},{"n":70,"file":"70.jpg"},{"n":71,"file":"71.jpg"},{"n":72,"file":"72.jpg"},{"n":73,"file":"73.jpg"},{"n":74,"file":"74.jpg"},{"n":75,"file":"75.jpg"},{"n":76,"file":"76.jpg"},{"n":77,"file":"77.jpg"},{"n":78,"file":"78.jpg"},{"n":79,"file":"79.jpg"},{"n":80,"file":"80.jpg"},{"n":81,"file":"81.jpg"},{"n":82,"file":"82.jpg"},{"n":83,"file":"83.jpg"}]},"bytes":994,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":20,"pageList":[{"n":64,"file":"64.jpg"},{"n":65,"file":"65.jpg"},{"n":66,"file":"66.jpg"},{"n":67,"file":"67.jpg"},{"n":68,"file":"68.jpg"},{"n":69,"file":"69.jpg"},{"n":70,"file":"70.jpg"},{"n":71,"file":"71.jpg"},{"n":72,"file":"72.jpg"},{"n":73,"file":"73.jpg"},{"n":74,"file":"74.jpg"},{"n":75,"file":"75.jpg"},{"n":76,"file":"76.jpg"},{"n":77,"file":"77.jpg"},{"n":78,"file":"78.jpg"},{"n":79,"file":"79.jpg"},{"n":80,"file":"80.jpg"},{"n":81,"file":"81.jpg"},{"n":82,"file":"82.jpg"},{"n":83,"file":"83.jpg"}]},{"id":"ar2-5-2","title":"القيادة أمانة وعدل","titleSource":"book-heading","unit":"الوحدة ٥ — فن التفاوض والقيادة","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":84,"pageEnd":99,"ref":"قسم من الكتاب","chunk":"sec-ar2-5-2","pages":[{"n":84,"file":"84.jpg"},{"n":85,"file":"85.jpg"},{"n":86,"file":"86.jpg"},{"n":87,"file":"87.jpg"},{"n":88,"file":"88.jpg"},{"n":89,"file":"89.jpg"},{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"},{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"}]},"bytes":860,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":16,"pageList":[{"n":84,"file":"84.jpg"},{"n":85,"file":"85.jpg"},{"n":86,"file":"86.jpg"},{"n":87,"file":"87.jpg"},{"n":88,"file":"88.jpg"},{"n":89,"file":"89.jpg"},{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"},{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"}]},{"id":"ar2-5-3","title":"دعوة إلى السلام (نص شعري)","titleSource":"book-heading","unit":"الوحدة ٥ — فن التفاوض والقيادة","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":100,"pageEnd":118,"ref":"قسم من الكتاب","chunk":"sec-ar2-5-3","pages":[{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"},{"n":104,"file":"104.jpg"},{"n":105,"file":"105.jpg"},{"n":106,"file":"106.jpg"},{"n":107,"file":"107.jpg"},{"n":108,"file":"108.jpg"},{"n":109,"file":"109.jpg"},{"n":110,"file":"110.jpg"},{"n":111,"file":"111.jpg"},{"n":112,"file":"112.jpg"},{"n":113,"file":"113.jpg"},{"n":114,"file":"114.jpg"},{"n":115,"file":"115.jpg"},{"n":116,"file":"116.jpg"},{"n":117,"file":"117.jpg"},{"n":118,"file":"118.jpg"}]},"bytes":985,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":19,"pageList":[{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"},{"n":104,"file":"104.jpg"},{"n":105,"file":"105.jpg"},{"n":106,"file":"106.jpg"},{"n":107,"file":"107.jpg"},{"n":108,"file":"108.jpg"},{"n":109,"file":"109.jpg"},{"n":110,"file":"110.jpg"},{"n":111,"file":"111.jpg"},{"n":112,"file":"112.jpg"},{"n":113,"file":"113.jpg"},{"n":114,"file":"114.jpg"},{"n":115,"file":"115.jpg"},{"n":116,"file":"116.jpg"},{"n":117,"file":"117.jpg"},{"n":118,"file":"118.jpg"}]},{"id":"ar2-6-1","title":"المُثقَّف في العصر الرَّقمي","titleSource":"book-heading","unit":"الوحدة ٦ — الثقافة أسلوب حياة","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":120,"pageEnd":138,"ref":"قسم من الكتاب","chunk":"sec-ar2-6-1","pages":[{"n":120,"file":"120.jpg"},{"n":121,"file":"121.jpg"},{"n":122,"file":"122.jpg"},{"n":123,"file":"123.jpg"},{"n":124,"file":"124.jpg"},{"n":125,"file":"125.jpg"},{"n":126,"file":"126.jpg"},{"n":127,"file":"127.jpg"},{"n":128,"file":"128.jpg"},{"n":129,"file":"129.jpg"},{"n":130,"file":"130.jpg"},{"n":131,"file":"131.jpg"},{"n":132,"file":"132.jpg"},{"n":133,"file":"133.jpg"},{"n":134,"file":"134.jpg"},{"n":135,"file":"135.jpg"},{"n":136,"file":"136.jpg"},{"n":137,"file":"137.jpg"},{"n":138,"file":"138.jpg"}]},"bytes":990,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":19,"pageList":[{"n":120,"file":"120.jpg"},{"n":121,"file":"121.jpg"},{"n":122,"file":"122.jpg"},{"n":123,"file":"123.jpg"},{"n":124,"file":"124.jpg"},{"n":125,"file":"125.jpg"},{"n":126,"file":"126.jpg"},{"n":127,"file":"127.jpg"},{"n":128,"file":"128.jpg"},{"n":129,"file":"129.jpg"},{"n":130,"file":"130.jpg"},{"n":131,"file":"131.jpg"},{"n":132,"file":"132.jpg"},{"n":133,"file":"133.jpg"},{"n":134,"file":"134.jpg"},{"n":135,"file":"135.jpg"},{"n":136,"file":"136.jpg"},{"n":137,"file":"137.jpg"},{"n":138,"file":"138.jpg"}]},{"id":"ar2-6-2","title":"الثقافة أداة الحِلْية","titleSource":"book-heading","unit":"الوحدة ٦ — الثقافة أسلوب حياة","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":139,"pageEnd":156,"ref":"قسم من الكتاب","chunk":"sec-ar2-6-2","pages":[{"n":139,"file":"139.jpg"},{"n":140,"file":"140.jpg"},{"n":141,"file":"141.jpg"},{"n":142,"file":"142.jpg"},{"n":143,"file":"143.jpg"},{"n":144,"file":"144.jpg"},{"n":145,"file":"145.jpg"},{"n":146,"file":"146.jpg"},{"n":147,"file":"147.jpg"},{"n":148,"file":"148.jpg"},{"n":149,"file":"149.jpg"},{"n":150,"file":"150.jpg"},{"n":151,"file":"151.jpg"},{"n":152,"file":"152.jpg"},{"n":153,"file":"153.jpg"},{"n":154,"file":"154.jpg"},{"n":155,"file":"155.jpg"},{"n":156,"file":"156.jpg"}]},"bytes":952,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":18,"pageList":[{"n":139,"file":"139.jpg"},{"n":140,"file":"140.jpg"},{"n":141,"file":"141.jpg"},{"n":142,"file":"142.jpg"},{"n":143,"file":"143.jpg"},{"n":144,"file":"144.jpg"},{"n":145,"file":"145.jpg"},{"n":146,"file":"146.jpg"},{"n":147,"file":"147.jpg"},{"n":148,"file":"148.jpg"},{"n":149,"file":"149.jpg"},{"n":150,"file":"150.jpg"},{"n":151,"file":"151.jpg"},{"n":152,"file":"152.jpg"},{"n":153,"file":"153.jpg"},{"n":154,"file":"154.jpg"},{"n":155,"file":"155.jpg"},{"n":156,"file":"156.jpg"}]},{"id":"ar2-6-3","title":"غُربة وحَنين (نص شعري)","titleSource":"book-heading","unit":"الوحدة ٦ — الثقافة أسلوب حياة","term":2,"quiz":0,"audioSteps":0,"source":{"book":"اللغة العربية — كتاب الطالب — الجزء الثاني","page":157,"pageEnd":174,"ref":"قسم من الكتاب","chunk":"sec-ar2-6-3","pages":[{"n":157,"file":"157.jpg"},{"n":158,"file":"158.jpg"},{"n":159,"file":"159.jpg"},{"n":160,"file":"160.jpg"},{"n":161,"file":"161.jpg"},{"n":162,"file":"162.jpg"},{"n":163,"file":"163.jpg"},{"n":164,"file":"164.jpg"},{"n":165,"file":"165.jpg"},{"n":166,"file":"166.jpg"},{"n":167,"file":"167.jpg"},{"n":168,"file":"168.jpg"},{"n":169,"file":"169.jpg"},{"n":170,"file":"170.jpg"},{"n":171,"file":"171.jpg"},{"n":172,"file":"172.jpg"},{"n":173,"file":"173.jpg"},{"n":174,"file":"174.jpg"}]},"bytes":951,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":18,"pageList":[{"n":157,"file":"157.jpg"},{"n":158,"file":"158.jpg"},{"n":159,"file":"159.jpg"},{"n":160,"file":"160.jpg"},{"n":161,"file":"161.jpg"},{"n":162,"file":"162.jpg"},{"n":163,"file":"163.jpg"},{"n":164,"file":"164.jpg"},{"n":165,"file":"165.jpg"},{"n":166,"file":"166.jpg"},{"n":167,"file":"167.jpg"},{"n":168,"file":"168.jpg"},{"n":169,"file":"169.jpg"},{"n":170,"file":"170.jpg"},{"n":171,"file":"171.jpg"},{"n":172,"file":"172.jpg"},{"n":173,"file":"173.jpg"},{"n":174,"file":"174.jpg"}]},{"id":"story-1-1","title":"حكايات الغريب — جمال الغيطاني","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":6,"pageEnd":18,"ref":"قسم من الكتاب","chunk":"sec-story-1-1","pages":[{"n":6,"file":"6.jpg"},{"n":7,"file":"7.jpg"},{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"}]},"bytes":774,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":13,"pageList":[{"n":6,"file":"6.jpg"},{"n":7,"file":"7.jpg"},{"n":8,"file":"8.jpg"},{"n":9,"file":"9.jpg"},{"n":10,"file":"10.jpg"},{"n":11,"file":"11.jpg"},{"n":12,"file":"12.jpg"},{"n":13,"file":"13.jpg"},{"n":14,"file":"14.jpg"},{"n":15,"file":"15.jpg"},{"n":16,"file":"16.jpg"},{"n":17,"file":"17.jpg"},{"n":18,"file":"18.jpg"}]},{"id":"story-2-1","title":"عودة الروح — توفيق الحكيم","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":19,"pageEnd":29,"ref":"قسم من الكتاب","chunk":"sec-story-2-1","pages":[{"n":19,"file":"19.jpg"},{"n":20,"file":"20.jpg"},{"n":21,"file":"21.jpg"},{"n":22,"file":"22.jpg"},{"n":23,"file":"23.jpg"},{"n":24,"file":"24.jpg"},{"n":25,"file":"25.jpg"},{"n":26,"file":"26.jpg"},{"n":27,"file":"27.jpg"},{"n":28,"file":"28.jpg"},{"n":29,"file":"29.jpg"}]},"bytes":725,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":11,"pageList":[{"n":19,"file":"19.jpg"},{"n":20,"file":"20.jpg"},{"n":21,"file":"21.jpg"},{"n":22,"file":"22.jpg"},{"n":23,"file":"23.jpg"},{"n":24,"file":"24.jpg"},{"n":25,"file":"25.jpg"},{"n":26,"file":"26.jpg"},{"n":27,"file":"27.jpg"},{"n":28,"file":"28.jpg"},{"n":29,"file":"29.jpg"}]},{"id":"story-3-1","title":"كفاح طيبة — نجيب محفوظ","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":30,"pageEnd":45,"ref":"قسم من الكتاب","chunk":"sec-story-3-1","pages":[{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"},{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"}]},"bytes":844,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":16,"pageList":[{"n":30,"file":"30.jpg"},{"n":31,"file":"31.jpg"},{"n":32,"file":"32.jpg"},{"n":33,"file":"33.jpg"},{"n":34,"file":"34.jpg"},{"n":35,"file":"35.jpg"},{"n":36,"file":"36.jpg"},{"n":37,"file":"37.jpg"},{"n":38,"file":"38.jpg"},{"n":39,"file":"39.jpg"},{"n":40,"file":"40.jpg"},{"n":41,"file":"41.jpg"},{"n":42,"file":"42.jpg"},{"n":43,"file":"43.jpg"},{"n":44,"file":"44.jpg"},{"n":45,"file":"45.jpg"}]},{"id":"story-4-1","title":"الأرض","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":46,"pageEnd":55,"ref":"قسم من الكتاب","chunk":"sec-story-4-1","pages":[{"n":46,"file":"46.jpg"},{"n":47,"file":"47.jpg"},{"n":48,"file":"48.jpg"},{"n":49,"file":"49.jpg"},{"n":50,"file":"50.jpg"},{"n":51,"file":"51.jpg"},{"n":52,"file":"52.jpg"},{"n":53,"file":"53.jpg"},{"n":54,"file":"54.jpg"},{"n":55,"file":"55.jpg"}]},"bytes":663,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":10,"pageList":[{"n":46,"file":"46.jpg"},{"n":47,"file":"47.jpg"},{"n":48,"file":"48.jpg"},{"n":49,"file":"49.jpg"},{"n":50,"file":"50.jpg"},{"n":51,"file":"51.jpg"},{"n":52,"file":"52.jpg"},{"n":53,"file":"53.jpg"},{"n":54,"file":"54.jpg"},{"n":55,"file":"55.jpg"}]},{"id":"story-5-1","title":"شمس وليل — محمود تيمور","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":56,"pageEnd":71,"ref":"قسم من الكتاب","chunk":"sec-story-5-1","pages":[{"n":56,"file":"56.jpg"},{"n":57,"file":"57.jpg"},{"n":58,"file":"58.jpg"},{"n":59,"file":"59.jpg"},{"n":60,"file":"60.jpg"},{"n":61,"file":"61.jpg"},{"n":62,"file":"62.jpg"},{"n":63,"file":"63.jpg"},{"n":64,"file":"64.jpg"},{"n":65,"file":"65.jpg"},{"n":66,"file":"66.jpg"},{"n":67,"file":"67.jpg"},{"n":68,"file":"68.jpg"},{"n":69,"file":"69.jpg"},{"n":70,"file":"70.jpg"},{"n":71,"file":"71.jpg"}]},"bytes":844,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":16,"pageList":[{"n":56,"file":"56.jpg"},{"n":57,"file":"57.jpg"},{"n":58,"file":"58.jpg"},{"n":59,"file":"59.jpg"},{"n":60,"file":"60.jpg"},{"n":61,"file":"61.jpg"},{"n":62,"file":"62.jpg"},{"n":63,"file":"63.jpg"},{"n":64,"file":"64.jpg"},{"n":65,"file":"65.jpg"},{"n":66,"file":"66.jpg"},{"n":67,"file":"67.jpg"},{"n":68,"file":"68.jpg"},{"n":69,"file":"69.jpg"},{"n":70,"file":"70.jpg"},{"n":71,"file":"71.jpg"}]},{"id":"story-6-1","title":"العبرات — مصطفى لطفي المنفلوطي","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":72,"pageEnd":81,"ref":"قسم من الكتاب","chunk":"sec-story-6-1","pages":[{"n":72,"file":"72.jpg"},{"n":73,"file":"73.jpg"},{"n":74,"file":"74.jpg"},{"n":75,"file":"75.jpg"},{"n":76,"file":"76.jpg"},{"n":77,"file":"77.jpg"},{"n":78,"file":"78.jpg"},{"n":79,"file":"79.jpg"},{"n":80,"file":"80.jpg"},{"n":81,"file":"81.jpg"}]},"bytes":710,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":10,"pageList":[{"n":72,"file":"72.jpg"},{"n":73,"file":"73.jpg"},{"n":74,"file":"74.jpg"},{"n":75,"file":"75.jpg"},{"n":76,"file":"76.jpg"},{"n":77,"file":"77.jpg"},{"n":78,"file":"78.jpg"},{"n":79,"file":"79.jpg"},{"n":80,"file":"80.jpg"},{"n":81,"file":"81.jpg"}]},{"id":"story-7-1","title":"وإسلاماه — علي أحمد باكثير","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":82,"pageEnd":93,"ref":"قسم من الكتاب","chunk":"sec-story-7-1","pages":[{"n":82,"file":"82.jpg"},{"n":83,"file":"83.jpg"},{"n":84,"file":"84.jpg"},{"n":85,"file":"85.jpg"},{"n":86,"file":"86.jpg"},{"n":87,"file":"87.jpg"},{"n":88,"file":"88.jpg"},{"n":89,"file":"89.jpg"},{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"}]},"bytes":752,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":12,"pageList":[{"n":82,"file":"82.jpg"},{"n":83,"file":"83.jpg"},{"n":84,"file":"84.jpg"},{"n":85,"file":"85.jpg"},{"n":86,"file":"86.jpg"},{"n":87,"file":"87.jpg"},{"n":88,"file":"88.jpg"},{"n":89,"file":"89.jpg"},{"n":90,"file":"90.jpg"},{"n":91,"file":"91.jpg"},{"n":92,"file":"92.jpg"},{"n":93,"file":"93.jpg"}]},{"id":"story-8-1","title":"عبقرية عمر — عباس محمود العقاد","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":94,"pageEnd":103,"ref":"قسم من الكتاب","chunk":"sec-story-8-1","pages":[{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"},{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"}]},"bytes":718,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":10,"pageList":[{"n":94,"file":"94.jpg"},{"n":95,"file":"95.jpg"},{"n":96,"file":"96.jpg"},{"n":97,"file":"97.jpg"},{"n":98,"file":"98.jpg"},{"n":99,"file":"99.jpg"},{"n":100,"file":"100.jpg"},{"n":101,"file":"101.jpg"},{"n":102,"file":"102.jpg"},{"n":103,"file":"103.jpg"}]},{"id":"story-9-1","title":"رجل تحت الصفر — د. مصطفى محمود","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":104,"pageEnd":113,"ref":"قسم من الكتاب","chunk":"sec-story-9-1","pages":[{"n":104,"file":"104.jpg"},{"n":105,"file":"105.jpg"},{"n":106,"file":"106.jpg"},{"n":107,"file":"107.jpg"},{"n":108,"file":"108.jpg"},{"n":109,"file":"109.jpg"},{"n":110,"file":"110.jpg"},{"n":111,"file":"111.jpg"},{"n":112,"file":"112.jpg"},{"n":113,"file":"113.jpg"}]},"bytes":729,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":10,"pageList":[{"n":104,"file":"104.jpg"},{"n":105,"file":"105.jpg"},{"n":106,"file":"106.jpg"},{"n":107,"file":"107.jpg"},{"n":108,"file":"108.jpg"},{"n":109,"file":"109.jpg"},{"n":110,"file":"110.jpg"},{"n":111,"file":"111.jpg"},{"n":112,"file":"112.jpg"},{"n":113,"file":"113.jpg"}]},{"id":"story-10-1","title":"صح النوم","titleSource":"book-heading","unit":"الأعمال الأدبية","term":1,"quiz":0,"audioSteps":0,"source":{"book":"من روائع الأدب العربي — البكالوريا المصرية","page":114,"pageEnd":126,"ref":"قسم من الكتاب","chunk":"sec-story-10-1","pages":[{"n":114,"file":"114.jpg"},{"n":115,"file":"115.jpg"},{"n":116,"file":"116.jpg"},{"n":117,"file":"117.jpg"},{"n":118,"file":"118.jpg"},{"n":119,"file":"119.jpg"},{"n":120,"file":"120.jpg"},{"n":121,"file":"121.jpg"},{"n":122,"file":"122.jpg"},{"n":123,"file":"123.jpg"},{"n":124,"file":"124.jpg"},{"n":125,"file":"125.jpg"},{"n":126,"file":"126.jpg"}]},"bytes":773,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":13,"pageList":[{"n":114,"file":"114.jpg"},{"n":115,"file":"115.jpg"},{"n":116,"file":"116.jpg"},{"n":117,"file":"117.jpg"},{"n":118,"file":"118.jpg"},{"n":119,"file":"119.jpg"},{"n":120,"file":"120.jpg"},{"n":121,"file":"121.jpg"},{"n":122,"file":"122.jpg"},{"n":123,"file":"123.jpg"},{"n":124,"file":"124.jpg"},{"n":125,"file":"125.jpg"},{"n":126,"file":"126.jpg"}]}]}
+{
+ "code": "arabic",
+ "idPrefix": "story",
+ "name": "اللغة العربية",
+ "lessons": [
+  {
+   "id": "ar-grammar",
+   "title": "المبتدأ والخبر",
+   "titleSource": "lesson",
+   "unit": "النحو",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-ar-grammar",
+    "quality": "book-ref"
+   },
+   "bytes": 32084,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "ar-rhetoric",
+   "title": "البلاغة: التشبيه والاستعارة",
+   "titleSource": "lesson",
+   "unit": "البلاغة",
+   "term": 1,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-ar-rhetoric",
+    "quality": "book-ref"
+   },
+   "bytes": 32781,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "ar1-1-1",
+   "title": "العلم بين القانون والضمير",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ١ — العلم والضمير",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 815,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-1-2",
+   "title": "الخلق جوهر الفضيلة",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ١ — العلم والضمير",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 738,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-1-3",
+   "title": "العلم نور (نص شعري)",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ١ — العلم والضمير",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 714,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-2-1",
+   "title": "التقنية وصناعة الرأي العام",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٢ — سلطان الكلمة الرقمية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 803,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-2-2",
+   "title": "بين الذَّوق والعقل",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٢ — سلطان الكلمة الرقمية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 795,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-2-3",
+   "title": "أثر الكلمة وحفظ اللسان (نص شعري)",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٢ — سلطان الكلمة الرقمية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 770,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-3-1",
+   "title": "حقوق الإنسان بين العالمية والخصوصية",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٣ — الإنسان وكرامته",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 870,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-3-2",
+   "title": "الحرية الفكرية",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٣ — الإنسان وكرامته",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 876,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar1-3-3",
+   "title": "يا أخي الإنسان (نص شعري)",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٣ — الإنسان وكرامته",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الأول",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 913,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-4-1",
+   "title": "المرأة وبناء الدولة الحديثة",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٤ — بناء الوعي",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 915,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-4-2",
+   "title": "مِصر الحقيقة والمرأة المصرية",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٤ — بناء الوعي",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 771,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-4-3",
+   "title": "أهواك يا وطني (نص شعري)",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٤ — بناء الوعي",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 791,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-5-1",
+   "title": "التفاوض… إستراتيجية القيادة الواعية",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٥ — فن التفاوض والقيادة",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 887,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-5-2",
+   "title": "القيادة أمانة وعدل",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٥ — فن التفاوض والقيادة",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 770,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-5-3",
+   "title": "دعوة إلى السلام (نص شعري)",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٥ — فن التفاوض والقيادة",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 892,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-6-1",
+   "title": "المُثقَّف في العصر الرَّقمي",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٦ — الثقافة أسلوب حياة",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 893,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-6-2",
+   "title": "الثقافة أداة الحِلْية",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٦ — الثقافة أسلوب حياة",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 860,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "ar2-6-3",
+   "title": "غُربة وحَنين (نص شعري)",
+   "titleSource": "book-heading",
+   "unit": "الوحدة ٦ — الثقافة أسلوب حياة",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة العربية — كتاب الطالب — الجزء الثاني",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 861,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-1-1",
+   "title": "حكايات الغريب — جمال الغيطاني",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 686,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-10-1",
+   "title": "صح النوم",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 704,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-2-1",
+   "title": "عودة الروح — توفيق الحكيم",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 641,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-3-1",
+   "title": "كفاح طيبة — نجيب محفوظ",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 763,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-4-1",
+   "title": "الأرض",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 596,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-5-1",
+   "title": "شمس وليل — محمود تيمور",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 763,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-6-1",
+   "title": "العبرات — مصطفى لطفي المنفلوطي",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 621,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-7-1",
+   "title": "وإسلاماه — علي أحمد باكثير",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 667,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-8-1",
+   "title": "عبقرية عمر — عباس محمود العقاد",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 630,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "story-9-1",
+   "title": "رجل تحت الصفر — د. مصطفى محمود",
+   "titleSource": "book-heading",
+   "unit": "الأعمال الأدبية",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "من روائع الأدب العربي — البكالوريا المصرية",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 643,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  }
+ ]
+}

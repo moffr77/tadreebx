@@ -1,1 +1,257 @@
-{"code":"english","idPrefix":"eng1","name":"اللغة الإنجليزية","lessons":[{"id":"en-passive","title":"المبني للمجهول","titleSource":"lesson","unit":"القواعد","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-en-passive","quality":"book-ref"},"bytes":29400,"mode":"text","textMode":"text","textRatio":0,"pages":0},{"id":"en-perfect","title":"المضارع التام","titleSource":"lesson","unit":"القواعد","term":2,"quiz":10,"audioSteps":16,"source":{"book":"","ref":"","chunk":"ch-en-perfect","quality":"book-ref"},"bytes":29124,"mode":"text","textMode":"text","textRatio":0,"pages":0},{"id":"eng1-1-1","title":"Concept 1 — Well-being","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج١","page":12,"pageEnd":38,"ref":"قسم من الكتاب","chunk":"sec-eng1-1-1","pages":[{"n":12,"file":"12.webp"},{"n":13,"file":"13.webp"},{"n":14,"file":"14.webp"},{"n":15,"file":"15.webp"},{"n":16,"file":"16.webp"},{"n":17,"file":"17.webp"},{"n":18,"file":"18.webp"},{"n":19,"file":"19.webp"},{"n":20,"file":"20.webp"},{"n":21,"file":"21.webp"},{"n":22,"file":"22.webp"},{"n":23,"file":"23.webp"},{"n":24,"file":"24.webp"},{"n":25,"file":"25.webp"},{"n":26,"file":"26.webp"},{"n":27,"file":"27.webp"},{"n":28,"file":"28.webp"},{"n":29,"file":"29.webp"},{"n":30,"file":"30.webp"},{"n":31,"file":"31.webp"},{"n":32,"file":"32.webp"},{"n":33,"file":"33.webp"},{"n":34,"file":"34.webp"},{"n":35,"file":"35.webp"},{"n":36,"file":"36.webp"},{"n":37,"file":"37.webp"},{"n":38,"file":"38.webp"}]},"bytes":1093,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":27,"pageList":[{"n":12,"file":"12.webp"},{"n":13,"file":"13.webp"},{"n":14,"file":"14.webp"},{"n":15,"file":"15.webp"},{"n":16,"file":"16.webp"},{"n":17,"file":"17.webp"},{"n":18,"file":"18.webp"},{"n":19,"file":"19.webp"},{"n":20,"file":"20.webp"},{"n":21,"file":"21.webp"},{"n":22,"file":"22.webp"},{"n":23,"file":"23.webp"},{"n":24,"file":"24.webp"},{"n":25,"file":"25.webp"},{"n":26,"file":"26.webp"},{"n":27,"file":"27.webp"},{"n":28,"file":"28.webp"},{"n":29,"file":"29.webp"},{"n":30,"file":"30.webp"},{"n":31,"file":"31.webp"},{"n":32,"file":"32.webp"},{"n":33,"file":"33.webp"},{"n":34,"file":"34.webp"},{"n":35,"file":"35.webp"},{"n":36,"file":"36.webp"},{"n":37,"file":"37.webp"},{"n":38,"file":"38.webp"}]},{"id":"eng1-1-2","title":"Concept 2 — Experiences","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج١","page":39,"pageEnd":73,"ref":"قسم من الكتاب","chunk":"sec-eng1-1-2","pages":[{"n":39,"file":"39.webp"},{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"},{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"},{"n":48,"file":"48.webp"},{"n":49,"file":"49.webp"},{"n":50,"file":"50.webp"},{"n":51,"file":"51.webp"},{"n":52,"file":"52.webp"},{"n":53,"file":"53.webp"},{"n":54,"file":"54.webp"},{"n":55,"file":"55.webp"},{"n":56,"file":"56.webp"},{"n":57,"file":"57.webp"},{"n":58,"file":"58.webp"},{"n":59,"file":"59.webp"},{"n":60,"file":"60.webp"},{"n":61,"file":"61.webp"},{"n":62,"file":"62.webp"},{"n":63,"file":"63.webp"},{"n":64,"file":"64.webp"},{"n":65,"file":"65.webp"},{"n":66,"file":"66.webp"},{"n":67,"file":"67.webp"},{"n":68,"file":"68.webp"},{"n":69,"file":"69.webp"},{"n":70,"file":"70.webp"},{"n":71,"file":"71.webp"},{"n":72,"file":"72.webp"},{"n":73,"file":"73.webp"}]},"bytes":1302,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":35,"pageList":[{"n":39,"file":"39.webp"},{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"},{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"},{"n":48,"file":"48.webp"},{"n":49,"file":"49.webp"},{"n":50,"file":"50.webp"},{"n":51,"file":"51.webp"},{"n":52,"file":"52.webp"},{"n":53,"file":"53.webp"},{"n":54,"file":"54.webp"},{"n":55,"file":"55.webp"},{"n":56,"file":"56.webp"},{"n":57,"file":"57.webp"},{"n":58,"file":"58.webp"},{"n":59,"file":"59.webp"},{"n":60,"file":"60.webp"},{"n":61,"file":"61.webp"},{"n":62,"file":"62.webp"},{"n":63,"file":"63.webp"},{"n":64,"file":"64.webp"},{"n":65,"file":"65.webp"},{"n":66,"file":"66.webp"},{"n":67,"file":"67.webp"},{"n":68,"file":"68.webp"},{"n":69,"file":"69.webp"},{"n":70,"file":"70.webp"},{"n":71,"file":"71.webp"},{"n":72,"file":"72.webp"},{"n":73,"file":"73.webp"}]},{"id":"eng1-1-3","title":"Concept 3 — Identity","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج١","page":74,"pageEnd":101,"ref":"قسم من الكتاب","chunk":"sec-eng1-1-3","pages":[{"n":74,"file":"74.webp"},{"n":75,"file":"75.webp"},{"n":76,"file":"76.webp"},{"n":77,"file":"77.webp"},{"n":78,"file":"78.webp"},{"n":79,"file":"79.webp"},{"n":80,"file":"80.webp"},{"n":81,"file":"81.webp"},{"n":82,"file":"82.webp"},{"n":83,"file":"83.webp"},{"n":84,"file":"84.webp"},{"n":85,"file":"85.webp"},{"n":86,"file":"86.webp"},{"n":87,"file":"87.webp"},{"n":88,"file":"88.webp"}]},"bytes":780,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":15,"pageList":[{"n":74,"file":"74.webp"},{"n":75,"file":"75.webp"},{"n":76,"file":"76.webp"},{"n":77,"file":"77.webp"},{"n":78,"file":"78.webp"},{"n":79,"file":"79.webp"},{"n":80,"file":"80.webp"},{"n":81,"file":"81.webp"},{"n":82,"file":"82.webp"},{"n":83,"file":"83.webp"},{"n":84,"file":"84.webp"},{"n":85,"file":"85.webp"},{"n":86,"file":"86.webp"},{"n":87,"file":"87.webp"},{"n":88,"file":"88.webp"}]},{"id":"eng1-1-4","title":"Concept 4 — Consumption and Choice","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج١","page":102,"pageEnd":139,"ref":"قسم من الكتاب","chunk":"sec-eng1-1-4","pages":[{"n":102,"file":"102.webp"},{"n":103,"file":"103.webp"},{"n":104,"file":"104.webp"},{"n":105,"file":"105.webp"},{"n":106,"file":"106.webp"},{"n":107,"file":"107.webp"},{"n":108,"file":"108.webp"},{"n":109,"file":"109.webp"},{"n":110,"file":"110.webp"},{"n":111,"file":"111.webp"},{"n":112,"file":"112.webp"},{"n":113,"file":"113.webp"},{"n":114,"file":"114.webp"},{"n":115,"file":"115.webp"},{"n":116,"file":"116.webp"},{"n":117,"file":"117.webp"},{"n":118,"file":"118.webp"},{"n":119,"file":"119.webp"},{"n":120,"file":"120.webp"},{"n":121,"file":"121.webp"},{"n":122,"file":"122.webp"},{"n":123,"file":"123.webp"},{"n":124,"file":"124.webp"},{"n":125,"file":"125.webp"},{"n":126,"file":"126.webp"},{"n":127,"file":"127.webp"},{"n":128,"file":"128.webp"},{"n":129,"file":"129.webp"},{"n":130,"file":"130.webp"},{"n":131,"file":"131.webp"},{"n":132,"file":"132.webp"},{"n":133,"file":"133.webp"},{"n":134,"file":"134.webp"},{"n":135,"file":"135.webp"},{"n":136,"file":"136.webp"},{"n":137,"file":"137.webp"},{"n":138,"file":"138.webp"},{"n":139,"file":"139.webp"}]},"bytes":1469,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":38,"pageList":[{"n":102,"file":"102.webp"},{"n":103,"file":"103.webp"},{"n":104,"file":"104.webp"},{"n":105,"file":"105.webp"},{"n":106,"file":"106.webp"},{"n":107,"file":"107.webp"},{"n":108,"file":"108.webp"},{"n":109,"file":"109.webp"},{"n":110,"file":"110.webp"},{"n":111,"file":"111.webp"},{"n":112,"file":"112.webp"},{"n":113,"file":"113.webp"},{"n":114,"file":"114.webp"},{"n":115,"file":"115.webp"},{"n":116,"file":"116.webp"},{"n":117,"file":"117.webp"},{"n":118,"file":"118.webp"},{"n":119,"file":"119.webp"},{"n":120,"file":"120.webp"},{"n":121,"file":"121.webp"},{"n":122,"file":"122.webp"},{"n":123,"file":"123.webp"},{"n":124,"file":"124.webp"},{"n":125,"file":"125.webp"},{"n":126,"file":"126.webp"},{"n":127,"file":"127.webp"},{"n":128,"file":"128.webp"},{"n":129,"file":"129.webp"},{"n":130,"file":"130.webp"},{"n":131,"file":"131.webp"},{"n":132,"file":"132.webp"},{"n":133,"file":"133.webp"},{"n":134,"file":"134.webp"},{"n":135,"file":"135.webp"},{"n":136,"file":"136.webp"},{"n":137,"file":"137.webp"},{"n":138,"file":"138.webp"},{"n":139,"file":"139.webp"}]},{"id":"eng1-1-5","title":"Concept 5 — Sharing the Planet","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج١","page":140,"pageEnd":170,"ref":"قسم من الكتاب","chunk":"sec-eng1-1-5","pages":[{"n":140,"file":"140.webp"},{"n":141,"file":"141.webp"},{"n":142,"file":"142.webp"},{"n":143,"file":"143.webp"},{"n":144,"file":"144.webp"},{"n":145,"file":"145.webp"},{"n":146,"file":"146.webp"},{"n":147,"file":"147.webp"},{"n":148,"file":"148.webp"},{"n":149,"file":"149.webp"},{"n":150,"file":"150.webp"},{"n":151,"file":"151.webp"},{"n":152,"file":"152.webp"},{"n":153,"file":"153.webp"},{"n":154,"file":"154.webp"},{"n":155,"file":"155.webp"},{"n":156,"file":"156.webp"},{"n":157,"file":"157.webp"},{"n":158,"file":"158.webp"},{"n":159,"file":"159.webp"},{"n":160,"file":"160.webp"},{"n":161,"file":"161.webp"},{"n":162,"file":"162.webp"},{"n":163,"file":"163.webp"},{"n":164,"file":"164.webp"},{"n":165,"file":"165.webp"},{"n":166,"file":"166.webp"},{"n":167,"file":"167.webp"},{"n":168,"file":"168.webp"},{"n":169,"file":"169.webp"}]},"bytes":1241,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":30,"pageList":[{"n":140,"file":"140.webp"},{"n":141,"file":"141.webp"},{"n":142,"file":"142.webp"},{"n":143,"file":"143.webp"},{"n":144,"file":"144.webp"},{"n":145,"file":"145.webp"},{"n":146,"file":"146.webp"},{"n":147,"file":"147.webp"},{"n":148,"file":"148.webp"},{"n":149,"file":"149.webp"},{"n":150,"file":"150.webp"},{"n":151,"file":"151.webp"},{"n":152,"file":"152.webp"},{"n":153,"file":"153.webp"},{"n":154,"file":"154.webp"},{"n":155,"file":"155.webp"},{"n":156,"file":"156.webp"},{"n":157,"file":"157.webp"},{"n":158,"file":"158.webp"},{"n":159,"file":"159.webp"},{"n":160,"file":"160.webp"},{"n":161,"file":"161.webp"},{"n":162,"file":"162.webp"},{"n":163,"file":"163.webp"},{"n":164,"file":"164.webp"},{"n":165,"file":"165.webp"},{"n":166,"file":"166.webp"},{"n":167,"file":"167.webp"},{"n":168,"file":"168.webp"},{"n":169,"file":"169.webp"}]},{"id":"eng2-1-1","title":"Concept 6 — A World for All","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج٢","page":6,"pageEnd":39,"ref":"قسم من الكتاب","chunk":"sec-eng2-1-1","pages":[{"n":6,"file":"6.webp"},{"n":7,"file":"7.webp"},{"n":8,"file":"8.webp"},{"n":9,"file":"9.webp"},{"n":10,"file":"10.webp"},{"n":11,"file":"11.webp"},{"n":12,"file":"12.webp"},{"n":13,"file":"13.webp"},{"n":14,"file":"14.webp"},{"n":15,"file":"15.webp"},{"n":16,"file":"16.webp"},{"n":17,"file":"17.webp"},{"n":18,"file":"18.webp"},{"n":19,"file":"19.webp"},{"n":20,"file":"20.webp"},{"n":21,"file":"21.webp"},{"n":22,"file":"22.webp"},{"n":23,"file":"23.webp"},{"n":24,"file":"24.webp"},{"n":25,"file":"25.webp"},{"n":26,"file":"26.webp"},{"n":27,"file":"27.webp"},{"n":28,"file":"28.webp"},{"n":29,"file":"29.webp"},{"n":30,"file":"30.webp"},{"n":31,"file":"31.webp"},{"n":32,"file":"32.webp"},{"n":33,"file":"33.webp"},{"n":34,"file":"34.webp"},{"n":35,"file":"35.webp"},{"n":36,"file":"36.webp"},{"n":37,"file":"37.webp"},{"n":38,"file":"38.webp"},{"n":39,"file":"39.webp"}]},"bytes":1271,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":34,"pageList":[{"n":6,"file":"6.webp"},{"n":7,"file":"7.webp"},{"n":8,"file":"8.webp"},{"n":9,"file":"9.webp"},{"n":10,"file":"10.webp"},{"n":11,"file":"11.webp"},{"n":12,"file":"12.webp"},{"n":13,"file":"13.webp"},{"n":14,"file":"14.webp"},{"n":15,"file":"15.webp"},{"n":16,"file":"16.webp"},{"n":17,"file":"17.webp"},{"n":18,"file":"18.webp"},{"n":19,"file":"19.webp"},{"n":20,"file":"20.webp"},{"n":21,"file":"21.webp"},{"n":22,"file":"22.webp"},{"n":23,"file":"23.webp"},{"n":24,"file":"24.webp"},{"n":25,"file":"25.webp"},{"n":26,"file":"26.webp"},{"n":27,"file":"27.webp"},{"n":28,"file":"28.webp"},{"n":29,"file":"29.webp"},{"n":30,"file":"30.webp"},{"n":31,"file":"31.webp"},{"n":32,"file":"32.webp"},{"n":33,"file":"33.webp"},{"n":34,"file":"34.webp"},{"n":35,"file":"35.webp"},{"n":36,"file":"36.webp"},{"n":37,"file":"37.webp"},{"n":38,"file":"38.webp"},{"n":39,"file":"39.webp"}]},{"id":"eng2-1-2","title":"Concept 7 — Passion & Purpose","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج٢","page":40,"pageEnd":65,"ref":"قسم من الكتاب","chunk":"sec-eng2-1-2","pages":[{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"},{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"},{"n":48,"file":"48.webp"},{"n":49,"file":"49.webp"},{"n":50,"file":"50.webp"},{"n":51,"file":"51.webp"},{"n":52,"file":"52.webp"},{"n":53,"file":"53.webp"},{"n":54,"file":"54.webp"},{"n":55,"file":"55.webp"},{"n":56,"file":"56.webp"},{"n":57,"file":"57.webp"},{"n":58,"file":"58.webp"},{"n":59,"file":"59.webp"},{"n":60,"file":"60.webp"},{"n":61,"file":"61.webp"},{"n":62,"file":"62.webp"},{"n":63,"file":"63.webp"},{"n":64,"file":"64.webp"},{"n":65,"file":"65.webp"}]},"bytes":1074,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":26,"pageList":[{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"},{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"},{"n":48,"file":"48.webp"},{"n":49,"file":"49.webp"},{"n":50,"file":"50.webp"},{"n":51,"file":"51.webp"},{"n":52,"file":"52.webp"},{"n":53,"file":"53.webp"},{"n":54,"file":"54.webp"},{"n":55,"file":"55.webp"},{"n":56,"file":"56.webp"},{"n":57,"file":"57.webp"},{"n":58,"file":"58.webp"},{"n":59,"file":"59.webp"},{"n":60,"file":"60.webp"},{"n":61,"file":"61.webp"},{"n":62,"file":"62.webp"},{"n":63,"file":"63.webp"},{"n":64,"file":"64.webp"},{"n":65,"file":"65.webp"}]},{"id":"eng2-1-3","title":"Concept 8 — Identity Across Time","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج٢","page":66,"pageEnd":100,"ref":"قسم من الكتاب","chunk":"sec-eng2-1-3","pages":[{"n":66,"file":"66.webp"},{"n":67,"file":"67.webp"},{"n":68,"file":"68.webp"},{"n":69,"file":"69.webp"},{"n":70,"file":"70.webp"},{"n":71,"file":"71.webp"},{"n":72,"file":"72.webp"},{"n":73,"file":"73.webp"},{"n":74,"file":"74.webp"},{"n":75,"file":"75.webp"},{"n":76,"file":"76.webp"},{"n":77,"file":"77.webp"},{"n":78,"file":"78.webp"},{"n":79,"file":"79.webp"},{"n":80,"file":"80.webp"},{"n":81,"file":"81.webp"},{"n":82,"file":"82.webp"},{"n":83,"file":"83.webp"}]},"bytes":870,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":18,"pageList":[{"n":66,"file":"66.webp"},{"n":67,"file":"67.webp"},{"n":68,"file":"68.webp"},{"n":69,"file":"69.webp"},{"n":70,"file":"70.webp"},{"n":71,"file":"71.webp"},{"n":72,"file":"72.webp"},{"n":73,"file":"73.webp"},{"n":74,"file":"74.webp"},{"n":75,"file":"75.webp"},{"n":76,"file":"76.webp"},{"n":77,"file":"77.webp"},{"n":78,"file":"78.webp"},{"n":79,"file":"79.webp"},{"n":80,"file":"80.webp"},{"n":81,"file":"81.webp"},{"n":82,"file":"82.webp"},{"n":83,"file":"83.webp"}]},{"id":"eng2-1-4","title":"Concept 9 — Belonging & Well-being","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج٢","page":101,"pageEnd":125,"ref":"قسم من الكتاب","chunk":"sec-eng2-1-4","pages":[{"n":101,"file":"101.webp"},{"n":102,"file":"102.webp"},{"n":103,"file":"103.webp"},{"n":104,"file":"104.webp"},{"n":105,"file":"105.webp"},{"n":106,"file":"106.webp"},{"n":107,"file":"107.webp"},{"n":108,"file":"108.webp"},{"n":109,"file":"109.webp"},{"n":110,"file":"110.webp"},{"n":111,"file":"111.webp"},{"n":112,"file":"112.webp"},{"n":113,"file":"113.webp"},{"n":114,"file":"114.webp"},{"n":115,"file":"115.webp"},{"n":116,"file":"116.webp"},{"n":117,"file":"117.webp"},{"n":118,"file":"118.webp"},{"n":119,"file":"119.webp"},{"n":120,"file":"120.webp"},{"n":121,"file":"121.webp"},{"n":122,"file":"122.webp"},{"n":123,"file":"123.webp"},{"n":124,"file":"124.webp"},{"n":125,"file":"125.webp"}]},"bytes":1105,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":25,"pageList":[{"n":101,"file":"101.webp"},{"n":102,"file":"102.webp"},{"n":103,"file":"103.webp"},{"n":104,"file":"104.webp"},{"n":105,"file":"105.webp"},{"n":106,"file":"106.webp"},{"n":107,"file":"107.webp"},{"n":108,"file":"108.webp"},{"n":109,"file":"109.webp"},{"n":110,"file":"110.webp"},{"n":111,"file":"111.webp"},{"n":112,"file":"112.webp"},{"n":113,"file":"113.webp"},{"n":114,"file":"114.webp"},{"n":115,"file":"115.webp"},{"n":116,"file":"116.webp"},{"n":117,"file":"117.webp"},{"n":118,"file":"118.webp"},{"n":119,"file":"119.webp"},{"n":120,"file":"120.webp"},{"n":121,"file":"121.webp"},{"n":122,"file":"122.webp"},{"n":123,"file":"123.webp"},{"n":124,"file":"124.webp"},{"n":125,"file":"125.webp"}]},{"id":"eng2-1-5","title":"Concept 10 — Invisible Consumption","titleSource":"book-heading","unit":"المفاهيم","term":1,"quiz":0,"audioSteps":0,"source":{"book":"اللغة الإنجليزية — بكالوريا ج٢","page":126,"pageEnd":161,"ref":"قسم من الكتاب","chunk":"sec-eng2-1-5","pages":[{"n":126,"file":"126.webp"},{"n":127,"file":"127.webp"},{"n":128,"file":"128.webp"},{"n":129,"file":"129.webp"},{"n":130,"file":"130.webp"},{"n":131,"file":"131.webp"},{"n":132,"file":"132.webp"},{"n":133,"file":"133.webp"},{"n":134,"file":"134.webp"},{"n":135,"file":"135.webp"},{"n":136,"file":"136.webp"},{"n":137,"file":"137.webp"},{"n":138,"file":"138.webp"},{"n":139,"file":"139.webp"},{"n":140,"file":"140.webp"},{"n":141,"file":"141.webp"},{"n":142,"file":"142.webp"},{"n":143,"file":"143.webp"},{"n":144,"file":"144.webp"},{"n":145,"file":"145.webp"},{"n":146,"file":"146.webp"},{"n":147,"file":"147.webp"},{"n":148,"file":"148.webp"},{"n":149,"file":"149.webp"},{"n":150,"file":"150.webp"},{"n":151,"file":"151.webp"},{"n":152,"file":"152.webp"},{"n":153,"file":"153.webp"},{"n":154,"file":"154.webp"},{"n":155,"file":"155.webp"},{"n":156,"file":"156.webp"},{"n":157,"file":"157.webp"},{"n":158,"file":"158.webp"},{"n":159,"file":"159.webp"},{"n":160,"file":"160.webp"},{"n":161,"file":"161.webp"}]},"bytes":1413,"mode":"pages","textMode":"pages-only","textRatio":0,"pages":36,"pageList":[{"n":126,"file":"126.webp"},{"n":127,"file":"127.webp"},{"n":128,"file":"128.webp"},{"n":129,"file":"129.webp"},{"n":130,"file":"130.webp"},{"n":131,"file":"131.webp"},{"n":132,"file":"132.webp"},{"n":133,"file":"133.webp"},{"n":134,"file":"134.webp"},{"n":135,"file":"135.webp"},{"n":136,"file":"136.webp"},{"n":137,"file":"137.webp"},{"n":138,"file":"138.webp"},{"n":139,"file":"139.webp"},{"n":140,"file":"140.webp"},{"n":141,"file":"141.webp"},{"n":142,"file":"142.webp"},{"n":143,"file":"143.webp"},{"n":144,"file":"144.webp"},{"n":145,"file":"145.webp"},{"n":146,"file":"146.webp"},{"n":147,"file":"147.webp"},{"n":148,"file":"148.webp"},{"n":149,"file":"149.webp"},{"n":150,"file":"150.webp"},{"n":151,"file":"151.webp"},{"n":152,"file":"152.webp"},{"n":153,"file":"153.webp"},{"n":154,"file":"154.webp"},{"n":155,"file":"155.webp"},{"n":156,"file":"156.webp"},{"n":157,"file":"157.webp"},{"n":158,"file":"158.webp"},{"n":159,"file":"159.webp"},{"n":160,"file":"160.webp"},{"n":161,"file":"161.webp"}]}]}
+{
+ "code": "english",
+ "idPrefix": "eng1",
+ "name": "اللغة الإنجليزية",
+ "lessons": [
+  {
+   "id": "en-passive",
+   "title": "المبني للمجهول",
+   "titleSource": "lesson",
+   "unit": "القواعد",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-en-passive",
+    "quality": "book-ref"
+   },
+   "bytes": 29400,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "en-perfect",
+   "title": "المضارع التام",
+   "titleSource": "lesson",
+   "unit": "القواعد",
+   "term": 2,
+   "quiz": 10,
+   "audioSteps": 16,
+   "source": {
+    "book": "",
+    "ref": "",
+    "chunk": "ch-en-perfect",
+    "quality": "book-ref"
+   },
+   "bytes": 29124,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 0
+  },
+  {
+   "id": "eng1-1-1",
+   "title": "Concept 1 — Well-being",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج١",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1045,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng1-1-2",
+   "title": "Concept 2 — Experiences",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج١",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1254,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng1-1-3",
+   "title": "Concept 3 — Identity",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج١",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 732,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng1-1-4",
+   "title": "Concept 4 — Consumption and Choice",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج١",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1421,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng1-1-5",
+   "title": "Concept 5 — Sharing the Planet",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج١",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1193,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng2-1-1",
+   "title": "Concept 6 — A World for All",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج٢",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1223,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng2-1-2",
+   "title": "Concept 7 — Passion & Purpose",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج٢",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1026,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng2-1-3",
+   "title": "Concept 8 — Identity Across Time",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج٢",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 822,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng2-1-4",
+   "title": "Concept 9 — Belonging & Well-being",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج٢",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1057,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  },
+  {
+   "id": "eng2-1-5",
+   "title": "Concept 10 — Invisible Consumption",
+   "titleSource": "book-heading",
+   "unit": "المفاهيم",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "اللغة الإنجليزية — بكالوريا ج٢",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 1365,
+   "mode": "pages",
+   "textMode": "pages-only",
+   "textRatio": 0,
+   "pages": 0,
+   "paras": 0
+  }
+ ]
+}
