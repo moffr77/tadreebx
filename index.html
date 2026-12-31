@@ -1840,7 +1840,20 @@ var HIDDEN = { quizbank: true,   /* بنك الوزارة القديم ٥٨٨ */
     if (str && !ARABIC.test(str)) return keepRun(str);
     return str.replace(RUN, function (m) { return HAS.test(m) ? keepRun(m) : m; });
   }
-  function bx(text) { return iso(h(text)); }
+  /* الترتيب مهم: العزل الأول وبعده الـescape.
+     العكس كان بيقسّم الكيان (&lt;) بعلامات العزل فيظهر مكتوب للطالب */
+  var SUP_MARKS = [];
+  /* ^(س) => <sup>س</sup>: الأس يطلع مرفوع فعلاً، وعلامة ^ ما تظهرش للطالب */
+  function bx(text) {
+    SUP_MARKS = [];
+    var s0 = String(text == null ? '' : text).replace(/\^\(([^()]{1,24})\)/g, function (_, inner) {
+      SUP_MARKS.push(inner); return String.fromCharCode(0xE000 + SUP_MARKS.length - 1);
+    });
+    return h(iso(s0)).replace(/[\uE000-\uE0FF]/g, function (ch) {
+      var i = ch.charCodeAt(0) - 0xE000, inner = SUP_MARKS[i];
+      return inner == null ? ch : '<sup>' + h(iso(inner)) + '</sup>';
+    });
+  }
   function arDate(ts) {
     var d = new Date(ts || Date.now());
     var months = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
