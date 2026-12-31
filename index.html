@@ -3532,20 +3532,26 @@ function bbShortState() {
 
 /* ارتفاع السبورة = اللي فاضل من الشاشة فعلًا: بنقيس مكان السطح وبنطرح الشريط
    اللي تحته وشريط التنقل. مفيش رقم سحري، فأي تصغير في الكروم بيدخل جوه السبورة لوحده. */
-/* عنوان الدرس: ٣ سطور كحد أقصى. لو لسه مش داخل، نقصّر من الآخر كلمة كلمة
-   لحد ما يدخل — من غير «...» أبدًا. الاسم الكامل بيفضل في قائمة الدروس. */
+/* عنوان الدرس: كامل دايمًا — مفيش قص ومفيش «...».
+   بنحاول ٣ سطور بالمقاس العادي، ولو مش داخل بنصغّر الخط لحد ما يدخل (بحد أدنى ٩٫٥px).
+   الاسم الكامل موجود في data-full، فمفيش معلومة بتضيع. */
 function bbFitTitle() {
   var el = bbEl('bbTitle');
   if (!el) return;
   var full = el.getAttribute('data-full') || el.textContent || '';
-  var ws = full.split(/\s+/).filter(Boolean), guard = 0;
   el.style.webkitLineClamp = 'unset';
-  var lh = parseFloat(getComputedStyle(el).lineHeight) || 18;
-  var max = lh * 3 + 2;
+  el.style.fontSize = '';
   el.textContent = full;
-  while (el.scrollHeight > max && ws.length > 2 && guard++ < 24) {
-    ws.pop();
-    el.textContent = ws.join(' ');
+  var size = parseFloat(getComputedStyle(el).fontSize) || 13.5;
+  var guard = 0, lh = 0, max = 0;
+  function fits() {
+    lh = parseFloat(getComputedStyle(el).lineHeight) || size * 1.32;
+    max = lh * 3 + 2;
+    return el.scrollHeight <= max;
+  }
+  while (!fits() && size > 9.5 && guard++ < 20) {
+    size -= 0.5;
+    el.style.fontSize = size + 'px';
   }
   el.style.webkitLineClamp = '';
 }
