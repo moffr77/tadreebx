@@ -540,12 +540,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 13538,
+   "bytes": 9981,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 164
+   "paras": 142
   },
   {
    "id": "coding-1482",
@@ -582,12 +582,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 14974,
+   "bytes": 14705,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 194
+   "paras": 192
   },
   {
    "id": "coding-1484",
@@ -624,12 +624,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 10985,
+   "bytes": 10786,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 172
+   "paras": 166
   },
   {
    "id": "coding-1486",
@@ -645,12 +645,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 10143,
+   "bytes": 10021,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 238
+   "paras": 237
   },
   {
    "id": "coding-1487",
@@ -687,12 +687,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 12767,
+   "bytes": 12693,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 202
+   "paras": 199
   },
   {
    "id": "coding-1489",
@@ -708,12 +708,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 3993,
+   "bytes": 3636,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 66
+   "paras": 63
   }
  ]
 }

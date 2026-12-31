@@ -18,12 +18,6 @@
   {
    "h": "",
    "p": [
-    "A system or program that monitors network traffic and allows or blocks it according to",
-    "specific security rules is:",
-    "A. Firewall",
-    "B. Virtual Private Network (VPN)",
-    "C. Qubit",
-    "D. Edge Computing",
     "Model (C)",
     "Essay Questions",
     "1. Discuss the security importance of using a \"Virtual Private Network (VPN)\" when connecting to untrusted networks and how it protects the content of the communication from eavesdropping.",

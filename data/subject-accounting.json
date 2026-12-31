@@ -162,12 +162,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 20251,
+   "bytes": 20240,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 271
+   "paras": 270
   },
   {
    "id": "accounting-1538",
@@ -225,12 +225,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 18696,
+   "bytes": 18535,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 266
+   "paras": 261
   },
   {
    "id": "accounting-1541",
@@ -246,12 +246,12 @@
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 20192,
+   "bytes": 20181,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
    "pages": 1,
-   "paras": 248
+   "paras": 247
   },
   {
    "id": "accounting-1542",
