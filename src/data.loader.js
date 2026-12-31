@@ -74,8 +74,35 @@
   }
 
   /* ---------- fetch مع كاش ---------- */
+  function fetchNoStore(path) {
+    var u = urlsFor(path);
+    var tryGet = function (k) {
+      return fetch(u[k], { cache: 'no-store' }).then(function (r) {
+        if (r.ok) return r;
+        if (k + 1 < u.length) return tryGet(k + 1);
+        throw new Error('HTTP ' + r.status + ' — ' + path);
+      }, function (e) {
+        if (k + 1 < u.length) return tryGet(k + 1);
+        throw e;
+      });
+    };
+    return tryGet(0).then(function (r) { return r.text(); }).then(function (txt) { return JSON.parse(txt); });
+  }
+
+
   function get(path) {
     var t0 = (window.performance || Date).now();
+    /* المانيفست بيتجاب من الشبكة دايمًا: لو الإصدار اتغيّر بنمسح الكاش كله
+       عشان الدروس الجديدة تبان بدل ما التطبيق يفضل على نسخة قديمة للأبد */
+    if (path === 'manifest.json') {
+      return fetchNoStore(path).then(function (data) {
+        return cacheGet(path).then(function (old) {
+          var changed = old && data && old.generatedAt && data.generatedAt && old.generatedAt !== data.generatedAt;
+          var flush = changed ? cacheClear() : Promise.resolve();
+          return flush.then(function () { cachePut(path, data); return data; });
+        });
+      });
+    }
     return cacheGet(path).then(function (hit) {
       if (hit) { TX.timings[path + ':cache'] = Math.round((window.performance || Date).now() - t0); return hit; }
       var u = urlsFor(path);

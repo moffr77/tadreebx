@@ -310,6 +310,7 @@ if (fs.existsSync(CONTENT_SRC)) {
     mf.subjects = (mf.subjects || []).filter(s => (s.lessons || 0) > 0);
     mf.counts = mf.counts || {};
     mf.counts.totalLessons = lessonN;
+    mf.generatedAt = new Date().toISOString(); /* بصمة الإصدار: كاش المتصفح بيتمسح لما تتغيّر */
     mf.counts.verifiedLessons = lessonN;
     mf.counts.pendingLessons = 0;
     mf.counts.subjects = mf.subjects.length;
