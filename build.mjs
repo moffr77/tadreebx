@@ -176,7 +176,7 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'index.html'), html);
 tick('index.html written');
 /* sw.js بيتشحن: الموقع نفسه لازم يشتغل من غير نت (قرار ٣٠ ديسمبر — الويب هو اللي بيتسلّم دلوقتي) */
-try { fs.copyFileSync(path.join(ROOT, 'src/sw.js'), path.join(OUT, 'sw.js')); console.log('sw.js: اتشحن (' + fs.statSync(path.join(OUT,'sw.js')).size + ' بايت)'); } catch (e) { console.error('✗ sw.js مش موجود في src — البناء اتوقف'); process.exit(1); }
+try { const swSrc = fs.readFileSync(path.join(ROOT, 'src/sw.js'), 'utf8').replace('__BUILD_STAMP__', String(Date.now())); fs.writeFileSync(path.join(OUT, 'sw.js'), swSrc); console.log('sw.js: اتشحن (' + fs.statSync(path.join(OUT,'sw.js')).size + ' بايت)'); } catch (e) { console.error('✗ sw.js مش موجود في src — البناء اتوقف'); process.exit(1); }
 
 /* حزمة المحتوى: manifest + فهرس كل مادة + ملف لكل درس + امتحانات */
 const CONTENT_SRC = process.env.TX_CONTENT || '/downloads/tx/export/pkg_real';
