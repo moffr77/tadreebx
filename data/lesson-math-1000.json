@@ -3,7 +3,7 @@
  "title": "حلّ المعادلات والمتباينات المثلثية",
  "title_source": "book-index",
  "subject": "math",
- "unit": "الفصل 5",
+ "unit": "الفصل ٥",
  "term": 2,
  "mode": "text",
  "source": {
@@ -58,8 +58,7 @@
     "$\\frac{5\\pi}{6} < \\theta < \\frac{7\\pi}{6}$",
     "ب) $\\text{ظا } \\theta \\ge \\frac{1}{\\sqrt{3}}$",
     "حلول ظا $\\theta = \\frac{1}{\\sqrt{3}}$ في المدى $0 \\le \\theta < 2\\pi$ هي: $\\theta = \\frac{\\pi}{6}$ أو $\\frac{7\\pi}{6}$ ومن الشكل السابق يكون حل المتباينة: $0 \\le \\theta \\le \\frac{\\pi}{6}$ أو $\\frac{\\pi}{2} < \\theta < \\frac{7\\pi}{6}$ أو $\\frac{3\\pi}{2} < \\theta < 2\\pi$ أعد كتابة المتباينة في الصورة $\\text{جتا } \\theta < \\text{أ}$",
-    "ابدأ من $\\theta = 0$",
-    "$\\theta$ تقترب من $2\\pi$",
+    "ابدأ من $\\theta = 0$ · $\\theta$ تقترب من $2\\pi$",
     "$\\text{ظا }\\frac{\\pi}{2}$ و $\\text{ظا }\\frac{3\\pi}{2}$ غير معرفتين، فلا تدخلان في الحل.",
     "حلّ المتباينات الآتية في $\\theta$، حيث $0 \\le \\theta < 2\\pi$.",
     "أ) $2\\text{ جا } \\theta \\ge 1-$",

@@ -1,1 +1,67 @@
-{"id":"math2-1-8","title":"مقدمة اللوغاريتمات وخواصها","title_source":"book-heading","subject":"math","unit":"الوحدة الفصل ٦ — الأسس واللوغاريتمات","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج٢","page":91,"pageEnd":101,"ref":"قسم من الكتاب","chunk":"sec-math2-1-8","pages":[{"n":93,"file":"93.webp"},{"n":94,"file":"94.webp"},{"n":95,"file":"95.webp"},{"n":96,"file":"96.webp"},{"n":97,"file":"97.webp"},{"n":98,"file":"98.webp"},{"n":99,"file":"99.webp"},{"n":100,"file":"100.webp"},{"n":101,"file":"101.webp"},{"n":102,"file":"102.webp"},{"n":103,"file":"103.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math2-1-8",
+ "title": "مقدمة اللوغاريتمات وخواصها",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الفصل ٦ — الأسس واللوغاريتمات",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج٢",
+  "page": 91,
+  "pageEnd": 101,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math2-1-8",
+  "pages": [
+   {
+    "n": 93,
+    "file": "93.webp"
+   },
+   {
+    "n": 94,
+    "file": "94.webp"
+   },
+   {
+    "n": 95,
+    "file": "95.webp"
+   },
+   {
+    "n": 96,
+    "file": "96.webp"
+   },
+   {
+    "n": 97,
+    "file": "97.webp"
+   },
+   {
+    "n": 98,
+    "file": "98.webp"
+   },
+   {
+    "n": 99,
+    "file": "99.webp"
+   },
+   {
+    "n": 100,
+    "file": "100.webp"
+   },
+   {
+    "n": 101,
+    "file": "101.webp"
+   },
+   {
+    "n": 102,
+    "file": "102.webp"
+   },
+   {
+    "n": 103,
+    "file": "103.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

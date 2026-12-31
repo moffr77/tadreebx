@@ -1,1 +1,67 @@
-{"id":"math2-1-7","title":"الدوال الأسّية وتطبيقاتها","title_source":"book-heading","subject":"math","unit":"الوحدة الفصل ٦ — الأسس واللوغاريتمات","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج٢","page":80,"pageEnd":90,"ref":"قسم من الكتاب","chunk":"sec-math2-1-7","pages":[{"n":82,"file":"82.webp"},{"n":83,"file":"83.webp"},{"n":84,"file":"84.webp"},{"n":85,"file":"85.webp"},{"n":86,"file":"86.webp"},{"n":87,"file":"87.webp"},{"n":88,"file":"88.webp"},{"n":89,"file":"89.webp"},{"n":90,"file":"90.webp"},{"n":91,"file":"91.webp"},{"n":92,"file":"92.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math2-1-7",
+ "title": "الدوال الأسّية وتطبيقاتها",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الفصل ٦ — الأسس واللوغاريتمات",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج٢",
+  "page": 80,
+  "pageEnd": 90,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math2-1-7",
+  "pages": [
+   {
+    "n": 82,
+    "file": "82.webp"
+   },
+   {
+    "n": 83,
+    "file": "83.webp"
+   },
+   {
+    "n": 84,
+    "file": "84.webp"
+   },
+   {
+    "n": 85,
+    "file": "85.webp"
+   },
+   {
+    "n": 86,
+    "file": "86.webp"
+   },
+   {
+    "n": 87,
+    "file": "87.webp"
+   },
+   {
+    "n": 88,
+    "file": "88.webp"
+   },
+   {
+    "n": 89,
+    "file": "89.webp"
+   },
+   {
+    "n": 90,
+    "file": "90.webp"
+   },
+   {
+    "n": 91,
+    "file": "91.webp"
+   },
+   {
+    "n": 92,
+    "file": "92.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

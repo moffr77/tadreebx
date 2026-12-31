@@ -1,1 +1,47 @@
-{"id":"chem1-8-1","title":"خصائص المحاليل","title_source":"book-heading","subject":"chemistry","unit":"الفصل 1","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الكيمياء — بكالوريا ج١","page":37,"pageEnd":42,"ref":"قسم من الكتاب","chunk":"sec-chem1-8-1","pages":[{"n":37,"file":"37.webp"},{"n":38,"file":"38.webp"},{"n":39,"file":"39.webp"},{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "chem1-8-1",
+ "title": "خصائص المحاليل",
+ "title_source": "book-heading",
+ "subject": "chemistry",
+ "unit": "الفصل ١",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الكيمياء — بكالوريا ج١",
+  "page": 37,
+  "pageEnd": 42,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-chem1-8-1",
+  "pages": [
+   {
+    "n": 37,
+    "file": "37.webp"
+   },
+   {
+    "n": 38,
+    "file": "38.webp"
+   },
+   {
+    "n": 39,
+    "file": "39.webp"
+   },
+   {
+    "n": 40,
+    "file": "40.webp"
+   },
+   {
+    "n": 41,
+    "file": "41.webp"
+   },
+   {
+    "n": 42,
+    "file": "42.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

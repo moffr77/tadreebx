@@ -1,1 +1,83 @@
-{"id":"math2-1-13","title":"التكامل: التكاملات المحددة وتطبيقاتها","title_source":"book-heading","subject":"math","unit":"الوحدة الفصل ٧ — التفاضل والتكامل","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج٢","page":157,"pageEnd":171,"ref":"قسم من الكتاب","chunk":"sec-math2-1-13","pages":[{"n":159,"file":"159.webp"},{"n":160,"file":"160.webp"},{"n":161,"file":"161.webp"},{"n":162,"file":"162.webp"},{"n":163,"file":"163.webp"},{"n":164,"file":"164.webp"},{"n":165,"file":"165.webp"},{"n":166,"file":"166.webp"},{"n":167,"file":"167.webp"},{"n":168,"file":"168.webp"},{"n":169,"file":"169.webp"},{"n":170,"file":"170.webp"},{"n":171,"file":"171.webp"},{"n":172,"file":"172.webp"},{"n":173,"file":"173.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math2-1-13",
+ "title": "التكامل: التكاملات المحددة وتطبيقاتها",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الفصل ٧ — التفاضل والتكامل",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج٢",
+  "page": 157,
+  "pageEnd": 171,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math2-1-13",
+  "pages": [
+   {
+    "n": 159,
+    "file": "159.webp"
+   },
+   {
+    "n": 160,
+    "file": "160.webp"
+   },
+   {
+    "n": 161,
+    "file": "161.webp"
+   },
+   {
+    "n": 162,
+    "file": "162.webp"
+   },
+   {
+    "n": 163,
+    "file": "163.webp"
+   },
+   {
+    "n": 164,
+    "file": "164.webp"
+   },
+   {
+    "n": 165,
+    "file": "165.webp"
+   },
+   {
+    "n": 166,
+    "file": "166.webp"
+   },
+   {
+    "n": 167,
+    "file": "167.webp"
+   },
+   {
+    "n": 168,
+    "file": "168.webp"
+   },
+   {
+    "n": 169,
+    "file": "169.webp"
+   },
+   {
+    "n": 170,
+    "file": "170.webp"
+   },
+   {
+    "n": 171,
+    "file": "171.webp"
+   },
+   {
+    "n": 172,
+    "file": "172.webp"
+   },
+   {
+    "n": 173,
+    "file": "173.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

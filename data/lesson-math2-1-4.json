@@ -1,1 +1,63 @@
-{"id":"math2-1-4","title":"حلّ المعادلات والمتباينات المثلثية","title_source":"book-heading","subject":"math","unit":"الوحدة الفصل ٥ — الدوال المثلثية","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج٢","page":36,"pageEnd":45,"ref":"قسم من الكتاب","chunk":"sec-math2-1-4","pages":[{"n":38,"file":"38.webp"},{"n":39,"file":"39.webp"},{"n":40,"file":"40.webp"},{"n":41,"file":"41.webp"},{"n":42,"file":"42.webp"},{"n":43,"file":"43.webp"},{"n":44,"file":"44.webp"},{"n":45,"file":"45.webp"},{"n":46,"file":"46.webp"},{"n":47,"file":"47.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math2-1-4",
+ "title": "حلّ المعادلات والمتباينات المثلثية",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الفصل ٥ — الدوال المثلثية",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج٢",
+  "page": 36,
+  "pageEnd": 45,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math2-1-4",
+  "pages": [
+   {
+    "n": 38,
+    "file": "38.webp"
+   },
+   {
+    "n": 39,
+    "file": "39.webp"
+   },
+   {
+    "n": 40,
+    "file": "40.webp"
+   },
+   {
+    "n": 41,
+    "file": "41.webp"
+   },
+   {
+    "n": 42,
+    "file": "42.webp"
+   },
+   {
+    "n": 43,
+    "file": "43.webp"
+   },
+   {
+    "n": 44,
+    "file": "44.webp"
+   },
+   {
+    "n": 45,
+    "file": "45.webp"
+   },
+   {
+    "n": 46,
+    "file": "46.webp"
+   },
+   {
+    "n": 47,
+    "file": "47.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

@@ -1,1 +1,47 @@
-{"id":"chem1-7-1","title":"الغاز المثالي والغاز الحقيقي","title_source":"book-heading","subject":"chemistry","unit":"الفصل 1","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الكيمياء — بكالوريا ج١","page":31,"pageEnd":36,"ref":"قسم من الكتاب","chunk":"sec-chem1-7-1","pages":[{"n":31,"file":"31.webp"},{"n":32,"file":"32.webp"},{"n":33,"file":"33.webp"},{"n":34,"file":"34.webp"},{"n":35,"file":"35.webp"},{"n":36,"file":"36.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "chem1-7-1",
+ "title": "الغاز المثالي والغاز الحقيقي",
+ "title_source": "book-heading",
+ "subject": "chemistry",
+ "unit": "الفصل ١",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الكيمياء — بكالوريا ج١",
+  "page": 31,
+  "pageEnd": 36,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-chem1-7-1",
+  "pages": [
+   {
+    "n": 31,
+    "file": "31.webp"
+   },
+   {
+    "n": 32,
+    "file": "32.webp"
+   },
+   {
+    "n": 33,
+    "file": "33.webp"
+   },
+   {
+    "n": 34,
+    "file": "34.webp"
+   },
+   {
+    "n": 35,
+    "file": "35.webp"
+   },
+   {
+    "n": 36,
+    "file": "36.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

@@ -1,1 +1,51 @@
-{"id":"phys2-2-3","title":"الجهد الكهربي","title_source":"book-heading","subject":"physics","unit":"الوحدة 2","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الفيزياء — بكالوريا ج٢","page":59,"pageEnd":65,"ref":"قسم من الكتاب","chunk":"sec-phys2-2-3","pages":[{"n":59,"file":"59.webp"},{"n":60,"file":"60.webp"},{"n":61,"file":"61.webp"},{"n":62,"file":"62.webp"},{"n":63,"file":"63.webp"},{"n":64,"file":"64.webp"},{"n":65,"file":"65.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "phys2-2-3",
+ "title": "الجهد الكهربي",
+ "title_source": "book-heading",
+ "subject": "physics",
+ "unit": "الوحدة ٢",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الفيزياء — بكالوريا ج٢",
+  "page": 59,
+  "pageEnd": 65,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-phys2-2-3",
+  "pages": [
+   {
+    "n": 59,
+    "file": "59.webp"
+   },
+   {
+    "n": 60,
+    "file": "60.webp"
+   },
+   {
+    "n": 61,
+    "file": "61.webp"
+   },
+   {
+    "n": 62,
+    "file": "62.webp"
+   },
+   {
+    "n": 63,
+    "file": "63.webp"
+   },
+   {
+    "n": 64,
+    "file": "64.webp"
+   },
+   {
+    "n": 65,
+    "file": "65.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

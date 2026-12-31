@@ -1,1 +1,55 @@
-{"id":"phys2-3-1","title":"الأميتر والفولتميتر","title_source":"book-heading","subject":"physics","unit":"الوحدة 3","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الفيزياء — بكالوريا ج٢","page":85,"pageEnd":92,"ref":"قسم من الكتاب","chunk":"sec-phys2-3-1","pages":[{"n":85,"file":"85.webp"},{"n":86,"file":"86.webp"},{"n":87,"file":"87.webp"},{"n":88,"file":"88.webp"},{"n":89,"file":"89.webp"},{"n":90,"file":"90.webp"},{"n":91,"file":"91.webp"},{"n":92,"file":"92.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "phys2-3-1",
+ "title": "الأميتر والفولتميتر",
+ "title_source": "book-heading",
+ "subject": "physics",
+ "unit": "الوحدة ٣",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الفيزياء — بكالوريا ج٢",
+  "page": 85,
+  "pageEnd": 92,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-phys2-3-1",
+  "pages": [
+   {
+    "n": 85,
+    "file": "85.webp"
+   },
+   {
+    "n": 86,
+    "file": "86.webp"
+   },
+   {
+    "n": 87,
+    "file": "87.webp"
+   },
+   {
+    "n": 88,
+    "file": "88.webp"
+   },
+   {
+    "n": 89,
+    "file": "89.webp"
+   },
+   {
+    "n": 90,
+    "file": "90.webp"
+   },
+   {
+    "n": 91,
+    "file": "91.webp"
+   },
+   {
+    "n": 92,
+    "file": "92.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

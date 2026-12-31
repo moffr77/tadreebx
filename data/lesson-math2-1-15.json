@@ -1,1 +1,91 @@
-{"id":"math2-1-15","title":"أساسيات المتغيّرات العشوائية","title_source":"book-heading","subject":"math","unit":"الوحدة الفصل ٨ — المتغيّرات العشوائية","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج٢","page":190,"pageEnd":206,"ref":"قسم من الكتاب","chunk":"sec-math2-1-15","pages":[{"n":192,"file":"192.webp"},{"n":193,"file":"193.webp"},{"n":194,"file":"194.webp"},{"n":195,"file":"195.webp"},{"n":196,"file":"196.webp"},{"n":197,"file":"197.webp"},{"n":198,"file":"198.webp"},{"n":199,"file":"199.webp"},{"n":200,"file":"200.webp"},{"n":201,"file":"201.webp"},{"n":202,"file":"202.webp"},{"n":203,"file":"203.webp"},{"n":204,"file":"204.webp"},{"n":205,"file":"205.webp"},{"n":206,"file":"206.webp"},{"n":207,"file":"207.webp"},{"n":208,"file":"208.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math2-1-15",
+ "title": "أساسيات المتغيّرات العشوائية",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الفصل ٨ — المتغيّرات العشوائية",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج٢",
+  "page": 190,
+  "pageEnd": 206,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math2-1-15",
+  "pages": [
+   {
+    "n": 192,
+    "file": "192.webp"
+   },
+   {
+    "n": 193,
+    "file": "193.webp"
+   },
+   {
+    "n": 194,
+    "file": "194.webp"
+   },
+   {
+    "n": 195,
+    "file": "195.webp"
+   },
+   {
+    "n": 196,
+    "file": "196.webp"
+   },
+   {
+    "n": 197,
+    "file": "197.webp"
+   },
+   {
+    "n": 198,
+    "file": "198.webp"
+   },
+   {
+    "n": 199,
+    "file": "199.webp"
+   },
+   {
+    "n": 200,
+    "file": "200.webp"
+   },
+   {
+    "n": 201,
+    "file": "201.webp"
+   },
+   {
+    "n": 202,
+    "file": "202.webp"
+   },
+   {
+    "n": 203,
+    "file": "203.webp"
+   },
+   {
+    "n": 204,
+    "file": "204.webp"
+   },
+   {
+    "n": 205,
+    "file": "205.webp"
+   },
+   {
+    "n": 206,
+    "file": "206.webp"
+   },
+   {
+    "n": 207,
+    "file": "207.webp"
+   },
+   {
+    "n": 208,
+    "file": "208.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

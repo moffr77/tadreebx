@@ -1,1 +1,51 @@
-{"id":"phys2-4-3","title":"حركة الجسيمات المشحونة في مجال مغناطيسي","title_source":"book-heading","subject":"physics","unit":"الوحدة 4","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الفيزياء — بكالوريا ج٢","page":115,"pageEnd":121,"ref":"قسم من الكتاب","chunk":"sec-phys2-4-3","pages":[{"n":115,"file":"115.webp"},{"n":116,"file":"116.webp"},{"n":117,"file":"117.webp"},{"n":118,"file":"118.webp"},{"n":119,"file":"119.webp"},{"n":120,"file":"120.webp"},{"n":121,"file":"121.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "phys2-4-3",
+ "title": "حركة الجسيمات المشحونة في مجال مغناطيسي",
+ "title_source": "book-heading",
+ "subject": "physics",
+ "unit": "الوحدة ٤",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الفيزياء — بكالوريا ج٢",
+  "page": 115,
+  "pageEnd": 121,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-phys2-4-3",
+  "pages": [
+   {
+    "n": 115,
+    "file": "115.webp"
+   },
+   {
+    "n": 116,
+    "file": "116.webp"
+   },
+   {
+    "n": 117,
+    "file": "117.webp"
+   },
+   {
+    "n": 118,
+    "file": "118.webp"
+   },
+   {
+    "n": 119,
+    "file": "119.webp"
+   },
+   {
+    "n": 120,
+    "file": "120.webp"
+   },
+   {
+    "n": 121,
+    "file": "121.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}

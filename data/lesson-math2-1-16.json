@@ -1,1 +1,71 @@
-{"id":"math2-1-16","title":"التوقُّع والتباين لعدّة متغيّرات عشوائية","title_source":"book-heading","subject":"math","unit":"الوحدة الفصل ٨ — المتغيّرات العشوائية","term":1,"mode":"pages","textMode":"pages-only","source":{"book":"الرياضيات — بكالوريا ج٢","page":207,"pageEnd":218,"ref":"قسم من الكتاب","chunk":"sec-math2-1-16","pages":[{"n":209,"file":"209.webp"},{"n":210,"file":"210.webp"},{"n":211,"file":"211.webp"},{"n":212,"file":"212.webp"},{"n":213,"file":"213.webp"},{"n":214,"file":"214.webp"},{"n":215,"file":"215.webp"},{"n":216,"file":"216.webp"},{"n":217,"file":"217.webp"},{"n":218,"file":"218.webp"},{"n":219,"file":"219.webp"},{"n":220,"file":"220.webp"}]},"text":[],"board":null,"quiz":[],"audioSteps":0}
+{
+ "id": "math2-1-16",
+ "title": "التوقُّع والتباين لعدّة متغيّرات عشوائية",
+ "title_source": "book-heading",
+ "subject": "math",
+ "unit": "الفصل ٨ — المتغيّرات العشوائية",
+ "term": 1,
+ "mode": "pages",
+ "textMode": "pages-only",
+ "source": {
+  "book": "الرياضيات — بكالوريا ج٢",
+  "page": 207,
+  "pageEnd": 218,
+  "ref": "قسم من الكتاب",
+  "chunk": "sec-math2-1-16",
+  "pages": [
+   {
+    "n": 209,
+    "file": "209.webp"
+   },
+   {
+    "n": 210,
+    "file": "210.webp"
+   },
+   {
+    "n": 211,
+    "file": "211.webp"
+   },
+   {
+    "n": 212,
+    "file": "212.webp"
+   },
+   {
+    "n": 213,
+    "file": "213.webp"
+   },
+   {
+    "n": 214,
+    "file": "214.webp"
+   },
+   {
+    "n": 215,
+    "file": "215.webp"
+   },
+   {
+    "n": 216,
+    "file": "216.webp"
+   },
+   {
+    "n": 217,
+    "file": "217.webp"
+   },
+   {
+    "n": 218,
+    "file": "218.webp"
+   },
+   {
+    "n": 219,
+    "file": "219.webp"
+   },
+   {
+    "n": 220,
+    "file": "220.webp"
+   }
+  ]
+ },
+ "text": [],
+ "board": null,
+ "quiz": [],
+ "audioSteps": 0
+}
