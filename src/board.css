@@ -49,7 +49,8 @@
   flex:1;font-family:var(--kufi);font-weight:700;font-size:13.5px;color:#f2f7ee;
   /* سطرين بدل القص: أطول عنوان في المنهج لازم يبان كامل حتى مع وسم الصوت الطويل */
   white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
-  line-height:1.32;word-break:break-word;
+  /* ١٫٤٥ مش ١٫٣٢: خط الكوفي بيسيب نزلات تحت السطر، والـ١٫٣٢ كان بيقص آخر ٣px من الحروف */
+  line-height:1.45;padding-bottom:1px;word-break:break-word;
   text-shadow:0 0 1px rgba(255,255,255,.5),0 1px 2px rgba(0,0,0,.55);
 }
 .bb-count{font-family:var(--kufi);font-size:10.5px;color:rgba(242,247,238,.62);white-space:nowrap;margin-top:2px}
