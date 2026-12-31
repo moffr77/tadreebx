@@ -527,46 +527,193 @@
    "paras": 164
   },
   {
-   "id": "coding-1484",
-   "title": "Objective Questions (Multiple Choice):",
-   "titleSource": "page-header",
-   "unit": "الوحدة 1 — الكتاب",
+   "id": "coding-1481",
+   "title": "Information Technology and Society: Development of Information Technology + How AI Works",
+   "titleSource": "student-book",
+   "unit": "",
    "term": 1,
    "quiz": 0,
    "audioSteps": 0,
    "source": {
-    "book": "كتاب التقييمات - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
     "ref": "",
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 16759,
+   "bytes": 13538,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
-   "pages": 10,
-   "paras": 10
+   "pages": 1,
+   "paras": 164
+  },
+  {
+   "id": "coding-1482",
+   "title": "AI in Daily Life and Industry",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13508,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 170
+  },
+  {
+   "id": "coding-1483",
+   "title": "Ethical Issues with AI + Cryptographic Technologies and Authentication",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 14974,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 194
+  },
+  {
+   "id": "coding-1484",
+   "title": "Cybersecurity: Network Security Design",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 15159,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 186
+  },
+  {
+   "id": "coding-1485",
+   "title": "Incident Response and Risk Management + The Overall Structure of Web Applications",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10985,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 172
+  },
+  {
+   "id": "coding-1486",
+   "title": "Web Applications: Communication Methods + Fundamentals of Frontend Technology",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 10143,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 238
+  },
+  {
+   "id": "coding-1487",
+   "title": "Web and Media Design: Types of Media + Information Design and UX",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13628,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 219
   },
   {
    "id": "coding-1488",
-   "title": "Objective Questions (Multiple Choice):",
-   "titleSource": "page-header",
-   "unit": "الوحدة 1 — الكتاب",
+   "title": "Methods for Evaluating Websites",
+   "titleSource": "student-book",
+   "unit": "",
    "term": 1,
    "quiz": 0,
    "audioSteps": 0,
    "source": {
-    "book": "كتاب التقييمات - الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
     "ref": "",
     "chunk": "",
     "quality": "book-vision"
    },
-   "bytes": 13840,
+   "bytes": 12767,
    "mode": "text",
    "textMode": "text",
    "textRatio": 0,
-   "pages": 10,
-   "paras": 10
+   "pages": 1,
+   "paras": 202
+  },
+  {
+   "id": "coding-1489",
+   "title": "The Iterative Improvement Process for Websites",
+   "titleSource": "student-book",
+   "unit": "",
+   "term": 1,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب التقييمات — الجزء الأول — مسار الهندسة وعلوم الحاسب",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 3993,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 66
   }
  ]
 }

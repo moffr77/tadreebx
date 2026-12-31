@@ -44,6 +44,153 @@
    "pages": 0
   },
   {
+   "id": "math-1000",
+   "title": "حلّ المعادلات والمتباينات المثلثية",
+   "titleSource": "book-index",
+   "unit": "الفصل 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13051,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 94
+  },
+  {
+   "id": "math-1001",
+   "title": "التكامل: التكاملات المحددة وتطبيقاتها",
+   "titleSource": "book-index",
+   "unit": "الفصل 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 20552,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 174
+  },
+  {
+   "id": "math-1003",
+   "title": "تطبيقات التكامل في الهندسة",
+   "titleSource": "book-index",
+   "unit": "الفصل 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 18298,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 202
+  },
+  {
+   "id": "math-1005",
+   "title": "أساسيات المتغيرات العشوائية",
+   "titleSource": "book-index",
+   "unit": "الفصل 8",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 25986,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 208
+  },
+  {
+   "id": "math-1006-1",
+   "title": "مقدمة اللوغاريتمات وخواصها",
+   "titleSource": "book-index",
+   "unit": "الفصل 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 16395,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 154
+  },
+  {
+   "id": "math-1006-2",
+   "title": "التوقع والتباين لعدة متغيرات عشوائية",
+   "titleSource": "book-index",
+   "unit": "الفصل 8",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 19829,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 220
+  },
+  {
+   "id": "math-1007",
+   "title": "تطبيقات اللوغاريتمات",
+   "titleSource": "book-index",
+   "unit": "الفصل 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 24976,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 293
+  },
+  {
    "id": "math-1020-1",
    "title": "قسمة كثيرات الحدود",
    "titleSource": "header",
@@ -315,6 +462,174 @@
    "textRatio": 0,
    "pages": 1,
    "paras": 168
+  },
+  {
+   "id": "math-1151",
+   "title": "تعريف الزاوية والدوال المثلثية الأساسية",
+   "titleSource": "book-index",
+   "unit": "الفصل 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 8412,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 97
+  },
+  {
+   "id": "math-1152",
+   "title": "أساسيات التفاضل والتكامل (النهايات والمشتقات)",
+   "titleSource": "book-index",
+   "unit": "الفصل 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 7831,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 124
+  },
+  {
+   "id": "math-1153",
+   "title": "التفاضل: أساليبه وتطبيقاته",
+   "titleSource": "book-index",
+   "unit": "الفصل 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 9817,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 151
+  },
+  {
+   "id": "math-1154",
+   "title": "تطبيقات التفاضل: الدوال كثيرة الحدود",
+   "titleSource": "book-index",
+   "unit": "الفصل 7",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 22527,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 286
+  },
+  {
+   "id": "math-1201",
+   "title": "المتطابقات المثلثية وتقويم المقادير",
+   "titleSource": "book-index",
+   "unit": "الفصل 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 19776,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 193
+  },
+  {
+   "id": "math-1202",
+   "title": "النظريات المتقدمة وتطبيقاتها",
+   "titleSource": "book-index",
+   "unit": "الفصل 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 26791,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 298
+  },
+  {
+   "id": "math-1203",
+   "title": "قوانين الأسس والجذور",
+   "titleSource": "book-index",
+   "unit": "الفصل 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 14463,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 186
+  },
+  {
+   "id": "math-1204",
+   "title": "الدوال الأسية وتطبيقاتها",
+   "titleSource": "book-index",
+   "unit": "الفصل 6",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13539,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 171
   },
   {
    "id": "math-976",
@@ -651,6 +966,27 @@
    "textRatio": 0,
    "pages": 1,
    "paras": 100
+  },
+  {
+   "id": "math-999-1",
+   "title": "خواص الدوال المثلثية وتمثيلها البياني",
+   "titleSource": "book-index",
+   "unit": "الفصل 5",
+   "term": 2,
+   "quiz": 0,
+   "audioSteps": 0,
+   "source": {
+    "book": "كتاب الطالب — الجزء الثاني — مسار الطب وعلوم الحياة",
+    "ref": "",
+    "chunk": "",
+    "quality": "book-vision"
+   },
+   "bytes": 13433,
+   "mode": "text",
+   "textMode": "text",
+   "textRatio": 0,
+   "pages": 1,
+   "paras": 133
   },
   {
    "id": "math1-1-1",
