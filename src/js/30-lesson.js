@@ -222,7 +222,7 @@ function lessonReviewHtml(l) {
         out.push(mdTable(rows));
       } else {
         var t = String(arr[i]);
-        var lat = (t.match(/[A-Za-z]/g) || []).length, ar = (t.match(/[\u0600-\u06FF]/g) || []).length;
+        var lat = (t.match(/[A-Za-z]/g) || []).length, ar = (t.match(/[\u0621-\u064A]/g) || []).length;
         var ltr = lat > 12 && ar === 0;
         out.push('<p' + (ltr ? ' dir="ltr" style="text-align:left"' : '') + '>' + mdInline(t) + '</p>');
         i++;

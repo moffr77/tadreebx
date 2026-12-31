@@ -233,7 +233,11 @@
         pages: (l.source && l.source.pages) || [],
         source: 'book',
         intro: '',
-        sections: (l.text || []).map(function (s) { return { h: txFixDigits(s.h || ''), p: (s.p || []).map(function (x) { return txFixDigits(x); }), q: s.q || '' }; }),
+        sections: (l.text || []).map(function (s) {
+          var isAr = function (x) { return /[\u0621-\u064A]/.test(x); };
+          return { h: isAr(s.h || '') ? txFixDigits(s.h || '') : (s.h || ''),
+                   p: (s.p || []).map(function (x) { return isAr(x) ? txFixDigits(x) : x; }), q: s.q || '' };
+        }),
         textQuality: l.textQuality || 'ok',
         textMode: l.textMode || 'text',
         textRatio: (typeof l.textRatio === 'number' ? l.textRatio : 0),

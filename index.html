@@ -1503,7 +1503,11 @@ window.TX_DATA = {
         pages: (l.source && l.source.pages) || [],
         source: 'book',
         intro: '',
-        sections: (l.text || []).map(function (s) { return { h: txFixDigits(s.h || ''), p: (s.p || []).map(function (x) { return txFixDigits(x); }), q: s.q || '' }; }),
+        sections: (l.text || []).map(function (s) {
+          var isAr = function (x) { return /[\u0621-\u064A]/.test(x); };
+          return { h: isAr(s.h || '') ? txFixDigits(s.h || '') : (s.h || ''),
+                   p: (s.p || []).map(function (x) { return isAr(x) ? txFixDigits(x) : x; }), q: s.q || '' };
+        }),
         textQuality: l.textQuality || 'ok',
         textMode: l.textMode || 'text',
         textRatio: (typeof l.textRatio === 'number' ? l.textRatio : 0),
@@ -3029,7 +3033,7 @@ function lessonReviewHtml(l) {
         out.push(mdTable(rows));
       } else {
         var t = String(arr[i]);
-        var lat = (t.match(/[A-Za-z]/g) || []).length, ar = (t.match(/[\u0600-\u06FF]/g) || []).length;
+        var lat = (t.match(/[A-Za-z]/g) || []).length, ar = (t.match(/[\u0621-\u064A]/g) || []).length;
         var ltr = lat > 12 && ar === 0;
         out.push('<p' + (ltr ? ' dir="ltr" style="text-align:left"' : '') + '>' + mdInline(t) + '</p>');
         i++;
