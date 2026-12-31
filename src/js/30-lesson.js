@@ -206,11 +206,26 @@ function lessonReviewHtml(l) {
     var cells = rows.filter(function (r) { return !/^\|[\s\-|:]+\|?$/.test(r); })
       .map(function (r) { return r.replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (c) { return c.trim(); }); });
     if (!cells.length) return '';
-    var head = cells[0], body = cells.slice(1);
-    return '<div class="tblwrap"><table class="tbl-md"><thead><tr>' +
+    var head = cells[0];
+    var body = [];
+    for (var k = 1; k < cells.length; k++) {
+      var r = cells[k];
+      if (r.length > head.length) {
+        /* صف اتلزق فيه صف تاني وقت الاستخراج: نفصل عند الخانة الفاضية */
+        var grp = [], cur = [];
+        r.forEach(function (c) { if (c === '' && cur.length) { grp.push(cur); cur = []; } else { cur.push(c); } });
+        if (cur.length) grp.push(cur);
+        if (grp.length > 1) { grp.forEach(function (g) { body.push(g); }); continue; }
+      }
+      body.push(r);
+    }
+    var flat = head.join(' ') + ' ' + body.map(function (r) { return r.join(' '); }).join(' ');
+    var lat = (flat.match(/[A-Za-z]/g) || []).length, ar = (flat.match(/[\u0621-\u064A]/g) || []).length;
+    var dir = (lat > ar * 3 && lat > 20) ? ' dir="ltr"' : '';
+    return '<div class="tblwrap"' + dir + '><table class="tbl-md"><thead><tr>' +
       head.map(function (c) { return '<th>' + bx(c) + '</th>'; }).join('') +
       '</tr></thead><tbody>' +
-      body.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + bx(c) + '</td>'; }).join('') + '</tr>'; }).join('') +
+      body.map(function (r) { return '<tr>' + head.map(function (_, ci) { return '<td>' + bx(r[ci] || '') + '</td>'; }).join('') + '</tr>'; }).join('') +
       '</tbody></table></div>';
   }
   function mdBlocks(arr) {
