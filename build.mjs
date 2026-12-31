@@ -436,7 +436,7 @@ const kb = (s) => (Buffer.byteLength(s, 'utf8') / 1024).toFixed(0) + ' KB';
    اختفوا والبناء طلع "أخضر" · مسار صور غلط. أي رقم ناقص = وقف.
    لو العدد اتغير (درس جديد/سؤال جديد)، اتغيّر هنا وبس.
    ============================================================ */
-const GUARD = { lessons: 338, textLessons: 50, questions: 230, mp3: 340, images: 3000, subjects: 12, htmlBytes: 500000, bankQuestions: 588,
+const GUARD = { lessons: 339, textLessons: 50, questions: 230, mp3: 340, images: 3000, subjects: 12, htmlBytes: 500000, bankQuestions: 588,
   /* بنك «امتحن نفسك»: ٤٦٥٤ سطر − ٣٦١ مكرر = ٤٢٩٣ فريد */
   /* البنك الجديد (الترم التاني): الحد الأدنى اللي لازم يتشحن — الدفعات بتزيده */
   embTotal: 260,
