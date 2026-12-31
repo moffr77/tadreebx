@@ -107,7 +107,11 @@ export async function syncQuestions({ url, dir, dataDir, log = console.log }) {
   const SUBJ = { 'الفيزياء': 'physics', 'الكيمياء': 'chemistry', 'الأحياء': 'biology', 'الاحياء': 'biology',
     'اللغة العربية': 'arabic', 'الرياضيات': 'math', 'التاريخ': 'history', 'اللغة الأجنبية الأولى': 'english',
     'اللغة الأجنبية الثانية': 'lang2', 'البرمجة والذكاء الاصطناعي': 'coding', 'المحاسبة': 'accounting',
-    'إدارة الأعمال': 'business', 'ادارة الاعمال': 'business', 'علم النفس': 'psych' };
+    'إدارة الأعمال': 'business', 'ادارة الاعمال': 'business', 'علم النفس': 'psych',
+    /* الأسماء المختصرة اللي البوت بيستخدمها في الفهرس */
+    'إنجليزي': 'english', 'انجليزي': 'english', 'تاريخ': 'history', 'برمجة': 'coding',
+    'إدارة أعمال': 'business', 'ادارة اعمال': 'business', 'story': 'arabic', 'قصص': 'arabic',
+    'الأحياء': 'biology', 'الاحياء': 'biology' };
   /* خريطة صارمة: (كود المادة + الترم + العنوان الموحّد) → معرّف الدرس.
      بنقراها من فهرس المواد (subject-*.json) لأنه فيه المادة والترم والعنوان مع بعض. */
   const titleMap = new Map();
