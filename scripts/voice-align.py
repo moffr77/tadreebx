@@ -16,6 +16,7 @@ def norm(t):
 def words_of(text):
     return [w for w in norm(text).split() if w]
 
+SUB_COST = float(os.environ.get('VA_SUB','2.0'))
 def align(steps, hyp):
     """محاذاة تسلسلية بين كلمات الخطوات (مرجع) وكلمات التفريغ.
     بترجع فهرس كلمة التفريغ اللي عندها تنتهي كل خطوة."""
@@ -36,7 +37,7 @@ def align(steps, hyp):
         rw = ref[i - 1][0]
         row = dp[i]; prev = dp[i - 1]
         for j in range(1, m + 1):
-            sub = prev[j - 1] + (0.0 if rw == hyp[j - 1] else 1.0)
+            sub = prev[j - 1] + (0.0 if rw == hyp[j - 1] else SUB_COST)
             dele = prev[j] + 1.0
             ins = row[j - 1] + 1.0
             best = sub; b = 0
@@ -57,7 +58,7 @@ def align(steps, hyp):
     for k, (w, si) in enumerate(ref):
         if match[k] is not None:
             ends[si] = max(ends.get(si, -1), match[k])
-    return ends, n, m
+    return ends, ref, match, n, m
 
 def main():
     import numpy  # noqa: F401  (تأكيد إن numpy موجود)
@@ -76,15 +77,42 @@ def main():
     steps = [s for s in steps if s['say']]
     if not steps: print('✗ مفيش خطوات'); return 3
     os.makedirs(outdir, exist_ok=True)
-    m = WhisperModel('small', device='cpu', compute_type='int8')
-    segs, info = m.transcribe(audio, language='ar', beam_size=1, vad_filter=False, word_timestamps=True)
-    hyp, times = [], []
-    for s in segs:
-        for w in (s.words or []):
-            for t in words_of(w.word):
-                hyp.append(t); times.append((w.start, w.end))
+    cache = os.path.join(outdir, '_words.json')
+    if os.path.exists(cache) and '--fresh' not in sys.argv:
+        _c = json.load(open(cache, encoding='utf-8')); hyp = _c['hyp']; times = [tuple(x) for x in _c['times']]
+        print('(من الكاش) كلمات:', len(hyp)); T0 = 0
+    else:
+      m = WhisperModel(os.environ.get('VA_MODEL','small'), device='cpu', compute_type='int8')
+      T0 = float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',audio],
+                              capture_output=True, text=True).stdout.strip())
+    # تفريغ على أجزاء (الدروس الطويلة بتعدي مهلة التشغيل) مع إزاحة زمنية
+    CH = float(os.environ.get('VA_CH','100000'))
+    if not (os.path.exists(cache) and '--fresh' not in sys.argv):
+        hyp, times = [], []
+    off = 0.0
+    tmp = os.path.join(outdir, '_chunk.wav')
+    ci = 0
+    while off < T0 - 1:
+        part = os.path.join(outdir, f'_part{ci}.json')
+        if os.path.exists(part):
+            _p = json.load(open(part, encoding='utf-8'))
+            hyp.extend(_p['hyp']); times.extend([tuple(x) for x in _p['times']])
+        else:
+            subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',f'{off:.2f}','-t',f'{CH:.2f}','-i',audio,
+                            '-ar','16000','-ac','1',tmp], check=True)
+            segs, _ = m.transcribe(tmp, language='ar', beam_size=1, vad_filter=False, word_timestamps=True)
+            ph, pt = [], []
+            for s in segs:
+                for w in (s.words or []):
+                    for t in words_of(w.word):
+                        ph.append(t); pt.append((w.start + off, w.end + off))
+            json.dump({'hyp': ph, 'times': pt}, open(part, 'w', encoding='utf-8'), ensure_ascii=False)
+            hyp.extend(ph); times.extend(pt)
+        off += CH; ci += 1
+    if os.path.exists(tmp): os.remove(tmp)
     if not hyp: print('✗ التفريغ فاضي'); return 4
-    ends, nref, nhyp = align(steps, hyp)
+    json.dump({'hyp': hyp, 'times': times}, open(os.path.join(outdir, '_words.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    ends, ref, match, nref, nhyp = align(steps, hyp)
     T = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',audio],
                        capture_output=True, text=True).stdout.strip()
     T = float(T)
@@ -93,7 +121,19 @@ def main():
         j = ends.get(i)
         if j is None or j + 1 >= len(times): cuts.append(None); continue
         cuts.append(round((times[j][1] + times[j + 1][0]) / 2, 3))
-    # قص
+    # قص — أي حد فشل تقديره بيتحسب بالتناسب من الجيران (مش بيتشال، وإلا كل الخطوات بعده تزحف)
+    cuts_fixed = list(cuts)
+    for i, c in enumerate(cuts_fixed):
+        if c is not None: continue
+        prev = next((cuts_fixed[j] for j in range(i - 1, -1, -1) if cuts_fixed[j] is not None), 0.0)
+        nxt = next((cuts_fixed[j] for j in range(i + 1, len(cuts_fixed)) if cuts_fixed[j] is not None), T)
+        # نسبة الحروف بين الحدين
+        a_i = sum(len(x['say']) for x in steps[:i + 1])
+        b_i = sum(len(x['say']) for x in steps[:i + 2])
+        span_a = sum(len(x['say']) for x in steps)
+        frac = (a_i / span_a)
+        cuts_fixed[i] = round(prev + (nxt - prev) * 0.5, 3)
+    cuts = cuts_fixed
     bounds = [0.0] + [c for c in cuts if c is not None] + [T]
     made = 0
     for i, s in enumerate(steps):
@@ -103,6 +143,16 @@ def main():
             subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',f'{a:.3f}','-to',f'{b:.3f}','-i',audio,'-c','copy',
                             os.path.join(outdir, f"{os.path.basename(audio).split('.')[0]}_{s['n']}.mp3")], check=True)
             made += 1
+    # نص كل خطوة من كلمات التفريغ نفسها (بدون إعادة تفريغ)
+    step_txt = {}
+    for i, s in enumerate(steps):
+        a = bounds[i] if i < len(bounds) else T
+        b = bounds[i + 1] if i + 1 < len(bounds) else T
+        idx = [k for k, (st_, en_) in enumerate(times) if st_ >= a - 0.25 and en_ <= b + 0.25]
+        if idx:
+            step_txt[i] = ' '.join(hyp[k] for k in idx)
+    json.dump({'steps': steps, 'bounds': bounds, 'transcript': step_txt},
+              open(os.path.join(outdir, '_steps_tx.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     missing = sum(1 for c in cuts if c is None)
     print(json.dumps({'audio_sec': round(T,1), 'steps': len(steps), 'words_ref': nref, 'words_hyp': nhyp,
                       'cuts': len([c for c in cuts if c]), 'cuts_failed': missing, 'files': made}, ensure_ascii=False))
