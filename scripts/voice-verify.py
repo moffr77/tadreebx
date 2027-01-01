@@ -7,6 +7,10 @@
 """
 import sys, os, glob, json, re, subprocess
 
+def spoken(t):
+    # الحروف اللي بتتنطق بس — المسافات والعلامات مش كلام
+    return len(re.sub(r'[^\u0600-\u06FF]', '', t or ''))
+
 def dur(p):
     o = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],
                        capture_output=True, text=True).stdout.strip()
@@ -39,9 +43,9 @@ def main():
         for n, txt in sorted(want.items()):
             s = dur(files[n])
             if s < 1.0: print(f'✗ {lid} خطوة {n}: ملف {s:.1f} ث'); bad += 1; continue
-            cps = len(txt) / s
+            cps = spoken(txt) / s
             if cps > hi:
-                print(f'✗ {lid} خطوة {n}: {len(txt)} حرف في {s:.1f} ث = {cps:.1f} حرف/ث — أسرع من {hi} ⇒ نص ناقص من الصوت'); bad += 1
+                print(f'✗ {lid} خطوة {n}: {spoken(txt)} حرف منطوق في {s:.1f} ث = {cps:.1f} حرف/ث — أسرع من {hi} ⇒ نص ناقص من الصوت'); bad += 1
             elif lo and cps < lo:
                 print(f'⚠ {lid} خطوة {n}: {cps:.1f} حرف/ث — بطيء (تنبيه بس)')
     print('✓ كله عدّى' if not bad else f'✗ {bad} مشكلة — متتركّبش')

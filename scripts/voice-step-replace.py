@@ -22,6 +22,10 @@ def sim(a, b):
     if not A or not B: return 0.0
     return round(difflib.SequenceMatcher(None, A, B, autojunk=False).ratio(), 3)
 
+def spoken(t):
+    # الحروف اللي بتتنطق بس — المسافات والعلامات مش كلام
+    return len(re.sub(r'[^\u0600-\u06FF]', '', t or ''))
+
 def dur(p):
     return round(float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],
                   capture_output=True, text=True).stdout.strip() or 0), 2)
@@ -47,7 +51,7 @@ def main():
     i = ns.index(n)
     s_prev = sim(tr, steps[ns[i-1]]) if i > 0 else 0.0
     s_next = sim(tr, steps[ns[i+1]]) if i + 1 < len(ns) else 0.0
-    cps = round(len(steps[n])/d_new, 1) if d_new else 0
+    cps = round(spoken(steps[n])/d_new, 1) if d_new else 0
     print(json.dumps({'lesson': lid, 'step': n, 'old_sec': d_old, 'new_sec': d_new,
                       'delta_sec': round(d_new - d_old, 2), 'similarity': s,
                       'sim_prev': s_prev, 'sim_next': s_next,
