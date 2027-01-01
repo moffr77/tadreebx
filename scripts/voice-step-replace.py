@@ -56,9 +56,17 @@ def main():
                       'delta_sec': round(d_new - d_old, 2), 'similarity': s,
                       'sim_prev': s_prev, 'sim_next': s_next,
                       'chars': len(steps[n]), 'chars_per_sec': cps}, ensure_ascii=False))
-    # البوابة: حرف/ثانية الأول، وبعدها التشابه مع الجيران
-    if cps < 10 or cps > 20:
-        print(f'✗ حرف/ثانية {cps} خارج ١٠–٢٠ — النص ناقص أو زايد · مرفوض'); return 4
+    # البوابة: فوق ٢٠ مرفوض دايمًا · ١٠–٢٠ مقبول · ٧–١٠ مقبول لو المدة زادت ١٫٥× · تحت ٧ مرفوض
+    if cps > 20:
+        print(f'✗ حرف/ثانية {cps} فوق ٢٠ — نص ناقص · مرفوض'); return 4
+    if cps < 7:
+        print(f'✗ حرف/ثانية {cps} تحت ٧ — وقفات زيادة أو نص مش متكلم · مرفوض'); return 4
+    if cps < 10:
+        grew = d_old > 0 and d_new >= 1.5 * d_old
+        far = max(s_prev, s_next) <= s + 0.05
+        if not (grew and far):
+            print(f'✗ حرف/ثانية {cps} (٧–١٠) بس المدة مش أطول ١٫٥× ({d_old}→{d_new}) أو التشابه مع الجيران قريب ({s_prev}/{s_next}) · مرفوض'); return 4
+        print(f'✓ مقبول: بطيء ({cps} حرف/ث) بس المدة زادت من {d_old} لـ{d_new} ث والجيران بعيدين')
     if s < 0.6:
         best = max(s_prev, s_next)
         if best > s + 0.05:
