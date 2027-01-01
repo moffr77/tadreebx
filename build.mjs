@@ -404,18 +404,43 @@ if (audioSrc) {
     console.error('✗✗ البناء اتوقف: اتنسخ ' + copied + ' ملف صوت من ' + audioFiles + ' — dist/audio ناقص.');
     process.exit(1);
   }
-  /* بوابة المحتوى: مفيش صوت لدرس نصه مش نضيف (صوت على نص مبعتر أسوأ من مفيش صوت) */
+  /* بوابة الصوت: الصوت بيتولّد من board.steps[].say — فالبوابة تفحص الـsay نفسه،
+     مش textMode بتاع الدرس (درس شرحه صور صفحات ممكن يكون الـsay بتاعه نضيف تمامًا).
+     تمنع بس لو الخطوة نفسها مش مفهومة، وتقول السبب برقم ونوع. */
   try {
-    const bad = new Set();
-    for (const f of fs.readdirSync(CONTENT_SRC).filter(f => /^subject-.*\.json$/.test(f))) {
-      const sub = JSON.parse(fs.readFileSync(path.join(CONTENT_SRC, f), 'utf8'));
-      for (const L of (sub.lessons || [])) if (L.textMode && L.textMode !== 'text') bad.add(L.id);
+    const sayWhy = (say) => {
+      const w = [];
+      const s = String(say == null ? '' : say);
+      if (!s.trim()) w.push('فاضي');
+      else if (s.trim().length < 40) w.push('قصير');
+      if (/\[\?\]/.test(s)) w.push('علامة [?]');
+      if (/\^\(/.test(s)) w.push('^(…)');
+      if (/&lt;|&gt;|&amp;/.test(s)) w.push('كيان HTML');
+      if (/[\uE000-\uF8FF]/.test(s)) w.push('رمز خاص');
+      if (/(.)\1{4,}/.test(s)) w.push('تكرار حرف');
+      return w;
+    };
+    for (const id of fs.readdirSync(OUT_AUDIO)) {
+      const dir = path.join(OUT_AUDIO, id);
+      let isDir = false; try { isDir = fs.statSync(dir).isDirectory(); } catch (e) {}
+      if (!isDir) continue;
+      const lp = path.join(CONTENT_SRC, 'lesson-' + id + '.json');
+      if (!fs.existsSync(lp)) continue;
+      let L = null; try { L = JSON.parse(fs.readFileSync(lp, 'utf8')); } catch (e) { continue; }
+      const st = (L.board && L.board.steps) || [];
+      if (!st.length) continue;                 /* مفيش سبورة → مفيش أساس للحكم، سيب الصوت */
+      const bad = [], reasons = {};
+      for (const s of st) {
+        const w = sayWhy(s.say);
+        if (w.length) { bad.push(s.n); for (const x of w) reasons[x] = (reasons[x] || 0) + 1; }
+      }
+      if (bad.length) {
+        fs.rmSync(dir, { recursive: true, force: true });
+        const whyTxt = Object.keys(reasons).map((k) => k + '×' + reasons[k]).join(' · ');
+        console.log('audio blocked: ' + id + ' — ' + bad.length + '/' + st.length + ' خطوة مكسورة (' + whyTxt + ') · أرقام: ' + bad.slice(0, 8).join(','));
+      }
     }
-    for (const id of bad) {
-      const d = path.join(OUT_AUDIO, id);
-      if (fs.existsSync(d)) { fs.rmSync(d, { recursive: true, force: true }); console.log('audio blocked (text not clean):', id); }
-    }
-  } catch (e) {}
+  } catch (e) { console.log('فحص نص الصوت: ' + e.message); }
   if (fs.existsSync(path.join(audioSrc, 'durations.json'))) fs.copyFileSync(path.join(audioSrc, 'durations.json'), path.join(OUT_AUDIO, 'durations.json'));
   if (fs.existsSync(path.join(audioSrc, 'manifest.json'))) fs.copyFileSync(path.join(audioSrc, 'manifest.json'), path.join(OUT_AUDIO, 'manifest.json'));
 }
