@@ -304,6 +304,23 @@ if (fs.existsSync(CONTENT_SRC)) {
       }
       if (touched) fs.writeFileSync(fp, JSON.stringify(sj));
     }
+    /* إخفاء دروس معيّنة من العرض فقط (بدون حذف الملفات): قائمة hidden-lessons.json */
+    let hiddenN = 0;
+    try {
+      const hf = '/downloads/lists/hidden-lessons.json';
+      if (fs.existsSync(hf)) {
+        const hj = JSON.parse(fs.readFileSync(hf, 'utf8'));
+        const hid = new Set([...(hj.hidden?.empty || []), ...(hj.hidden?.duplicate || [])]);
+        for (const f of fs.readdirSync(OUT_DATA).filter(f => /^subject-.*[.]json$/.test(f))) {
+          const fp = path.join(OUT_DATA, f);
+          const sj = JSON.parse(fs.readFileSync(fp, 'utf8'));
+          const b4 = (sj.lessons || []).length;
+          sj.lessons = (sj.lessons || []).filter(l => !hid.has(l.id));
+          if (sj.lessons.length !== b4) { fs.writeFileSync(fp, JSON.stringify(sj)); hiddenN += b4 - sj.lessons.length; }
+        }
+        console.log('إخفاء من العرض:', hid.size, 'درس · اتشال', hiddenN, 'من فهارس المواد (الملفات موجودة زي ما هي)');
+      }
+    } catch (e) { console.error('✗✗ البناء اتوقف: إخفاء الدروس فشل — ' + e.message); process.exit(1); }
     /* مفيش مادة فاضية، والأرقام تساوي اللي الطالب بيشوفه */
     const lessonN = fs.readdirSync(OUT_DATA).filter(f => /^lesson-.*[.]json$/.test(f)).length;
     const before = (mf.subjects || []).length;
