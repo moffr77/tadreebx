@@ -35,6 +35,11 @@ log "• بناء الويب…"
   || die "بناء الويب فشل"
 WEB_DIR="$(ls -dt "$REPO_DIR"/dist.new.* 2>/dev/null | head -1)"
 [ -n "$WEB_DIR" ] || die "مفيش مخرج بناء ويب (dist.new.*)"
+# وضع slim: الـAPK ياخد النسخة الخفيفة (فهارس بس) — مش البناء الكامل
+if [ "$APK_MODE" = "slim" ]; then
+  [ -s "$REPO_DIR/dist.slim/index.html" ] || die "dist.slim مش موجود — البناء مطلعوش"
+  WEB_DIR="$REPO_DIR/dist.slim"
+fi
 log "✓ الويب: $WEB_DIR"
 
 # ٢ب) مزامنة Capacitor: بتولّد ملفات الكوردوفا (cordova.variables.gradle) وبتحدّث webDir
@@ -74,6 +79,10 @@ ln -sfn "$REPO_DIR/node_modules" "$WORK_DIR/node_modules"
 
 # ٤) الجرادي (detached: أول تشغيل بينزّل Gradle نفسه)
 cd "$WORK_DIR/android"
+# مسح مخرجات بناء قديمة — وإلا find بيلقط APK قديم وبيطبع sha غلط
+rm -rf "$WORK_DIR/android/app/build"
+MARKER="$WORK_DIR/.apk-marker"
+touch "$MARKER"
 log "• Gradle $VARIANT…"
 if [ "$VARIANT" = "release" ]; then TASK="assembleRelease"; else TASK="assembleDebug"; fi
 setsid nohup ./gradlew "$TASK" --console=plain > "$WORK_DIR/gradle.log" 2>&1 < /dev/null &
@@ -88,7 +97,7 @@ if ! grep -q "BUILD SUCCESSFUL" "$WORK_DIR/gradle.log"; then
 fi
 
 # ٥) الـAPK
-SRC_APK="$(find "$WORK_DIR/android/app/build/outputs/apk" -name '*.apk' | head -1)"
+SRC_APK="$(find "$WORK_DIR/android/app/build/outputs/apk" -name '*.apk' -newer "$MARKER" | head -1)"
 [ -n "$SRC_APK" ] || die "مفيش APK بعد النجاح"
 mkdir -p "$(dirname "$OUT_APK")"
 cp "$SRC_APK" "$OUT_APK"
