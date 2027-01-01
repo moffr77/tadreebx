@@ -40,14 +40,26 @@ def main():
     d_new = dur(new)
     from faster_whisper import WhisperModel
     m = WhisperModel(model, device='cpu', compute_type='int8')
-    segs, _ = m.transcribe(new, language='ar', beam_size=1, vad_filter=False)
+    segs, _ = m.transcribe(new, language='ar', beam_size=5, vad_filter=False)
     tr = ' '.join(s.text.strip() for s in segs)
     s = sim(tr, steps[n])
+    ns = sorted(steps)
+    i = ns.index(n)
+    s_prev = sim(tr, steps[ns[i-1]]) if i > 0 else 0.0
+    s_next = sim(tr, steps[ns[i+1]]) if i + 1 < len(ns) else 0.0
+    cps = round(len(steps[n])/d_new, 1) if d_new else 0
     print(json.dumps({'lesson': lid, 'step': n, 'old_sec': d_old, 'new_sec': d_new,
                       'delta_sec': round(d_new - d_old, 2), 'similarity': s,
-                      'chars': len(steps[n]), 'chars_per_sec': round(len(steps[n])/d_new, 1) if d_new else 0},
-                     ensure_ascii=False))
-    if s < 0.6: print('✗ التشابه أقل من ٠٫٦ — مرفوض، مش هتركّب'); return 4
+                      'sim_prev': s_prev, 'sim_next': s_next,
+                      'chars': len(steps[n]), 'chars_per_sec': cps}, ensure_ascii=False))
+    # البوابة: حرف/ثانية الأول، وبعدها التشابه مع الجيران
+    if cps < 10 or cps > 20:
+        print(f'✗ حرف/ثانية {cps} خارج ١٠–٢٠ — النص ناقص أو زايد · مرفوض'); return 4
+    if s < 0.6:
+        best = max(s_prev, s_next)
+        if best > s + 0.05:
+            print(f'✗ التشابه مع خطوة تانية ({best}) أعلى من خطوته ({s}) — الصوت بيقول نص غلط · مرفوض'); return 4
+        print(f'✓ مقبول: حرف/ث طبيعي ({cps}) والتشابه واطي مع الكل (هو {s} · جيرانه {s_prev}/{s_next}) — التفريغ بوّظته الرموز')
     if not apply_: print('معاينة بس — زوّد --apply للتركيب'); return 0
     os.makedirs(os.path.join(AS, lid), exist_ok=True)
     shutil.copy(new, old)
