@@ -19,7 +19,10 @@
  "remote": {
   "base": "https://moffr77.github.io/tadreebx/",
   "pages": 3437,
-  "mp3": 340
+  "mp3": 2741,
+  "lessonsWithAudio": 149,
+  "audioSteps": 2616,
+  "totalLessons": 503
  },
  "urlVersioned": "https://github.com/moffr77/tadreebx/releases/download/v1.4.1/TadreebX-1.4.1.apk"
 }
