@@ -55,10 +55,12 @@ def align(steps, hyp):
         elif b == 1: i -= 1
         else: j -= 1
     ends = {}
+    starts = {}
     for k, (w, si) in enumerate(ref):
         if match[k] is not None:
             ends[si] = max(ends.get(si, -1), match[k])
-    return ends, ref, match, n, m
+            if si not in starts: starts[si] = match[k]
+    return ends, starts, ref, match, n, m
 
 def main():
     import numpy  # noqa: F401  (تأكيد إن numpy موجود)
@@ -112,15 +114,44 @@ def main():
     if os.path.exists(tmp): os.remove(tmp)
     if not hyp: print('✗ التفريغ فاضي'); return 4
     json.dump({'hyp': hyp, 'times': times}, open(os.path.join(outdir, '_words.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-    ends, ref, match, nref, nhyp = align(steps, hyp)
+    ends, starts, ref, match, nref, nhyp = align(steps, hyp)
     T = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',audio],
                        capture_output=True, text=True).stdout.strip()
     T = float(T)
     cuts = []
-    for i, s in enumerate(steps[:-1]):
-        j = ends.get(i)
-        if j is None or j + 1 >= len(times): cuts.append(None); continue
-        cuts.append(round((times[j][1] + times[j + 1][0]) / 2, 3))
+    ranges, k = [], 0
+    for s_ in steps:
+        L = len(words_of(s_['say'])); ranges.append((k, k + L)); k += L
+    NREF = k
+    anchored = [match[x] is not None for x in range(NREF)]
+
+    def anchor_before(x):
+        """آخر كلمة مرجع مطابقة قبل الفهرس x"""
+        for y in range(min(x, NREF) - 1, -1, -1):
+            if anchored[y]: return y
+        return None
+
+    def anchor_after(x):
+        for y in range(max(0, x), NREF):
+            if anchored[y]: return y
+        return None
+
+    for i in range(len(steps) - 1):
+        a_ref = anchor_before(ranges[i][1])          # آخر مرساة في الخطوة i أو قبلها
+        b_ref = anchor_after(ranges[i + 1][0])       # أول مرساة في الخطوة i+1 أو بعدها
+        tA = times[match[a_ref]][1] if a_ref is not None else 0.0
+        tB = times[match[b_ref]][0] if b_ref is not None else T
+        # كلمات مرجع غير مطابقة بين المرساتين: ذيل الخطوة i ورأس الخطوة i+1
+        lo_r = (a_ref + 1) if a_ref is not None else 0
+        hi_r = b_ref if b_ref is not None else NREF
+        tail_n = sum(1 for y in range(lo_r, min(hi_r, ranges[i][1])) if not anchored[y])
+        head_n = sum(1 for y in range(max(lo_r, ranges[i + 1][0]), hi_r) if not anchored[y])
+        span = max(0.0, tB - tA)
+        if tail_n + head_n > 0:
+            c = tA + span * tail_n / (tail_n + head_n)
+        else:
+            c = tA + span * 0.5
+        cuts.append(round(min(max(c, tA), tB), 3))
     # قص — أي حد فشل تقديره بيتحسب بالتناسب من الجيران (مش بيتشال، وإلا كل الخطوات بعده تزحف)
     cuts_fixed = list(cuts)
     for i, c in enumerate(cuts_fixed):
@@ -134,12 +165,41 @@ def main():
         frac = (a_i / span_a)
         cuts_fixed[i] = round(prev + (nxt - prev) * 0.5, 3)
     cuts = cuts_fixed
-    bounds = [0.0] + [c for c in cuts if c is not None] + [T]
+    # ضمان إن كل خطوة ليها مدة معقولة — حد متساوٍ أو مقلوب بيخفّي خطوة كاملة من الملفات
+    MINLEN = float(os.environ.get('VA_MIN', '0.6'))
+    n = len(cuts)
+    for i in range(n):
+        lo = (cuts[i - 1] if i > 0 else 0.0) + MINLEN
+        if cuts[i] < lo: cuts[i] = round(lo, 3)
+    for i in range(n - 1, -1, -1):
+        hi = (cuts[i + 1] if i + 1 < n else T) - MINLEN
+        if cuts[i] > hi: cuts[i] = round(hi, 3)
+    # إصلاح: خطوة اتقصّت أقصر بكتير من نصها (غلطة محاذاة) بتاخد وقت من جيرانها
+    chars = [max(1, len(s_['say'])) for s_ in steps]
+    rate = T / max(1, sum(chars))
+    exp = [c * rate for c in chars]
+    b = [0.0] + cuts + [T]
+    for _ in range(4):
+        for i in range(len(steps)):
+            want = exp[i]; dur = b[i + 1] - b[i]
+            if dur >= 0.6 * want: continue
+            need = 0.6 * want - dur
+            tp = tn = 0.0
+            if i > 0:
+                slack = (b[i] - b[i - 1]) - 0.6 * exp[i - 1]
+                tp = min(need / 2, max(0.0, slack))
+            if i + 1 < len(steps):
+                slack = (b[i + 2] - b[i + 1]) - 0.6 * exp[i + 1]
+                tn = min(need / 2, max(0.0, slack))
+            b[i] -= tp; b[i + 1] += tn
+    cuts = [round(x, 3) for x in b[1:-1]]
+    bounds = b
     made = 0
     for i, s in enumerate(steps):
         if i < len(bounds) - 1:
             a, b = bounds[i], bounds[i + 1]
-            if b - a < 0.2: continue
+            if b - a < 0.2:
+                print('✗ خطوة %s مدة %.2f ث — وقفت' % (s['n'], b - a), file=sys.stderr); return 5
             subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',f'{a:.3f}','-to',f'{b:.3f}','-i',audio,'-c','copy',
                             os.path.join(outdir, f"{os.path.basename(audio).split('.')[0]}_{s['n']}.mp3")], check=True)
             made += 1
