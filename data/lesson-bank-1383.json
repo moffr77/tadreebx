@@ -1,1 +1,27 @@
-{"id":"bank-1383","title":"5-28 رامدلا","title_source":"bank","subject":"chemistry","unit":"","term":2,"mode":"text","source":{"book":"","page":null,"pageEnd":null,"ref":"","chunk":"","vision":false},"text":[],"textRatio":0,"authored":false,"textMode":"text","board":{"title":"5-28 رامدلا","steps":[]},"quiz":[{"qid":66253,"q":"ما قيمة enthalpy of formation الناتجة لحساب البروبان في النص؟","options":["-2219 kJ/mol","-394 kJ/mol","-107 kJ/mol","-286 kJ/mol"],"a":2,"why":"القيمة المحسوبة لمحتوى التكوين القياسي للبروبان هي -107 كيلوجول لكل مول.","chunk":{"page":82,"chunk":null},"verified":true},{"qid":66259,"q":"ما المجموع الكلي لطاقات تفكك الروابط المحسوبة لبخار الماء قبل قسمتها على عدد الروابط؟","options":["242 kJ","436 kJ","498 kJ","927 kJ"],"a":3,"why":"المجموع الناتج عن الحسابات هو 436 kJ + 249 kJ + 242 kJ ويساوي 927 كيلوجول.","chunk":{"page":82,"chunk":null},"verified":true},{"qid":66261,"q":"ما متوسط طاقة الرابطة لـ O-H المقدرة بعد التقريب في الحسابات؟","options":["498 kJ/mol","464 kJ/mol","242 kJ/mol","436 kJ/mol"],"a":1,"why":"القيمة المقربة لطاقة رابطة O-H الناتجة من الحسابات هي 464 كيلوجول لكل مول.","chunk":{"page":82,"chunk":null},"verified":true},{"qid":66267,"q":"ما الحالة الفيزيائية للإيثانول في المعادلة التدريبية لاحتراقه؟","options":["غاز (g)","سائل (l)","محلول مائي (aq)","صلب (s)"],"a":1,"why":"تم تمثيل الإيثانول في المعطيات بالحالة السائلة C2H5OH(l).","chunk":{"page":82,"chunk":null},"verified":true},{"qid":66278,"q":"ما هو مقدار طاقة رابطة الثنائي الأكسجين O=O الواردة في البيانات؟","options":["498 كيلوجول/مول","436 كيلوجول/مول","463 كيلوجول/مول","286 كيلوجول/مول"],"a":0,"why":"طاقة رابطة جزيء الأكسجين O=O المذكورة في النص هي 498 كيلوجول/مول.","chunk":{"page":83,"chunk":null},"verified":true},{"qid":66283,"q":"ما هو الهدف النهائي المطلوب حسابه في مسألة تحدي التفكير؟","options":["حرارة تكوين الماء","حرارة احتراق الكربون","حرارة تكوين الميثان","حرارة احتراق الإيثان"],"a":2,"why":"المطلوب في تحدي التفكير هو تحديد enthalpy of formation للميثان.","chunk":{"page":83,"chunk":null},"verified":true},{"qid":66289,"q":"ما هي الحالة allotropic للكربون المستخدمة كأساس في التفاعلات الحرارية المعطاة؟","options":["الجرافيت (Graphite)","الفوليرين (Fullerene)","الماس (Diamond)","الكربون الأمورفي (Amorphous)"],"a":0,"why":"الصورة القياسية المستقرة للكربون المستخدمة في المعادلات هي الجرافيت (graphite).","chunk":{"page":83,"chunk":null},"verified":true},{"qid":66290,"q":"ما هو عدد مولات الأكسجين اللازمة لاحتراق مول واحد من الإيثان كاملة؟","options":["مول واحد","مولان اثنان","ثلاثة مولات ونصف","سبعة مولات"],"a":2,"why":"احتراق مول من C2H6 يتطلب 3.5 مول من غاز O2 لإنتاج CO2 و H2O.","chunk":{"page":83,"chunk":null},"verified":true}],"audioSteps":0,"explanations":[{"kind":"simple","text":"أهلاً بك يا بطل الصف الثاني الثانوي في درس الخلايا الكهروكيميائية. يوضح لنا النص أن البطاريات التي نستخدمها في حياتنا اليومية تعتمد على تفاعلات كيميائية بسيطة لإنتاج طاقة كهربائية. هذه الخلايا تمد المستشفيات وشبكات الاتصالات والسيارات بالطاقة اللازمة للعمل وقت الحاجة.","page":83,"quote":"Imagine that a power outage suddenly occurs in your city. Within seconds, millions of people depend on batteries, generators, and backup power systems"},{"kind":"deep","text":"درسنا اليوم يركز على الخلية الكهروكيميائية مثل خلايا دانيال التي تحول الطاقة الكيميائية إلى طاقة كهربائية من خلال تفاعل أكسدة واختزال تلقائي. تحدث عملية الأكسدة عند الأنود بينما تحدث عملية الاختزال عند الكاثود. هذه المبادئ هي الأساس العلمي الذي تقوم عليه جميع البطاريات الحديثة التي نعتمد عليها.","page":83,"quote":"An electrochemical cell converts chemical energy into electrical energy through a spontaneous redox reaction in which oxidation occurs at the anode and reduction occurs at the cathode."},{"kind":"example","text":"يمكننا إجراء تجربة استكشافية بسيطة في الفصل باستخدام ثمرة ليمون أو بطاطس أو برتقال مع مسمار مجلفن من الزنك وقطعة أو شريط من النحاس وأسلاك توصيل. عند إدخال المسمار وشريط النحاس في الفاكهة وتوصيل الأسلاك، سنلاحظ إنتاج طاقة كهربائية يمكنها إضاءة مصباح ليد صغير.","page":83,"quote":"Materials • Lemon, potato, or orange • Galvanized nail (zinc-coated) • Small LED • Copper coin or copper strip • Connecting wires"}]}
+{
+ "id": "bank-1383",
+ "title": "5-28 رامدلا",
+ "title_source": "bank",
+ "subject": "chemistry",
+ "unit": "",
+ "term": 2,
+ "mode": "text",
+ "source": {
+  "book": "",
+  "page": null,
+  "pageEnd": null,
+  "ref": "",
+  "chunk": "",
+  "vision": false
+ },
+ "text": [],
+ "textRatio": 0,
+ "authored": false,
+ "textMode": "text",
+ "board": {
+  "title": "5-28 رامدلا",
+  "steps": []
+ },
+ "quiz": [],
+ "audioSteps": 0
+}

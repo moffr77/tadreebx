@@ -1,1 +1,27 @@
-{"id":"bank-1836","title":"Chapter 2: Professor Challenger's Secret","title_source":"bank","subject":"arabic","unit":"","term":1,"mode":"text","source":{"book":"","page":null,"pageEnd":null,"ref":"","chunk":"","vision":false},"text":[],"textRatio":0,"authored":false,"textMode":"text","board":{"title":"Chapter 2: Professor Challenger's Secret","steps":[]},"quiz":[{"qid":75859,"q":"What did Challenger ask Malone to promise before showing him the sketchbook?","options":["To destroy the sketchbook after reading","To keep the location secret forever","Not to publish it without his permission","To bring more evidence from the Amazon"],"a":2,"why":"تشالرنجر طلب من مالون أن لا ينشر ما سيشاهده دون إذنه.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75860,"q":"Who was the dying American that Challenger found in the remote village?","options":["John Malone","Maple White","Edward Challenger","Professor Grant"],"a":1,"why":"المقال يذكر أن الأمريكي الميت كان يدعى مابل وايت.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75861,"q":"What natural formation acted as a barrier protecting the plateau?","options":["A deep river","A thick swamp","High red cliffs","A volcanic crater"],"a":2,"why":"المنحدرات الحمراء العالية شكلت حاجزًا طبيعيًا للمنصة.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75862,"q":"Which prehistoric creature did Challenger identify from the wing fragment?","options":["Stegosaurus","Ichthyosaur","Dimetrodon","Pterodactyl"],"a":3,"why":"تشالرنجر قارن العظم مع صورة البتروداكتيل واعتبره كذلك.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75863,"q":"What was drawn on top of the separate rock tower in White's sketch?","options":["A tree","A nest","A cave","A statue"],"a":0,"why":"الرسمة أظهرت شجرة على قمة البرج الصخري.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75864,"q":"How did Challenger locate the red cliffs described in the sketchbook?","options":["He used a helicopter","He was guided by local villagers","He followed White's clues in the sketchbook","He followed a river upstream"],"a":2,"why":"تشالرنجر تبع مسار وايت باستخدام الأدلة الموجودة في الدفتر.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75865,"q":"What happened to most of Challenger's photographs of the plateau?","options":["They were stolen by thieves","They were damaged in a river accident","They were lost in the jungle","They were burned in a fire"],"a":1,"why":"النص يوضح أن معظم الصور تضررت في حادث نهر.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75866,"q":"When Malone first saw the dark shape on the tree, what did he suggest it might be?","options":["A bird","A monkey","A lizard","A bat"],"a":0,"why":"مالون اقترح أن الشكل الداكن قد يكون طائرًا.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75867,"q":"Why did Challenger refuse to give exact directions to other scientists?","options":["People accused him of creating false photographs","He wanted to keep the location secret forever","He feared theft of the specimens","He lacked proper maps"],"a":0,"why":"بعد انتقادات الناس للصور الزائفة رفض تشالرنجر إعطاء تفاصيل دقيقة.","chunk":{"page":10,"chunk":null},"verified":true},{"qid":75868,"q":"What event was scheduled at the Zoological Institute the evening after Malone left?","options":["A press conference","A scientific exhibition","A debate among paleontologists","A public lecture by a well‑known speaker"],"a":3,"why":"تشالرنجر أخبر مالون عن محاضرة عامة ستُعقد في المعهد.","chunk":{"page":10,"chunk":null},"verified":true}],"audioSteps":0,"explanations":[{"kind":"simple","text":"بدأ البروفيسور تشالنجر يسأل الراوي أسئلة صعبة في العلوم ليختبر معلوماته. عندما فشل الراوي في الإجابة، اعترف أخيراً بأنه صحفي. غضب تشالنجر جداً وتشاجر الاثنان حتى وصلا إلى الشارع أمام المارة. لكن الراوي لم يحرر ضده شكراً، مما جعل تشالنجر يحترمه قليلاً ويدعوه للداخل.","page":10,"quote":"For one silent second, nothing happened. Then Challenger rose from his chair like a storm."},{"kind":"deep","text":"أظهر تشالنجر للراوي مذكرة تخص أمريكياً ميتاً يدعى ميبل وات، تحتوي على رسومات غريبة لمنطقة في الأمازون ذات جرف صخري وعملاق يشبه الديناصور. وضح البروفيسور أنه ذهب بنفسه وتأكد من وجود مخلوقات غريبة وعرض عليه قطعة جناح حقيقية لحيوان من عصور ما قبل التاريخ. هذا الإثبات جعل الراوي يقتنع بأن الحيوانات القديمة ربما ما زالت حية.","page":12,"quote":"At first I thought it might come from a giant bat. Challenger pointed out the structure of the bone and compared it with a diagram in a zoology book. Slowly I understood what he was saying."},{"kind":"example","text":"عندما يواجه الإنسان اتهامات بالكذب لمجرد أن الناس لا يصدقون ما رآه، يشعر بالغضب الشديد ورفض تقديم الأدلة للمستهزئين تماماً كما فعل تشالنجر عندما سخر منه الناس في لندن ورفض إعطائهم الاتجاهات الدقيقة.","page":13,"quote":"He had tried to speak publicly after returning to London, but people had accused him of creating false photographs, and demanded exact directions."}]}
+{
+ "id": "bank-1836",
+ "title": "Chapter 2: Professor Challenger's Secret",
+ "title_source": "bank",
+ "subject": "arabic",
+ "unit": "",
+ "term": 1,
+ "mode": "text",
+ "source": {
+  "book": "",
+  "page": null,
+  "pageEnd": null,
+  "ref": "",
+  "chunk": "",
+  "vision": false
+ },
+ "text": [],
+ "textRatio": 0,
+ "authored": false,
+ "textMode": "text",
+ "board": {
+  "title": "Chapter 2: Professor Challenger's Secret",
+  "steps": []
+ },
+ "quiz": [],
+ "audioSteps": 0
+}

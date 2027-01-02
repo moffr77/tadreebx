@@ -1,0 +1,1616 @@
+{
+ "bank-1714": {
+  "bot": 1714,
+  "botLesson": "الوحدة الثامنة: حسابات الشراكة",
+  "questions": 179,
+  "explanations": 3
+ },
+ "accounting-1507": {
+  "bot": 1712,
+  "botLesson": "الوحدة السادسة: السجلات غير المكتملة ونظم الرقابة المحاسبية",
+  "questions": 165,
+  "explanations": 3
+ },
+ "bank-1716": {
+  "bot": 1716,
+  "botLesson": "الوحدة العاشرة: تحليل القوائم المالية وتفسيرها",
+  "questions": 236,
+  "explanations": 3
+ },
+ "bank-1713": {
+  "bot": 1876,
+  "botLesson": "الوحدة السابعة: الإهلاك والمخصصات واستبعاد الأصول",
+  "questions": 170,
+  "explanations": 3
+ },
+ "bank-1715": {
+  "bot": 1715,
+  "botLesson": "الوحدة التاسعة: الشركات ذات المسؤولية المحدودة والمنظمات غير الهادفة للربح",
+  "questions": 151,
+  "explanations": 3
+ },
+ "bank-1712": {
+  "bot": 1712,
+  "botLesson": "الوحدة السادسة: السجلات غير المكتملة ونظم الرقابة المحاسبية",
+  "questions": 165,
+  "explanations": 3
+ },
+ "story-4-1": {
+  "bot": 1828,
+  "botLesson": "الأرض",
+  "questions": 157,
+  "explanations": 3
+ },
+ "story-1-1": {
+  "bot": 1825,
+  "botLesson": "حكايات الغريب",
+  "questions": 154,
+  "explanations": 3
+ },
+ "ar1-1-3": {
+  "bot": 1675,
+  "botLesson": "العلم نور",
+  "questions": 449,
+  "explanations": 3
+ },
+ "ar1-2-3": {
+  "bot": 1678,
+  "botLesson": "أثر الكلمة وحفظ اللسان (نص شعري)",
+  "questions": 454,
+  "explanations": 3
+ },
+ "story-2-1": {
+  "bot": 1826,
+  "botLesson": "عودة الروح",
+  "questions": 158,
+  "explanations": 3
+ },
+ "bank-1675": {
+  "bot": 1675,
+  "botLesson": "العلم نور",
+  "questions": 449,
+  "explanations": 3
+ },
+ "ar1-1-2": {
+  "bot": 1674,
+  "botLesson": "الخلق جوهر الفضيلة",
+  "questions": 450,
+  "explanations": 3
+ },
+ "bank-1826": {
+  "bot": 1826,
+  "botLesson": "عودة الروح",
+  "questions": 158,
+  "explanations": 3
+ },
+ "bank-1829": {
+  "bot": 1829,
+  "botLesson": "شمس وليل",
+  "questions": 167,
+  "explanations": 3
+ },
+ "story-3-1": {
+  "bot": 1827,
+  "botLesson": "كفاح طيبة",
+  "questions": 161,
+  "explanations": 3
+ },
+ "bank-1827": {
+  "bot": 1827,
+  "botLesson": "كفاح طيبة",
+  "questions": 161,
+  "explanations": 3
+ },
+ "ar1-3-3": {
+  "bot": 1681,
+  "botLesson": "يا أخي الإنسان (نص شعري)",
+  "questions": 532,
+  "explanations": 3
+ },
+ "ar1-3-2": {
+  "bot": 1680,
+  "botLesson": "الحرية الفكرية",
+  "questions": 238,
+  "explanations": 3
+ },
+ "ar1-1-1": {
+  "bot": 1673,
+  "botLesson": "العلم بين القانون والضمير",
+  "questions": 457,
+  "explanations": 3
+ },
+ "story-8-1": {
+  "bot": 1832,
+  "botLesson": "عبقرية عمر",
+  "questions": 163,
+  "explanations": 3
+ },
+ "story-5-1": {
+  "bot": 1829,
+  "botLesson": "شمس وليل",
+  "questions": 167,
+  "explanations": 3
+ },
+ "bank-1830": {
+  "bot": 1830,
+  "botLesson": "العبرات",
+  "questions": 152,
+  "explanations": 3
+ },
+ "bank-1831": {
+  "bot": 1831,
+  "botLesson": "وا إسلاماه",
+  "questions": 168,
+  "explanations": 3
+ },
+ "bank-1833": {
+  "bot": 1833,
+  "botLesson": "رجل تحت الصفر",
+  "questions": 160,
+  "explanations": 3
+ },
+ "story-9-1": {
+  "bot": 1833,
+  "botLesson": "رجل تحت الصفر",
+  "questions": 160,
+  "explanations": 3
+ },
+ "bank-1832": {
+  "bot": 1832,
+  "botLesson": "عبقرية عمر",
+  "questions": 163,
+  "explanations": 3
+ },
+ "story-6-1": {
+  "bot": 1830,
+  "botLesson": "العبرات",
+  "questions": 152,
+  "explanations": 3
+ },
+ "bank-1896": {
+  "bot": 1896,
+  "botLesson": "الوحدة الرابعة: البيئة الداخلية والخارجية",
+  "questions": 165,
+  "explanations": 3
+ },
+ "business-1578": {
+  "bot": 1813,
+  "botLesson": "حدود البيانات والتفكير الاستراتيجي",
+  "questions": 275,
+  "explanations": 3
+ },
+ "bank-1709": {
+  "bot": 1709,
+  "botLesson": "الوحدة الثامنة: إدارة الموارد البشرية",
+  "questions": 151,
+  "explanations": 3
+ },
+ "bank-1894": {
+  "bot": 1894,
+  "botLesson": "الوحدة الثانية: أنواع منظمات الأعمال",
+  "questions": 166,
+  "explanations": 3
+ },
+ "bank-1799": {
+  "bot": 1799,
+  "botLesson": "بحوث التسويق",
+  "questions": 158,
+  "explanations": 3
+ },
+ "bank-1893": {
+  "bot": 1893,
+  "botLesson": "الوحدة الأولى: مدخل إلى الأعمال وغايتها",
+  "questions": 422,
+  "explanations": 3
+ },
+ "bank-1800": {
+  "bot": 1800,
+  "botLesson": "تجزئة السوق والاستهداف",
+  "questions": 355,
+  "explanations": 3
+ },
+ "bank-1895": {
+  "bot": 1895,
+  "botLesson": "الوحدة الثالثة: الأهداف وأصحاب المصلحة",
+  "questions": 273,
+  "explanations": 3
+ },
+ "bank-1802": {
+  "bot": 1802,
+  "botLesson": "طرق الإنتاج",
+  "questions": 167,
+  "explanations": 3
+ },
+ "bank-1806": {
+  "bot": 1806,
+  "botLesson": "نظريات التحفيز",
+  "questions": 150,
+  "explanations": 3
+ },
+ "bank-1803": {
+  "bot": 1803,
+  "botLesson": "الإنتاجية والرقابة على الجودة",
+  "questions": 162,
+  "explanations": 3
+ },
+ "bank-1807": {
+  "bot": 1707,
+  "botLesson": "إدارة الأداء",
+  "questions": 162,
+  "explanations": 3
+ },
+ "bank-1808": {
+  "bot": 1808,
+  "botLesson": "الإيراد والتكلفة والأرباح",
+  "questions": 150,
+  "explanations": 3
+ },
+ "bank-1801": {
+  "bot": 1801,
+  "botLesson": "المزيج التسويقي",
+  "questions": 232,
+  "explanations": 3
+ },
+ "bank-1804": {
+  "bot": 1804,
+  "botLesson": "سلسلة الإمداد وضبط التكلفة",
+  "questions": 247,
+  "explanations": 3
+ },
+ "bank-1811": {
+  "bot": 1811,
+  "botLesson": "تحليل SWOT",
+  "questions": 160,
+  "explanations": 3
+ },
+ "bank-1809": {
+  "bot": 1809,
+  "botLesson": "تحليل نقطة التعادل",
+  "questions": 162,
+  "explanations": 3
+ },
+ "bank-1812": {
+  "bot": 1812,
+  "botLesson": "أطر اتخاذ القرار والمخاطرة",
+  "questions": 20,
+  "explanations": 3
+ },
+ "bank-1810": {
+  "bot": 1810,
+  "botLesson": "التدفق النقدي والموازنة والضريبة",
+  "questions": 260,
+  "explanations": 3
+ },
+ "chem1-1-1": {
+  "bot": 1370,
+  "botLesson": "1-1 تغيرات الحالة",
+  "questions": 164,
+  "explanations": 1
+ },
+ "chem1-10-1": {
+  "bot": 1378,
+  "botLesson": "1-10 الضغط الأسموزي",
+  "questions": 167,
+  "explanations": 3
+ },
+ "chem1-12-1": {
+  "bot": 1380,
+  "botLesson": "1-12 بنية البلورات الفلزية",
+  "questions": 156,
+  "explanations": 3
+ },
+ "chem1-13-1": {
+  "bot": 1381,
+  "botLesson": "1-13 بنية البلورات الأيونية",
+  "questions": 168,
+  "explanations": 2
+ },
+ "ar2-5-3": {
+  "bot": 1760,
+  "botLesson": "دعوة إلى السلام (نص شعري)",
+  "questions": 196,
+  "explanations": 3
+ },
+ "ar2-4-3": {
+  "bot": 1757,
+  "botLesson": "أهواك يا وطني (نص شعري)",
+  "questions": 167,
+  "explanations": 3
+ },
+ "ar2-4-2": {
+  "bot": 1756,
+  "botLesson": "مصر الحقيقة والمرأة المصرية",
+  "questions": 203,
+  "explanations": 3
+ },
+ "ar2-5-2": {
+  "bot": 1759,
+  "botLesson": "القيادة أمانة وعدل",
+  "questions": 186,
+  "explanations": 3
+ },
+ "chem-6-1": {
+  "bot": 1374,
+  "botLesson": "1-6 الضغط الكلي والضغط الجزئي",
+  "questions": 157,
+  "explanations": 3
+ },
+ "ar2-5-1": {
+  "bot": 1758,
+  "botLesson": "التفاوض: إستراتيجية القيادة الواعية",
+  "questions": 170,
+  "explanations": 3
+ },
+ "chem1-6-1": {
+  "bot": 1374,
+  "botLesson": "1-6 الضغط الكلي والضغط الجزئي",
+  "questions": 157,
+  "explanations": 3
+ },
+ "chem1-1-2": {
+  "bot": 1382,
+  "botLesson": "2-1 التفاعلات الكيميائية وتغيرات المحتوى الحراري",
+  "questions": 168,
+  "explanations": 3
+ },
+ "chem1-9-1": {
+  "bot": 1377,
+  "botLesson": "1-9 ارتفاع درجة الغليان وانخفاض درجة التجمد",
+  "questions": 153,
+  "explanations": 3
+ },
+ "ar2-4-1": {
+  "bot": 1676,
+  "botLesson": "المرأة وبناء الدولة الحديثة",
+  "questions": 487,
+  "explanations": 3
+ },
+ "chem2-4-1": {
+  "bot": 1741,
+  "botLesson": "الروابط التساهمية",
+  "questions": 154,
+  "explanations": 3
+ },
+ "chem2-3-4": {
+  "bot": 1396,
+  "botLesson": "النيتروجين والفوسفور ومركباتهما",
+  "questions": 159,
+  "explanations": 3
+ },
+ "chem2-3-1": {
+  "bot": 1354,
+  "botLesson": "الهيدروجين والغازات النبيلة",
+  "questions": 2075,
+  "explanations": 3
+ },
+ "chem2-3-9": {
+  "bot": 1738,
+  "botLesson": "العناصر الانتقالية ومركباتها (١): الحديد والنحاس والفضة",
+  "questions": 157,
+  "explanations": 3
+ },
+ "chem2-3-10": {
+  "bot": 1738,
+  "botLesson": "العناصر الانتقالية ومركباتها (١): الحديد والنحاس والفضة",
+  "questions": 157,
+  "explanations": 3
+ },
+ "chem2-3-5": {
+  "bot": 1397,
+  "botLesson": "5-3 الكربون والسليكون ومركباتهما",
+  "questions": 266,
+  "explanations": 3
+ },
+ "chem2-3-11": {
+  "bot": 1740,
+  "botLesson": "تفاعلات الترسيب وفصل أيونات الفلزات",
+  "questions": 166,
+  "explanations": 3
+ },
+ "chem2-3-2": {
+  "bot": 1393,
+  "botLesson": "3-2 الهالوجينات ومركباتها",
+  "questions": 157,
+  "explanations": 3
+ },
+ "chem2-4-14": {
+  "bot": 1729,
+  "botLesson": "الأمينات الأروماتية ومركبات الآزو",
+  "questions": 388,
+  "explanations": 3
+ },
+ "chem2-4-10": {
+  "bot": 1750,
+  "botLesson": "الإسترات",
+  "questions": 165,
+  "explanations": 3
+ },
+ "chem2-3-6": {
+  "bot": 1735,
+  "botLesson": "الفلزات القلوية ومركباتها",
+  "questions": 167,
+  "explanations": 3
+ },
+ "chem2-3-3": {
+  "bot": 1351,
+  "botLesson": "الأكسجين والكبريت ومركباتهما",
+  "questions": 2116,
+  "explanations": 3
+ },
+ "chem2-3-7": {
+  "bot": 1398,
+  "botLesson": "7-3 الفلزات القلوية الأرضية ومركباتها",
+  "questions": 296,
+  "explanations": 3
+ },
+ "chem2-4-12": {
+  "bot": 1752,
+  "botLesson": "الهيدروكربونات الأروماتية",
+  "questions": 191,
+  "explanations": 3
+ },
+ "bank-1383": {
+  "bot": 1383,
+  "botLesson": "5-28 رامدلا",
+  "questions": 165,
+  "explanations": 3
+ },
+ "bank-1384": {
+  "bot": 1384,
+  "botLesson": "16-2 3 (11اع0 622221611)",
+  "questions": 150,
+  "explanations": 3
+ },
+ "bank-1386": {
+  "bot": 1386,
+  "botLesson": "15-2 5 (5 8165006 36 25ه1أ5626)",
+  "questions": 184,
+  "explanations": 3
+ },
+ "bank-1388": {
+  "bot": 1388,
+  "botLesson": "2-10 عهع.آ",
+  "questions": 169,
+  "explanations": 3
+ },
+ "bank-1394": {
+  "bot": 1394,
+  "botLesson": "4-15 عم هتماماه ,ها كسم دممة مد كتغطهة عطا مه عاسو",
+  "questions": 157,
+  "explanations": 3
+ },
+ "bank-1391": {
+  "bot": 1391,
+  "botLesson": "17-2 13 655011:ب1 2",
+  "questions": 163,
+  "explanations": 3
+ },
+ "coding-1446": {
+  "bot": 1447,
+  "botLesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "questions": 87,
+  "explanations": 3
+ },
+ "coding-1447": {
+  "bot": 1448,
+  "botLesson": "كيف يعمل الذكاء الاصطناعي",
+  "questions": 43,
+  "explanations": 3
+ },
+ "bank-1437": {
+  "bot": 1437,
+  "botLesson": "1-18 د اج #\"عللا ر(يمء) كه ستمتوهاك عكهطم عط وسمطك عسسوة عاتومممه",
+  "questions": 226,
+  "explanations": 3
+ },
+ "chem2-4-2": {
+  "bot": 1742,
+  "botLesson": "خصائص وتراكيب المركبات العضوية",
+  "questions": 152,
+  "explanations": 3
+ },
+ "chem2-4-15": {
+  "bot": 1754,
+  "botLesson": "فصل المركبات الأروماتية",
+  "questions": 170,
+  "explanations": 3
+ },
+ "coding-1448": {
+  "bot": 1449,
+  "botLesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+  "questions": 115,
+  "explanations": 3
+ },
+ "coding-1453": {
+  "bot": 1454,
+  "botLesson": "البنية العامة لتطبيقات الويب",
+  "questions": 140,
+  "explanations": 3
+ },
+ "coding-1452": {
+  "bot": 1453,
+  "botLesson": "الاستجابة للحوادث وإدارة المخاطر",
+  "questions": 81,
+  "explanations": 3
+ },
+ "coding-1456": {
+  "bot": 1456,
+  "botLesson": "أساسيات تقنية الواجهة الأمامية",
+  "questions": 66,
+  "explanations": 3
+ },
+ "coding-1458": {
+  "bot": 1458,
+  "botLesson": "تصميم المعلومات وتجربة المستخدم للمواقع الإلكترونية",
+  "questions": 72,
+  "explanations": 3
+ },
+ "coding-1449": {
+  "bot": 1450,
+  "botLesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "questions": 85,
+  "explanations": 3
+ },
+ "coding-1459": {
+  "bot": 1459,
+  "botLesson": "طرق تقييم المواقع الإلكترونية",
+  "questions": 122,
+  "explanations": 3
+ },
+ "coding-1460": {
+  "bot": 1460,
+  "botLesson": "عملية التحسين التكراري للمواقع الإلكترونية",
+  "questions": 77,
+  "explanations": 3
+ },
+ "coding-1454": {
+  "bot": 1455,
+  "botLesson": "طرق اتصال تطبيقات الويب",
+  "questions": 140,
+  "explanations": 3
+ },
+ "chem2-4-4": {
+  "bot": 1744,
+  "botLesson": "الهيدروكربونات المشبعة",
+  "questions": 157,
+  "explanations": 3
+ },
+ "coding-1451": {
+  "bot": 1452,
+  "botLesson": "تصميم أمان الشبكات",
+  "questions": 81,
+  "explanations": 3
+ },
+ "coding-1450": {
+  "bot": 1451,
+  "botLesson": "تقنيات التشفير والمصادقة",
+  "questions": 121,
+  "explanations": 3
+ },
+ "coding-1462": {
+  "bot": 1701,
+  "botLesson": "5-3 البيانات المفتوحة وواجهات برمجة التطبيقات",
+  "questions": 161,
+  "explanations": 3
+ },
+ "coding-1464": {
+  "bot": 1703,
+  "botLesson": "6-2 استخدام تحليل الانحدار وتقييمه",
+  "questions": 151,
+  "explanations": 3
+ },
+ "coding-1469": {
+  "bot": 1706,
+  "botLesson": "7-3 نماذج اللغة الكبيرة والذكاء الاصطناعي التوليدي",
+  "questions": 187,
+  "explanations": 3
+ },
+ "coding-1463": {
+  "bot": 1702,
+  "botLesson": "6-1 الاستدلال الإحصائي",
+  "questions": 196,
+  "explanations": 3
+ },
+ "bank-1468": {
+  "bot": 1468,
+  "botLesson": "7-2 الشبكات العصبية والتعلم العميق",
+  "questions": 172,
+  "explanations": 3
+ },
+ "coding-1457": {
+  "bot": 1457,
+  "botLesson": "أنواع الوسائط وخصائصها",
+  "questions": 89,
+  "explanations": 3
+ },
+ "coding-1461": {
+  "bot": 1700,
+  "botLesson": "5-2 تنقية البيانات وتحويلها",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1701": {
+  "bot": 1701,
+  "botLesson": "5-3 البيانات المفتوحة وواجهات برمجة التطبيقات",
+  "questions": 161,
+  "explanations": 3
+ },
+ "coding-1465": {
+  "bot": 1704,
+  "botLesson": "6-3 تمثيل البيانات المرئي والتواصل",
+  "questions": 178,
+  "explanations": 3
+ },
+ "chem2-4-6": {
+  "bot": 1352,
+  "botLesson": "الهيدروكربونات غير المشبعة (٢) (الألكاينات)",
+  "questions": 579,
+  "explanations": 3
+ },
+ "bank-1704": {
+  "bot": 1704,
+  "botLesson": "6-3 تمثيل البيانات المرئي والتواصل",
+  "questions": 178,
+  "explanations": 3
+ },
+ "coding-1467": {
+  "bot": 1705,
+  "botLesson": "7-1 أساسيات التعلم الآلي",
+  "questions": 170,
+  "explanations": 3
+ },
+ "coding-1468": {
+  "bot": 1468,
+  "botLesson": "7-2 الشبكات العصبية والتعلم العميق",
+  "questions": 172,
+  "explanations": 3
+ },
+ "bank-1705": {
+  "bot": 1705,
+  "botLesson": "7-1 أساسيات التعلم الآلي",
+  "questions": 170,
+  "explanations": 3
+ },
+ "coding-1445": {
+  "bot": 1699,
+  "botLesson": "5-1 طرق جمع البيانات",
+  "questions": 164,
+  "explanations": 3
+ },
+ "chem2-4-9": {
+  "bot": 1438,
+  "botLesson": "الأحماض الكربوكسيلية",
+  "questions": 154,
+  "explanations": 3
+ },
+ "bank-1700": {
+  "bot": 1700,
+  "botLesson": "5-2 تنقية البيانات وتحويلها",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1703": {
+  "bot": 1703,
+  "botLesson": "6-2 استخدام تحليل الانحدار وتقييمه",
+  "questions": 151,
+  "explanations": 3
+ },
+ "bank-1706": {
+  "bot": 1706,
+  "botLesson": "7-3 نماذج اللغة الكبيرة والذكاء الاصطناعي التوليدي",
+  "questions": 187,
+  "explanations": 3
+ },
+ "bank-1702": {
+  "bot": 1702,
+  "botLesson": "6-1 الاستدلال الإحصائي",
+  "questions": 196,
+  "explanations": 3
+ },
+ "chem2-4-5": {
+  "bot": 1352,
+  "botLesson": "الهيدروكربونات غير المشبعة (٢) (الألكاينات)",
+  "questions": 579,
+  "explanations": 3
+ },
+ "bank-1899": {
+  "bot": 1899,
+  "botLesson": "Unit 3: Echoes of the Past",
+  "questions": 174,
+  "explanations": 3
+ },
+ "chem2-4-13": {
+  "bot": 1753,
+  "botLesson": "الفينولات والأحماض الكربوكسيلية الأروماتية",
+  "questions": 201,
+  "explanations": 3
+ },
+ "bank-1682": {
+  "bot": 1682,
+  "botLesson": "Unit 6: The Space We Share",
+  "questions": 343,
+  "explanations": 3
+ },
+ "bank-1683": {
+  "bot": 1683,
+  "botLesson": "Unit 7: Discovering Your Passion",
+  "questions": 361,
+  "explanations": 3
+ },
+ "bank-1684": {
+  "bot": 1684,
+  "botLesson": "Unit 8: Pathways to Progress",
+  "questions": 300,
+  "explanations": 3
+ },
+ "bank-1685": {
+  "bot": 1685,
+  "botLesson": "Unit 9: Circles of Belonging",
+  "questions": 276,
+  "explanations": 3
+ },
+ "chem2-4-8": {
+  "bot": 1748,
+  "botLesson": "الألدهيدات والكيتونات",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1686": {
+  "bot": 1686,
+  "botLesson": "Unit 10: Behind the Buy",
+  "questions": 258,
+  "explanations": 3
+ },
+ "history-884": {
+  "bot": 1846,
+  "botLesson": "الدولة المصرية القديمة ومقاومة الاحتلال",
+  "questions": 162,
+  "explanations": 3
+ },
+ "history-885": {
+  "bot": 1850,
+  "botLesson": "التحولات الكبرى في مصر (العصر الوسيط)",
+  "questions": 179,
+  "explanations": 3
+ },
+ "bank-1792": {
+  "bot": 1792,
+  "botLesson": "Consolidation Review C",
+  "questions": 301,
+  "explanations": 3
+ },
+ "bank-1793": {
+  "bot": 1792,
+  "botLesson": "Consolidation Review C",
+  "questions": 301,
+  "explanations": 3
+ },
+ "history-886": {
+  "bot": 1848,
+  "botLesson": "التحولات الكبرى في مصر (العصر الحديث)",
+  "questions": 168,
+  "explanations": 3
+ },
+ "history-893": {
+  "bot": 1855,
+  "botLesson": "مرتكزات الدور المصري إقليميا ودوليا",
+  "questions": 169,
+  "explanations": 3
+ },
+ "bank-1848": {
+  "bot": 1848,
+  "botLesson": "التحولات الكبرى في مصر (العصر الحديث)",
+  "questions": 168,
+  "explanations": 3
+ },
+ "bank-1851": {
+  "bot": 1851,
+  "botLesson": "ثورة ٢٣ يوليو والتحولات الكبرى في مصر",
+  "questions": 150,
+  "explanations": 3
+ },
+ "bank-1852": {
+  "bot": 1852,
+  "botLesson": "الهُوية الوطنية في مواجهة الاستعمار الجديد",
+  "questions": 164,
+  "explanations": 3
+ },
+ "bank-1846": {
+  "bot": 1846,
+  "botLesson": "الدولة المصرية القديمة ومقاومة الاحتلال",
+  "questions": 162,
+  "explanations": 3
+ },
+ "bank-1847": {
+  "bot": 1850,
+  "botLesson": "التحولات الكبرى في مصر (العصر الوسيط)",
+  "questions": 179,
+  "explanations": 3
+ },
+ "bank-1854": {
+  "bot": 1854,
+  "botLesson": "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي",
+  "questions": 169,
+  "explanations": 3
+ },
+ "history-895": {
+  "bot": 1770,
+  "botLesson": "الدرس الأول: مقدمات الحرب العالمية الأولى",
+  "questions": 400,
+  "explanations": 3
+ },
+ "bank-1853": {
+  "bot": 1853,
+  "botLesson": "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي",
+  "questions": 154,
+  "explanations": 3
+ },
+ "bank-1856": {
+  "bot": 1856,
+  "botLesson": "دور مصر في دعم حركات التحرر الوطني",
+  "questions": 154,
+  "explanations": 3
+ },
+ "hist-1952": {
+  "bot": 1851,
+  "botLesson": "ثورة ٢٣ يوليو والتحولات الكبرى في مصر",
+  "questions": 150,
+  "explanations": 3
+ },
+ "history-896": {
+  "bot": 1771,
+  "botLesson": "الدرس الثاني: الحرب العالمية الأولى: المعارك الكبرى",
+  "questions": 408,
+  "explanations": 3
+ },
+ "history-899": {
+  "bot": 1774,
+  "botLesson": "الدرس الأول: القضية الفلسطينية والتحولات الدولية حتى عام ١٩٤٨م",
+  "questions": 286,
+  "explanations": 3
+ },
+ "bank-1770": {
+  "bot": 1770,
+  "botLesson": "الدرس الأول: مقدمات الحرب العالمية الأولى",
+  "questions": 400,
+  "explanations": 3
+ },
+ "bank-1771": {
+  "bot": 1771,
+  "botLesson": "الدرس الثاني: الحرب العالمية الأولى: المعارك الكبرى",
+  "questions": 408,
+  "explanations": 3
+ },
+ "bank-1776": {
+  "bot": 1776,
+  "botLesson": "الدرس الثالث: حرب أكتوبر ١٩٧٣م (ملحمة العبور والنصر)",
+  "questions": 418,
+  "explanations": 3
+ },
+ "bank-1774": {
+  "bot": 1774,
+  "botLesson": "الدرس الأول: القضية الفلسطينية والتحولات الدولية حتى عام ١٩٤٨م",
+  "questions": 286,
+  "explanations": 3
+ },
+ "bank-1772": {
+  "bot": 1772,
+  "botLesson": "الدرس الثالث: مقدمات الحرب العالمية الثانية",
+  "questions": 425,
+  "explanations": 3
+ },
+ "bank-1773": {
+  "bot": 1773,
+  "botLesson": "الدرس الرابع: من الحرب العالمية الثانية إلى الحرب الباردة",
+  "questions": 413,
+  "explanations": 3
+ },
+ "bank-1777": {
+  "bot": 1777,
+  "botLesson": "الدرس الرابع: مصر والقضية الفلسطينية بعد حرب أكتوبر ١٩٧٣م",
+  "questions": 421,
+  "explanations": 3
+ },
+ "bank-1791": {
+  "bot": 1791,
+  "botLesson": "الدرس الرابع: دور مصر في دعم السلام العالمي",
+  "questions": 340,
+  "explanations": 3
+ },
+ "bank-1778": {
+  "bot": 1778,
+  "botLesson": "الدرس الأول: مفهوم السلام العالمي وتطوره",
+  "questions": 316,
+  "explanations": 3
+ },
+ "bank-1779": {
+  "bot": 1779,
+  "botLesson": "الدرس الثاني: تحديات تحقيق السلام العالمي",
+  "questions": 415,
+  "explanations": 3
+ },
+ "bank-1790": {
+  "bot": 1790,
+  "botLesson": "الدرس الثالث: المنظمات الدولية والإقليمية ودورها في حفظ السلام العالمي",
+  "questions": 381,
+  "explanations": 3
+ },
+ "math-1003": {
+  "bot": 1787,
+  "botLesson": "التكامل المحدّد ومساحات المناطق (1)",
+  "questions": 241,
+  "explanations": 3
+ },
+ "math-1001": {
+  "bot": 1786,
+  "botLesson": "التكامل غير المحدد",
+  "questions": 247,
+  "explanations": 3
+ },
+ "math2-1-6": {
+  "bot": 1229,
+  "botLesson": "قوانين الأسس الصحيحة",
+  "questions": 290,
+  "explanations": 3
+ },
+ "math-1151": {
+  "bot": 1767,
+  "botLesson": "الزاوية في الوضع القياسي",
+  "questions": 259,
+  "explanations": 3
+ },
+ "math-1006-1": {
+  "bot": 1781,
+  "botLesson": "الأسس واللوغاريتمات",
+  "questions": 229,
+  "explanations": 3
+ },
+ "math-1153": {
+  "bot": 1784,
+  "botLesson": "الاشتقاق باستخدام القوانين",
+  "questions": 227,
+  "explanations": 3
+ },
+ "math2-1-3": {
+  "bot": 1768,
+  "botLesson": "خواص الدوال المثلثية",
+  "questions": 278,
+  "explanations": 3
+ },
+ "math-1202": {
+  "bot": 1764,
+  "botLesson": "القيمتان العظمى والصغرى للدوال المثلثية (1)",
+  "questions": 161,
+  "explanations": 3
+ },
+ "math-1204": {
+  "bot": 1231,
+  "botLesson": "الدوال الأسية",
+  "questions": 380,
+  "explanations": 3
+ },
+ "math-1203": {
+  "bot": 1229,
+  "botLesson": "قوانين الأسس الصحيحة",
+  "questions": 290,
+  "explanations": 3
+ },
+ "math-1201": {
+  "bot": 1768,
+  "botLesson": "خواص الدوال المثلثية",
+  "questions": 278,
+  "explanations": 3
+ },
+ "bank-1764": {
+  "bot": 1764,
+  "botLesson": "القيمتان العظمى والصغرى للدوال المثلثية (1)",
+  "questions": 161,
+  "explanations": 3
+ },
+ "math-999-1": {
+  "bot": 1768,
+  "botLesson": "خواص الدوال المثلثية",
+  "questions": 278,
+  "explanations": 3
+ },
+ "bank-1786": {
+  "bot": 1786,
+  "botLesson": "التكامل غير المحدد",
+  "questions": 247,
+  "explanations": 3
+ },
+ "bank-1769": {
+  "bot": 1769,
+  "botLesson": "المتطابقات المثلثية الأساسية",
+  "questions": 245,
+  "explanations": 3
+ },
+ "bank-1787": {
+  "bot": 1787,
+  "botLesson": "التكامل المحدّد ومساحات المناطق (1)",
+  "questions": 241,
+  "explanations": 3
+ },
+ "bank-1768": {
+  "bot": 1768,
+  "botLesson": "خواص الدوال المثلثية",
+  "questions": 278,
+  "explanations": 3
+ },
+ "bank-1781": {
+  "bot": 1781,
+  "botLesson": "الأسس واللوغاريتمات",
+  "questions": 229,
+  "explanations": 3
+ },
+ "bank-1782": {
+  "bot": 1789,
+  "botLesson": "المعادلات اللوغاريتمية",
+  "questions": 156,
+  "explanations": 3
+ },
+ "bank-1767": {
+  "bot": 1767,
+  "botLesson": "الزاوية في الوضع القياسي",
+  "questions": 259,
+  "explanations": 3
+ },
+ "bank-1765": {
+  "bot": 1233,
+  "botLesson": "المعادلات المثلثية",
+  "questions": 1681,
+  "explanations": 3
+ },
+ "bank-1780": {
+  "bot": 1231,
+  "botLesson": "الدوال الأسية",
+  "questions": 380,
+  "explanations": 3
+ },
+ "bank-1766": {
+  "bot": 1229,
+  "botLesson": "قوانين الأسس الصحيحة",
+  "questions": 290,
+  "explanations": 3
+ },
+ "bank-1784": {
+  "bot": 1784,
+  "botLesson": "الاشتقاق باستخدام القوانين",
+  "questions": 227,
+  "explanations": 3
+ },
+ "phys1-1-1": {
+  "bot": 1234,
+  "botLesson": "1-1 متجهات السرعة والسرعة النسبية",
+  "questions": 168,
+  "explanations": 3
+ },
+ "phys1-1-5": {
+  "bot": 1238,
+  "botLesson": "5-1 اتزان القوى",
+  "questions": 164,
+  "explanations": 3
+ },
+ "phys1-1-6": {
+  "bot": 1239,
+  "botLesson": "6-1 القدرة والكفاءة",
+  "questions": 164,
+  "explanations": 3
+ },
+ "phys1-1-11": {
+  "bot": 1244,
+  "botLesson": "11-1 الحركة الدائرية: افقية والرأسية",
+  "questions": 156,
+  "explanations": 3
+ },
+ "phys1-1-7": {
+  "bot": 1240,
+  "botLesson": "7-1 كمية التحرك والدفع",
+  "questions": 172,
+  "explanations": 3
+ },
+ "phys1-1-8": {
+  "bot": 1241,
+  "botLesson": "8-1 حفظ كمية الحركة",
+  "questions": 155,
+  "explanations": 3
+ },
+ "phys1-1-10": {
+  "bot": 1243,
+  "botLesson": "10-1 الحركة الدائرية المنتظمة والقوة المركزية",
+  "questions": 165,
+  "explanations": 3
+ },
+ "phys1-1-4": {
+  "bot": 1237,
+  "botLesson": "4-1 عزم القوة",
+  "questions": 156,
+  "explanations": 3
+ },
+ "phys1-1-2": {
+  "bot": 1235,
+  "botLesson": "2-1 حركة المقذوفات افقية",
+  "questions": 155,
+  "explanations": 3
+ },
+ "phys1-1-3": {
+  "bot": 1236,
+  "botLesson": "3-1 حركة المقذوفات بزاوية",
+  "questions": 172,
+  "explanations": 3
+ },
+ "phys2-1-2": {
+  "bot": 1258,
+  "botLesson": "2-1 معادلة الحالة للغاز المثالي (قانون الغاز المثالي) (القانون العام للغازات",
+  "questions": 293,
+  "explanations": 3
+ },
+ "phys1-1-12": {
+  "bot": 1245,
+  "botLesson": "12-1 قوانين كبلر والجاذبية الكونية",
+  "questions": 156,
+  "explanations": 3
+ },
+ "phys1-1-9": {
+  "bot": 1242,
+  "botLesson": "9-1 كمية التحرك والطاقة الميكانيكية",
+  "questions": 156,
+  "explanations": 3
+ },
+ "phys2-1-1": {
+  "bot": 1257,
+  "botLesson": "1-1 قانون بويل–شارل",
+  "questions": 416,
+  "explanations": 3
+ },
+ "phys2-2-5": {
+  "bot": 1934,
+  "botLesson": "2-5 حركة الشحنات تحت تأثير قوة كهروستاتيكية",
+  "questions": 165,
+  "explanations": 3
+ },
+ "phys2-2-1": {
+  "bot": 1263,
+  "botLesson": "1-2 قانون كولوم",
+  "questions": 193,
+  "explanations": 3
+ },
+ "phys2-1-6": {
+  "bot": 1262,
+  "botLesson": "6-1 السعة الحرارية المولية",
+  "questions": 272,
+  "explanations": 3
+ },
+ "phys2-1-5": {
+  "bot": 1261,
+  "botLesson": "5-1 تغيرات حالة الغاز والحرارة والشغل",
+  "questions": 296,
+  "explanations": 3
+ },
+ "phys2-1-3": {
+  "bot": 1259,
+  "botLesson": "3-1 حركة جزيئات الغاز",
+  "questions": 271,
+  "explanations": 3
+ },
+ "phys2-2-6": {
+  "bot": 1268,
+  "botLesson": "6-2 المكثف",
+  "questions": 282,
+  "explanations": 3
+ },
+ "phys2-1-4": {
+  "bot": 1260,
+  "botLesson": "4-1 الطاقة الداخلية للغاز",
+  "questions": 294,
+  "explanations": 3
+ },
+ "phys2-2-4": {
+  "bot": 1266,
+  "botLesson": "4-2 المجال الكهربائي المنتظم وفرق الجهد",
+  "questions": 273,
+  "explanations": 3
+ },
+ "bank-1235": {
+  "bot": 1235,
+  "botLesson": "2-1 حركة المقذوفات افقية",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1252": {
+  "bot": 1252,
+  "botLesson": "7-2 تداخل موجات الصوت",
+  "questions": 150,
+  "explanations": 3
+ },
+ "bank-1244": {
+  "bot": 1244,
+  "botLesson": "11-1 الحركة الدائرية: افقية والرأسية",
+  "questions": 156,
+  "explanations": 3
+ },
+ "phys2-3-1": {
+  "bot": 1936,
+  "botLesson": "3-1 الأميتر والفولتميتر",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1254": {
+  "bot": 1254,
+  "botLesson": "9-2 انكسار الضوء وانعكاس الكلي الداخلي",
+  "questions": 158,
+  "explanations": 3
+ },
+ "phys2-3-2": {
+  "bot": 1271,
+  "botLesson": "تمارين قانونا كيرشوف",
+  "questions": 22,
+  "explanations": 3
+ },
+ "phys2-4-3": {
+  "bot": 1274,
+  "botLesson": "3-4 حركة الجسيمات المشحونة في مجال",
+  "questions": 221,
+  "explanations": 3
+ },
+ "phys2-4-1": {
+  "bot": 1270,
+  "botLesson": "1-4 المجال المغناطيسي الناتج عن تيار كهربي",
+  "questions": 167,
+  "explanations": 3
+ },
+ "phys2-4-2": {
+  "bot": 1273,
+  "botLesson": "2-4 القوة المؤثرة على موصل يمر به تيار موضوع فى مجال مغناطيسي",
+  "questions": 196,
+  "explanations": 3
+ },
+ "phys2-5-3": {
+  "bot": 1279,
+  "botLesson": "3-5 موجات المادة",
+  "questions": 170,
+  "explanations": 3
+ },
+ "phys2-4-5": {
+  "bot": 1276,
+  "botLesson": "5-4 الحث الذاتي",
+  "questions": 225,
+  "explanations": 3
+ },
+ "phys2-4-4": {
+  "bot": 1275,
+  "botLesson": "4-4 الحث الكهرومغناطيسي",
+  "questions": 187,
+  "explanations": 3
+ },
+ "bank-1264": {
+  "bot": 1264,
+  "botLesson": "2-2 المجال الكهربائي",
+  "questions": 322,
+  "explanations": 3
+ },
+ "bank-1265": {
+  "bot": 1265,
+  "botLesson": "3-2 الجهد الكهربائي",
+  "questions": 278,
+  "explanations": 3
+ },
+ "bank-1258": {
+  "bot": 1258,
+  "botLesson": "2-1 معادلة الحالة للغاز المثالي (قانون الغاز المثالي) (القانون العام للغازات",
+  "questions": 293,
+  "explanations": 3
+ },
+ "phys1-2-1": {
+  "bot": 1246,
+  "botLesson": "1-2 الحركة التوافقية البسيطة",
+  "questions": 171,
+  "explanations": 3
+ },
+ "phys1-2-3": {
+  "bot": 1248,
+  "botLesson": "3-2 البندول البسيط",
+  "questions": 150,
+  "explanations": 3
+ },
+ "bank-1278": {
+  "bot": 1278,
+  "botLesson": "2-5 اشعة السينية",
+  "questions": 208,
+  "explanations": 3
+ },
+ "phys2-5-1": {
+  "bot": 1277,
+  "botLesson": "1-5 الطبيعة الجسيمية للضوء",
+  "questions": 188,
+  "explanations": 3
+ },
+ "psych-1634": {
+  "bot": 1861,
+  "botLesson": "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+  "questions": 211,
+  "explanations": 3
+ },
+ "phys1-2-11": {
+  "bot": 1256,
+  "botLesson": "11-2 تجربة الشق المزدوج ليونج",
+  "questions": 154,
+  "explanations": 3
+ },
+ "bank-1274": {
+  "bot": 1274,
+  "botLesson": "3-4 حركة الجسيمات المشحونة في مجال",
+  "questions": 221,
+  "explanations": 3
+ },
+ "bank-1267": {
+  "bot": 1267,
+  "botLesson": "5-2 حركة الشحنات تحت تأثير قوة",
+  "questions": 272,
+  "explanations": 3
+ },
+ "psych-1638": {
+  "bot": 1864,
+  "botLesson": "كيف يفكر عالم النفس؟",
+  "questions": 276,
+  "explanations": 3
+ },
+ "psych-1633": {
+  "bot": 1861,
+  "botLesson": "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+  "questions": 211,
+  "explanations": 3
+ },
+ "bank-1269": {
+  "bot": 1269,
+  "botLesson": "1-3 ا ميتر والفولتميتر",
+  "questions": 308,
+  "explanations": 3
+ },
+ "psych-1636": {
+  "bot": 1863,
+  "botLesson": "علم النفس في حياتك: أكثر مما تتخيل",
+  "questions": 203,
+  "explanations": 3
+ },
+ "psych-1642": {
+  "bot": 1868,
+  "botLesson": "كيف نفكر ونتخذ قراراتنا؟",
+  "questions": 273,
+  "explanations": 3
+ },
+ "phys1-2-6": {
+  "bot": 1251,
+  "botLesson": "6-2 انكسار الموجات",
+  "questions": 152,
+  "explanations": 3
+ },
+ "psych-1637": {
+  "bot": 1864,
+  "botLesson": "كيف يفكر عالم النفس؟",
+  "questions": 276,
+  "explanations": 3
+ },
+ "psych-1640": {
+  "bot": 1866,
+  "botLesson": "لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)",
+  "questions": 262,
+  "explanations": 3
+ },
+ "psych-1641": {
+  "bot": 1867,
+  "botLesson": "كيف نتعلم ونحتفظ بالمعلومات؟",
+  "questions": 191,
+  "explanations": 3
+ },
+ "psych-1643": {
+  "bot": 1869,
+  "botLesson": "من الطفولة إلى المراهقة: كيف أتغير؟",
+  "questions": 199,
+  "explanations": 3
+ },
+ "psych-1644": {
+  "bot": 1869,
+  "botLesson": "من الطفولة إلى المراهقة: كيف أتغير؟",
+  "questions": 199,
+  "explanations": 3
+ },
+ "psych-1646": {
+  "bot": 1871,
+  "botLesson": "الانفعالات وتنظيمها (كيف أفهم مشاعري؟)",
+  "questions": 228,
+  "explanations": 3
+ },
+ "phys1-2-2": {
+  "bot": 1247,
+  "botLesson": "2-2 البندول الزنبركي",
+  "questions": 160,
+  "explanations": 3
+ },
+ "phys1-2-9": {
+  "bot": 1254,
+  "botLesson": "9-2 انكسار الضوء وانعكاس الكلي الداخلي",
+  "questions": 158,
+  "explanations": 3
+ },
+ "psych-1668": {
+  "bot": 1866,
+  "botLesson": "لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)",
+  "questions": 262,
+  "explanations": 3
+ },
+ "psych-1664": {
+  "bot": 1861,
+  "botLesson": "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+  "questions": 211,
+  "explanations": 3
+ },
+ "psych-1669": {
+  "bot": 1867,
+  "botLesson": "كيف نتعلم ونحتفظ بالمعلومات؟",
+  "questions": 191,
+  "explanations": 3
+ },
+ "psych-1670": {
+  "bot": 1869,
+  "botLesson": "من الطفولة إلى المراهقة: كيف أتغير؟",
+  "questions": 199,
+  "explanations": 3
+ },
+ "psych-1666": {
+  "bot": 1864,
+  "botLesson": "كيف يفكر عالم النفس؟",
+  "questions": 276,
+  "explanations": 3
+ },
+ "bank-1861": {
+  "bot": 1861,
+  "botLesson": "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+  "questions": 211,
+  "explanations": 3
+ },
+ "psych-1645": {
+  "bot": 1870,
+  "botLesson": "المراهقة وتكوين الهوية (من أنا؟)",
+  "questions": 302,
+  "explanations": 3
+ },
+ "bank-1866": {
+  "bot": 1866,
+  "botLesson": "لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)",
+  "questions": 262,
+  "explanations": 3
+ },
+ "phys1-2-10": {
+  "bot": 1255,
+  "botLesson": "10-2 العدسات والصور",
+  "questions": 150,
+  "explanations": 3
+ },
+ "psych-1671": {
+  "bot": 1871,
+  "botLesson": "الانفعالات وتنظيمها (كيف أفهم مشاعري؟)",
+  "questions": 228,
+  "explanations": 3
+ },
+ "psych-1655": {
+  "bot": 1818,
+  "botLesson": "الشخصية وأنماطها",
+  "questions": 205,
+  "explanations": 3
+ },
+ "bank-1864": {
+  "bot": 1864,
+  "botLesson": "كيف يفكر عالم النفس؟",
+  "questions": 276,
+  "explanations": 3
+ },
+ "bank-1867": {
+  "bot": 1867,
+  "botLesson": "كيف نتعلم ونحتفظ بالمعلومات؟",
+  "questions": 191,
+  "explanations": 3
+ },
+ "bank-1868": {
+  "bot": 1868,
+  "botLesson": "كيف نفكر ونتخذ قراراتنا؟",
+  "questions": 273,
+  "explanations": 3
+ },
+ "bank-1814": {
+  "bot": 1814,
+  "botLesson": "الذكاءات المتعددة",
+  "questions": 222,
+  "explanations": 3
+ },
+ "bank-1863": {
+  "bot": 1863,
+  "botLesson": "علم النفس في حياتك: أكثر مما تتخيل",
+  "questions": 203,
+  "explanations": 3
+ },
+ "bank-1869": {
+  "bot": 1869,
+  "botLesson": "من الطفولة إلى المراهقة: كيف أتغير؟",
+  "questions": 199,
+  "explanations": 3
+ },
+ "bank-1822": {
+  "bot": 1822,
+  "botLesson": "التأثير الاجتماعي والإقناع الرقمي",
+  "questions": 207,
+  "explanations": 3
+ },
+ "psych-1654": {
+  "bot": 1817,
+  "botLesson": "الصحة النفسية والتوافق النفسي",
+  "questions": 193,
+  "explanations": 3
+ },
+ "bank-1819": {
+  "bot": 1865,
+  "botLesson": "جودة الحياة",
+  "questions": 257,
+  "explanations": 3
+ },
+ "phys1-2-8": {
+  "bot": 1253,
+  "botLesson": "8-2 تأثير دوبلر",
+  "questions": 163,
+  "explanations": 3
+ },
+ "phys1-2-5": {
+  "bot": 1250,
+  "botLesson": "5-2 تداخل الموجات والموجات الموقوفة",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1815": {
+  "bot": 1815,
+  "botLesson": "الذكاء الرقمي",
+  "questions": 205,
+  "explanations": 3
+ },
+ "phys1-2-4": {
+  "bot": 1249,
+  "botLesson": "4-2 الموجات الجيبية",
+  "questions": 173,
+  "explanations": 3
+ },
+ "psych-1658": {
+  "bot": 1821,
+  "botLesson": "السلوك الاجتماعي وفهم الآخرين",
+  "questions": 198,
+  "explanations": 3
+ },
+ "bank-1717": {
+  "bot": 1717,
+  "botLesson": "الفروق الفردية بين الناس",
+  "questions": 315,
+  "explanations": 3
+ },
+ "bank-1820": {
+  "bot": 1820,
+  "botLesson": "علم النفس الإيجابي",
+  "questions": 212,
+  "explanations": 3
+ },
+ "bank-1816": {
+  "bot": 1816,
+  "botLesson": "الموهبة وتنميتها",
+  "questions": 155,
+  "explanations": 3
+ },
+ "bank-1823": {
+  "bot": 1823,
+  "botLesson": "الهوية والانتماء في العالم الرقمي",
+  "questions": 199,
+  "explanations": 3
+ },
+ "phys1-2-7": {
+  "bot": 1252,
+  "botLesson": "7-2 تداخل موجات الصوت",
+  "questions": 150,
+  "explanations": 3
+ }
+}

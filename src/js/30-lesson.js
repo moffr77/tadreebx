@@ -33,6 +33,14 @@ function screenLesson(lid, tabParam) {
     }).catch(function () { lessonLoadError(l); });
     return;
   }
+  /* أسئلة الدرس من السيرفر: مرة واحدة لكل درس، ولو النت وقع بنكمل بالمخزون */
+  if (window.TX_botFill && !l._botFill) {
+    l._botFill = 'loading';
+    window.TX_botFill(l).then(function (ch) {
+      l._botFill = 'done';
+      if (ch) screenLesson(lid, tabParam);
+    }).catch(function () { l._botFill = 'done'; });
+  }
   if (allIds().indexOf(l.subject) < 0) return replaceTo('#/library');
   var tab = tabParam || (hasExp(l) ? 'read' : (((l.board && (l.board.steps || []).length)) ? 'board' : ((l.mode === 'image' || l.mode === 'pages') ? 'page' : 'read')));
   var mode = '';

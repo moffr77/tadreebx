@@ -1,1 +1,27 @@
-{"id":"bank-1835","title":"Chapter 1: A Dream of Adventure","title_source":"bank","subject":"arabic","unit":"","term":1,"mode":"text","source":{"book":"","page":null,"pageEnd":null,"ref":"","chunk":"","vision":false},"text":[],"textRatio":0,"authored":false,"textMode":"text","board":{"title":"Chapter 1: A Dream of Adventure","steps":[]},"quiz":[{"qid":75849,"q":"How did Professor Challenger usually treat reporters who tried to interview him?","options":["He welcomed them warmly into his home","He often threw them out of his house","He answered all their questions politely","He invited them to scientific meetings"],"a":1,"why":"النص يذكر أن البروفيسور تشالنجر كان يطرد الصحفيين أحياناً حرفياً من منزله.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75850,"q":"Where did Malone go to find out more about Professor Challenger?","options":["The Royal Scientific Academy","The Kensington Museum","The Savage Club","The Gazette office"],"a":2,"why":"ذهب مالون لـ نادي سافاج حيث يلتقي الكثير من الكتاب والعلماء.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75851,"q":"Who told Malone that Challenger had almost started a battle in Vienna over a theory of evolution?","options":["Tarp Henry","Mr McArdle","Mrs Challenger","Austin the servant"],"a":0,"why":"صديقه تارب هنري أخبره عن ما حدث في اجتماع علمي في فيينا.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75852,"q":"What did Malone pretend to be in his letter to Professor Challenger?","options":["A reporter from the Gazette","An official from the government","A scientist from Vienna","A young student admiring his work"],"a":3,"why":"تظاهر بأنه طالب شاب معجب بعمل تشالنجر ولديه سؤال.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75853,"q":"What was the name of the quiet servant who opened the door at Challenger's house?","options":["Henry","McArdle","Austin","George"],"a":2,"why":"الخادم الهادئ الذي فتح الباب كان يدعى أوستن.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75854,"q":"Who warned Malone in the hall that her husband George was a perfectly impossible person?","options":["Mrs Challenger","Gladys","Tarp Henry's sister","A random reporter"],"a":0,"why":"زوجة تشالنجر (السيدة تشالنجر) هي من حذرت مالون في الردهة.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75855,"q":"What did Professor Challenger have spread across his chest when Malone met him?","options":["A long white scarf","A thick black beard","A heavy gold chain","A scientific diploma"],"a":1,"why":"النص يصف لحيته السوداء بأنها تنتشر على صدره.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75856,"q":"How many years before the interview did Challenger travel alone through South America?","options":["One year","Two years","Three years","Five years"],"a":1,"why":"سافر تشالنجر وحده قبل عامين عبر جزء مجهول من أمريكا الجنوبية.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75857,"q":"What kind of reaction did Malone get from Tarp Henry when he read the deceptive letter?","options":["He became extremely angry and refused to help","He laughed and warned him he was taking a risk","He advised him to tell the truth immediately","He offered to deliver the letter himself"],"a":1,"why":"قرأ هنري الرسالة وضحك محذراً مالون بأنه يأخذ مخاطرة.","chunk":{"page":4,"chunk":null},"verified":true},{"qid":75858,"q":"What did Malone feel instead of being nervous as he awaited his appointment with Challenger?","options":["Regret for choosing journalism as a career","Fear that his deception would be uncovered","As if his real life had finally begun","Sغش boredom and disappointment"],"a":2,"why":"شعر مالون وكأن حياته الحقيقية قد بدأت أخيراً بدلاً من الشعور بالتوتر.","chunk":{"page":4,"chunk":null},"verified":true}],"audioSteps":0,"explanations":[{"kind":"simple","text":"ذهب الصحفي مالون لمقابلة العالم الخطير بروفيسور تشالنجر بعد أن ادعى أنه طالب معجب بأبحاثه. وقد حذرت زوجة تشالنجر مالون من طباع زوجها الحادة وغضبه السريع. وعندما دخل مالون إلى المكتب، وجد تشالنجر رجلاً عريض البنية وله لحية سوداء ضخمة وعيون حادة.","page":6,"quote":"A quiet servant named Austin opened the door. Before he could take me to the study, a small, lively woman stopped me in the hall."},{"kind":"deep","text":"سعى مالون للحصول على مغامرة حقيقية فطلب من رئيسه ماكاردل مهمة خطيرة لكشف حقيقة رحلة تشالنجر الغامضة لأمريكا الجنوبية. وبسبب كراهية تشالنجر الشديدة للصحفيين، استخدم مالون خدعة ذكية ورسالة مزيفة تدعي إعجابه بأبحاثه العلمية المعقدة لضمان دخول منزله. وبالفعل نجح في الحصول على موعد للقاء العالم، وتحققت رغبته في خوض المغامرة منذ اللحظة الأولى لدخوله المنزل.","page":6,"quote":"I had entered looking for adventure. I had found it sooner than I expected."},{"kind":"example","text":"مثلما يضطر الطالب اليوم لاستخدام حيلة ذكية أو طريقة مبتكرة للوصول إلى شخص صعب المراس أو للحصول على معلومة غير آمنة بالطرق العادية، فعل مالون تماماً حين تظاهر بأنه طالب علم بريء ليتمكن من الدخول لمنزل العالم الغاضب.","page":5,"quote":"If I arrived honestly and said I worked for the Gazette, the interview would probably end before it began."}]}
+{
+ "id": "bank-1835",
+ "title": "Chapter 1: A Dream of Adventure",
+ "title_source": "bank",
+ "subject": "arabic",
+ "unit": "",
+ "term": 1,
+ "mode": "text",
+ "source": {
+  "book": "",
+  "page": null,
+  "pageEnd": null,
+  "ref": "",
+  "chunk": "",
+  "vision": false
+ },
+ "text": [],
+ "textRatio": 0,
+ "authored": false,
+ "textMode": "text",
+ "board": {
+  "title": "Chapter 1: A Dream of Adventure",
+  "steps": []
+ },
+ "quiz": [],
+ "audioSteps": 0
+}

@@ -321,6 +321,17 @@ if (fs.existsSync(CONTENT_SRC)) {
         console.log('إخفاء من العرض:', hid.size, 'درس · اتشال', hiddenN, 'من فهارس المواد (الملفات موجودة زي ما هي)');
       }
     } catch (e) { console.error('✗✗ البناء اتوقف: إخفاء الدروس فشل — ' + e.message); process.exit(1); }
+    /* أرقام كروت المواد = اللي جوه الفهرس فعلاً بعد الإخفاء، مش أرقام الـcorpus */
+    let servedN = 0;
+    for (const s2 of (mf.subjects || [])) {
+      try {
+        const sj = JSON.parse(fs.readFileSync(path.join(OUT_DATA, 'subject-' + s2.code + '.json'), 'utf8'));
+        s2.lessons = (sj.lessons || []).length;
+        servedN += s2.lessons;
+      } catch (e) {}
+    }
+    mf.counts.servedLessons = servedN;
+    console.log('أرقام الكروت: ' + servedN + ' درس معروض على ' + (mf.subjects || []).length + ' مادة');
     /* مفيش مادة فاضية، والأرقام تساوي اللي الطالب بيشوفه */
     const lessonN = fs.readdirSync(OUT_DATA).filter(f => /^lesson-.*[.]json$/.test(f)).length;
     const before = (mf.subjects || []).length;
